@@ -264,9 +264,9 @@
   {
    "cnpj": "08.924.783/0001-01",
    "fundo": "BC FUND FII",
-   "patrimonio_liquido": 2193545904.0,
+   "patrimonio_liquido": 2104464996.44,
    "num_cotas": 26638202.0,
-   "vp_cota": 82.3459
+   "vp_cota": 79.0018
   },
   {
    "cnpj": "08.971.868/0001-40",
@@ -355,9 +355,9 @@
   {
    "cnpj": "10.522.648/0001-81",
    "fundo": "DOVEL FII",
-   "patrimonio_liquido": 38939630.51,
+   "patrimonio_liquido": 38947542.45,
    "num_cotas": 66406.0074,
-   "vp_cota": 586.3872
+   "vp_cota": 586.5063
   },
   {
    "cnpj": "10.869.155/0001-12",
@@ -1811,9 +1811,9 @@
   {
    "cnpj": "26.614.291/0001-00",
    "fundo": "ZAGROS RENDA IMOBILIÁRIA FII RESPONSABIL",
-   "patrimonio_liquido": 3777611904.3,
-   "num_cotas": 345709457.0,
-   "vp_cota": 10.9271
+   "patrimonio_liquido": 3912346681.07,
+   "num_cotas": 345353918.0,
+   "vp_cota": 11.3285
   },
   {
    "cnpj": "26.642.727/0001-66",
@@ -3239,9 +3239,9 @@
   {
    "cnpj": "36.655.973/0001-06",
    "fundo": "MAUÁ CAP REAL FII RL",
-   "patrimonio_liquido": 1083374607.74,
+   "patrimonio_liquido": 1086680131.89,
    "num_cotas": 111598921.0,
-   "vp_cota": 9.7078
+   "vp_cota": 9.7374
   },
   {
    "cnpj": "36.669.535/0001-05",
@@ -4254,9 +4254,9 @@
   {
    "cnpj": "43.010.485/0001-07",
    "fundo": "VINCI MALLS II FII",
-   "patrimonio_liquido": 353734712.1,
+   "patrimonio_liquido": 354781210.17,
    "num_cotas": 2829142.0,
-   "vp_cota": 125.0325
+   "vp_cota": 125.4024
   },
   {
    "cnpj": "43.010.543/0001-00",
@@ -6102,9 +6102,9 @@
   {
    "cnpj": "54.134.474/0001-55",
    "fundo": "RAIZZ DESENV II FII",
-   "patrimonio_liquido": 144866720.67,
+   "patrimonio_liquido": 146084726.97,
    "num_cotas": 111541.0,
-   "vp_cota": 1298.7755
+   "vp_cota": 1309.6953
   },
   {
    "cnpj": "54.174.907/0001-04",
@@ -6368,9 +6368,9 @@
   {
    "cnpj": "55.314.271/0001-03",
    "fundo": "FII BLUEROCK ONE",
-   "patrimonio_liquido": 37004058.46,
+   "patrimonio_liquido": 37541805.04,
    "num_cotas": 58281.0,
-   "vp_cota": 634.9249
+   "vp_cota": 644.1517
   },
   {
    "cnpj": "55.315.760/0001-80",
@@ -7664,8 +7664,8 @@
    "cnpj": "61.458.298/0001-72",
    "fundo": "HCO OPPS AERO II FEEDER FUNDO DE INVESTI",
    "patrimonio_liquido": 43189463.64,
-   "num_cotas": 511383.8116,
-   "vp_cota": 84.4561
+   "num_cotas": 511082.26844513,
+   "vp_cota": 84.5059
   },
   {
    "cnpj": "61.516.271/0001-99",
@@ -7713,8 +7713,8 @@
    "cnpj": "61.667.274/0001-23",
    "fundo": "RAIZZ DESENVOLVIMENTO III FUNDO DE INVES",
    "patrimonio_liquido": 45697169.03,
-   "num_cotas": 82332.616,
-   "vp_cota": 555.0312
+   "num_cotas": 41384.0,
+   "vp_cota": 1104.2231
   },
   {
    "cnpj": "61.702.958/0001-19",
@@ -8147,8 +8147,8 @@
    "cnpj": "62.864.543/0001-04",
    "fundo": "RAIZZ RENDA UBERLANDIA FUNDO DE INVESTIM",
    "patrimonio_liquido": 81140276.37,
-   "num_cotas": 1503033.5005,
-   "vp_cota": 53.9843
+   "num_cotas": 744531.21572256,
+   "vp_cota": 108.9817
   },
   {
    "cnpj": "62.883.138/0001-33",
@@ -8209,9 +8209,9 @@
   {
    "cnpj": "62.992.889/0001-98",
    "fundo": "RIZA MALLS MAST FII",
-   "patrimonio_liquido": 1174698867.84,
-   "num_cotas": 11742397.0,
-   "vp_cota": 100.0391
+   "patrimonio_liquido": 1174204695.11,
+   "num_cotas": 11657430.0,
+   "vp_cota": 100.7259
   },
   {
    "cnpj": "62.995.191/0001-26",
@@ -8329,8 +8329,8 @@
    "cnpj": "63.279.000/0001-92",
    "fundo": "LCP SPECIAL OPPORTUNITIES II",
    "patrimonio_liquido": 54819784.59,
-   "num_cotas": 9772585.4387,
-   "vp_cota": 5.6095
+   "num_cotas": 5000000.0,
+   "vp_cota": 10.964
   },
   {
    "cnpj": "63.279.539/0001-41",
@@ -8406,8 +8406,8 @@
    "cnpj": "63.429.256/0001-39",
    "fundo": "LCP SPECIAL OPPORTUNITIES III",
    "patrimonio_liquido": 34229553.04,
-   "num_cotas": 6255522.1983,
-   "vp_cota": 5.4719
+   "num_cotas": 3150000.0,
+   "vp_cota": 10.8665
   },
   {
    "cnpj": "63.441.263/0001-56",
@@ -8644,8 +8644,8 @@
    "cnpj": "63.806.554/0001-09",
    "fundo": "HIRE FII RESPONSABILIDADE LIMITADA",
    "patrimonio_liquido": 528632331.26,
-   "num_cotas": 10594400.1572,
-   "vp_cota": 49.8973
+   "num_cotas": 5290.938,
+   "vp_cota": 99912.7813
   },
   {
    "cnpj": "63.811.693/0001-12",
@@ -9504,9 +9504,9 @@
   {
    "cnpj": "66.987.515/0001-35",
    "fundo": "BBS REAL ESTATE RESIDENCIAL FII RESP LIMITADA",
-   "patrimonio_liquido": 53579349.04,
+   "patrimonio_liquido": 53584945.35,
    "num_cotas": 543044.896,
-   "vp_cota": 98.6647
+   "vp_cota": 98.675
   },
   {
    "cnpj": "66.992.565/0001-00",
