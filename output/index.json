@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T03:05:26.105100+00:00",
+ "gerado_em": "2026-11-30T21:54:24.194338+00:00",
  "fontes": {
   "noticias": {
    "arquivo": "noticias.json",
@@ -19,12 +19,12 @@
   "fatos_fundos_raw": {
    "arquivo": "fatos_fundos_raw.json",
    "status": "ok",
-   "itens": 90
+   "itens": 21
   },
   "fatos_fidc_raw": {
    "arquivo": "fatos_fidc_raw.json",
    "status": "ok",
-   "itens": 80
+   "itens": 3
   }
  }
 }
