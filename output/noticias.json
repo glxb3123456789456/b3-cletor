@@ -4,11 +4,675 @@
  "dados": [
   {
    "fonte": "Money Times",
-   "titulo": "Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)",
-   "url": "https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens/",
-   "publicado": "2026-12-01T10:15:02+00:00",
+   "titulo": "Bitcoin (BTC) cai 2,25% e perde novamente os US$ 60 mil com saídas recordes de ETFs; criptomoedas sentem pressão do mercado",
+   "url": "https://www.moneytimes.com.br/bitcoin-btc-cai-225-e-perde-novamente-os-us-60-mil-com-saidas-recordes-de-etfs-criptomoedas-sentem-pressao-do-mercado-rens/",
+   "publicado": "2026-12-02T12:45:45+00:00",
    "tickers": [],
-   "resumo": "Os investidores internacionais acompanham mais um dia de oscilações no setor de tecnologia nesta terça-feira (1º). Ontem (30), o CEO da Anthropic (ANT), Dario Amodei, voltou a defender um limite para o desenvolvimento de modelos de inteligência artificial (IA) mais avançados, o q"
+   "resumo": "O bitcoin (BTC) é negociado em queda de 2,25% nas últimas 24 horas, cotado a US$ 59.599,00. As demais criptomoedas do mundo também operam no vermelho: o ethereum (ETH) recua 2,32%, a solana (SOL) cai 1,42% e o XRP (XRP) perde 2,07%. O tom negativo segue dominando o mercado cripto"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "PIB do Brasil recua pela primeira vez em cinco anos sob pressão dos juros",
+   "url": "https://investnews.com.br/economia/pib-do-brasil-recua-pela-primeira-vez-em-cinco-anos-sob-pressao-dos-juros/",
+   "publicado": "2026-12-02T12:42:13+00:00",
+   "tickers": [],
+   "resumo": "Queda de 0,4% no terceiro trimestre interrompe sequência de 20 altas e reflete o impacto dos juros elevados sobre a atividade econômica"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Bradsaúde (BRAD3) fecha operação para hospital com 300 leitos em parceria com o Einstein",
+   "url": "https://www.moneytimes.com.br/bradsaude-brad3-fecha-operacao-para-hospital-com-300-leitos-em-parceria-com-o-einstein-bdap/",
+   "publicado": "2026-12-02T12:31:05+00:00",
+   "tickers": [
+    "BRAD3"
+   ],
+   "resumo": "A Bradsaúde (BRAD3) informou ao mercado que a Atlântica Hospitais e Participações, empresa indiretamente controlada pela companhia, concluiu o fechamento da operação para a instalação de um hospital no bairro da Vila Mariana, em São Paulo, em parceria com o Hospital Israelita Alb"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Day trade: Compre Azzas 2154 (AZZA3) e venda Iguatemi (IGTI11) para ganhar até 1,4% hoje (2), segundo a Ágora",
+   "url": "https://www.moneytimes.com.br/day-trade-compre-azzas-2154-azza3-e-venda-iguatemi-igti11-para-ganhar-ate-14-hoje-2-segundo-a-agora/",
+   "publicado": "2026-12-02T12:22:20+00:00",
+   "tickers": [
+    "AZZA3",
+    "IGTI11"
+   ],
+   "resumo": "Azzas 2154 (AZZA3) é uma das recomendações de compra em day trade da Ágora Investimentos para esta quarta-feira (2). As ações da empresa fecharam a sessão da última terça-feira (1) cotadas a R$ 15,80. O potencial de ganho é de 1,45% e o stop sugerido é de R$ 15,72. Recomendações "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Como a reunião anual de Warren Buffett se transformou no Woodstock do capitalismo",
+   "url": "https://investnews.com.br/the-wall-street-journal/como-a-reuniao-anual-de-warren-buffett-se-transformou-no-woodstock-do-capitalismo/",
+   "publicado": "2026-12-02T12:15:34+00:00",
+   "tickers": [],
+   "resumo": "Ao longo de várias décadas, o chefe da Berkshire Hathaway transformou o evento anual em um fenômeno que atraiu fãs fervorosos, celebridades e seguidores de Wall Street"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Fundo imobiliário vende galpões por R$ 526 milhões e prepara compra de novos ativos; lucro pode chegar a R$ 3,80 por cota",
+   "url": "https://www.moneytimes.com.br/fundo-imobiliario-vende-galpoes-por-r-526-milhoes-e-prepara-compra-de-novos-ativos-lucro-pode-chegar-a-r-380-por-cota-igdl/",
+   "publicado": "2026-12-02T12:13:01+00:00",
+   "tickers": [
+    "TRBL11"
+   ],
+   "resumo": "O fundo imobiliário Tellus Rio Bravo (TRBL11) concluiu a venda de três empreendimentos logísticos de seu portfólio por R$ 526,67 milhões, mostra fato relevante divulgado ao mercado. A operação foi aprovada pelos cotistas do FII em consulta formal e envolve os imóveis TRBL Contage"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Oncoclínicas (ONCO3): empate no conselho trava assembleia pedida por fundos da Latache",
+   "url": "https://www.moneytimes.com.br/oncoclinicas-onco3-empate-no-conselho-trava-assembleia-pedida-por-fundos-da-latache-bdap/",
+   "publicado": "2026-12-02T12:12:08+00:00",
+   "tickers": [
+    "ONCO3"
+   ],
+   "resumo": "A disputa pelo comando da Oncoclínicas (ONCO3) ganhou um novo capítulo. O Conselho de Administração da companhia terminou empatado, com três votos favoráveis e três contrários à convocação de uma Assembleia Geral Extraordinária (AGE) solicitada por fundos de investimento ligados "
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "PIB: Economia brasileira encolhe mais que o esperado no 3T26 e registra primeira contração em mais de cinco anos",
+   "url": "https://www.moneytimes.com.br/economia-brasileira-contrai-mais-do-que-o-esperado-no-3o-trimestre-de-2026/",
+   "publicado": "2026-12-02T12:09:31+00:00",
+   "tickers": [],
+   "resumo": "O Produto Interno Bruto (PIB) brasileiro recuou 0,4% no terceiro trimestre de 2026 (3T26), segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (2). Na comparação anual, o PIB avançou 1,1%. A mediana das projeções do Broadcast ap"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Começar a investir: Conheça simulador que pode auxiliar nos primeiros passos para sair da poupança",
+   "url": "https://www.moneytimes.com.br/comecar-a-investir-conheca-simulador-que-pode-auxiliar-nos-primeiros-passos-para-sair-da-poupanca-lbrdbb114/",
+   "publicado": "2026-12-02T12:00:00+00:00",
+   "tickers": [],
+   "resumo": "No mercado financeiro, a decisão de sair da poupança para buscar ganhos em outros ativos pode parecer o primeiro passo para “começar a investir” de fato. Isso se dá porque, geralmente, a poupança é escolhida por brasileiros que possuem menos familiaridade com o mundo dos investim"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Conta BB Global: Banco do Brasil lança conta internacional",
+   "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/12/02/conta-bb-global-banco-do-brasil-lanca-conta-internacional.ghtml",
+   "publicado": "2026-12-02T11:58:56+00:00",
+   "tickers": [],
+   "resumo": "O Banco do Brasil lançou nesta quarta-feira (2) a Conta BB Global, conta internacional destinada a correntistas que realizam viagens ao exterior, compras em sites estrangeiros e outras transações fora do país. O serviço permite converter reais, manter saldos em 13 moedas estrange"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Depois de 12 horas depondo, Jensen Huang deixa parlamentares frustrados; veja saldo de CEO da Nvidia no Congresso",
+   "url": "https://www.moneytimes.com.br/jensen-huang-ceo-da-nvidia-depoe-por-12-horas-no-congresso-dos-eua-mas-deixa-parlamentares-frustrados-mlem/",
+   "publicado": "2026-12-02T11:54:28+00:00",
+   "tickers": [],
+   "resumo": "O CEO da Nvidia, Jensen Huang, prestou depoimento durante 12 horas, a portas fechadas, no Congresso dos Estados Unidos na terça-feira (1º) afirmando não acreditar que a chinesa com quem manteve um relacionamento fosse uma espiã, mas demonstrando o que um parlamentar classificou c"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Banco do Brasil (BBAS3) anuncia conta global em parceria com a Wise e saldo em dólar, euro e mais onze moedas",
+   "url": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-anuncia-conta-global-em-parceria-com-a-wise-e-saldo-em-dolar-euro-e-mais-onze-moedas-mlem/",
+   "publicado": "2026-12-02T11:39:40+00:00",
+   "tickers": [
+    "BBAS3"
+   ],
+   "resumo": "O Banco do Brasil (BBAS3) anunciou nesta quarta-feira (2) sua conta global para o uso em viagens internacionais e compras no exterior. O produto foi desenvolvido em parceria com a Wise. O BB já tinha serviços de banco nos Estados Unidos (BB Americas) e na Europa (BB Portugal), ma"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4) são alguns dos destaques",
+   "url": "https://www.moneytimes.com.br/dividendos-jcp-dezembro-petrobras-petr4-itau-itub4-gerdau-ggbr4-mlem/",
+   "publicado": "2026-12-02T11:34:03+00:00",
+   "tickers": [
+    "BBDC4",
+    "CPFE3",
+    "GGBR4",
+    "ITUB4",
+    "PETR4"
+   ],
+   "resumo": "Petrobras (PETR4), Itaú (ITUB4), Gerdau (GGBR4), Bradesco (BBDC4) e CPFL Energia (CPFE3) são algumas das empresas da bolsa brasileira (B3) que pagarão dividendos ou juros sobre o capital próprio (JCP) em dezembro. O levantamento realizado pelo Money Times apresenta o cronograma c"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Azzas (AZZA3), Vibra (VBBR3), Bradsaúde (SAUD3) e mais: veja os destaques das empresas",
+   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/02/azzas-azza3-vibra-vbbr3-bradsaude-saud3-e-mais-veja-os-destaques-das-empresas.ghtml",
+   "publicado": "2026-12-02T11:08:41+00:00",
+   "tickers": [
+    "AZZA3",
+    "EQTL3",
+    "SAUD3",
+    "TOTS3",
+    "VBBR3"
+   ],
+   "resumo": "O conselho de administração da Azzas 2154 (AZZA3) autorizou a realização de uma reorganização societária interna, que possibilitará a posterior cisão parcial do grupo, conforme acordado entre os integrantes dos blocos de acionistas ligados a Alexandre Birman e Roberto Jatahy.\n\nFi"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Bitcoin, altcoins e uma pitada de stablecoin de ouro: as 7 criptomoedas para dezembro",
+   "url": "https://investnews.com.br/investimentos/bitcoin-altcoins-e-uma-pitada-de-stablecoin-de-ouro-as-7-criptomoedas-para-dezembro/",
+   "publicado": "2026-12-02T11:00:53+00:00",
+   "tickers": [],
+   "resumo": "Exchanges e bancos selecionaram criptoativos para acompanhar neste mês, em meio à turbulência do mercado"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Mercados aguardam PIB do Brasil e emprego nos EUA nesta quarta",
+   "url": "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/12/02/mercados-aguardam-pib-do-brasil-e-emprego-nos-eua-nesta-quarta.ghtml",
+   "publicado": "2026-12-02T10:52:27+00:00",
+   "tickers": [],
+   "resumo": "Os investidores concentram as atenções nesta quarta-feira (2) na divulgação do Produto Interno Bruto (PIB) brasileiro do terceiro trimestre e no relatório de emprego do setor privado nos Estados Unidos, enquanto seguem repercutindo as primeiras sinalizações fiscais do futuro mini"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Imposto de Renda 2027: ainda dá tempo de reduzir imposto a pagar com previdência privada",
+   "url": "https://valorinveste.globo.com/produtos/previdencia-privada/noticia/2026/12/02/imposto-de-renda-2027-ainda-da-tempo-de-reduzir-imposto-a-pagar-com-previdencia-privada.ghtml",
+   "publicado": "2026-12-02T09:59:30+00:00",
+   "tickers": [],
+   "resumo": "Quem pretende reduzir o valor do Imposto de Renda a pagar ou engordar a restituição em 2027 tem pouco mais de um mês para lançar mão de uma estratégia que combina planejamento tributário e financeiro: investir em previdência privada. As contribuições feitas em planos do tipo PGBL"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Selic em 2027: o que esperar dos rendimentos do Tesouro Direto e dos CDBs?",
+   "url": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/02/selic-em-2027-o-que-esperar-dos-rendimentos-do-tesouro-direto-e-dos-cdbs.ghtml",
+   "publicado": "2026-12-02T09:58:46+00:00",
+   "tickers": [],
+   "resumo": "O investidor brasileiro deve continuar contando com rendimentos elevados na renda fixa em 2027. As projeções do mercado financeiro reunidas no Boletim Focus, divulgado nesta segunda-feira (30) pelo Banco Central (BC), apontam para uma redução de apenas 0,75 ponto percentual na ta"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Carteira Valor: Veja as ações mais indicadas para investir em dezembro",
+   "url": "https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/12/02/carteira-valor-veja-as-acoes-mais-indicadas-para-investir-em-dezembro.ghtml",
+   "publicado": "2026-12-02T09:58:06+00:00",
+   "tickers": [
+    "BPAC11",
+    "CPLE3",
+    "EMBJ3",
+    "ENEV3",
+    "EQTL3",
+    "GGBR4",
+    "ITUB4",
+    "PETR4",
+    "SBSP3",
+    "UGPA3",
+    "VALE3"
+   ],
+   "resumo": "A recalibragem das apostas após a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda redesenhou a Carteira Valor de dezembro. Depois de um novembro marcado pela cautela pós-eleitoral — quando a desconfiança com as contas públicas do quarto mandato de Luiz Inácio Lula da "
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Não caia na tentação de ganhos rápidos e apostas certeiras ou vai colher prejuízo e tristeza",
+   "url": "https://valorinveste.globo.com/blogs/hudson-bessa/coluna/nao-caia-na-tentacao-de-ganhos-rapidos-e-apostas-certeiras-ou-vai-colher-prejuizo-e-tristeza.ghtml",
+   "publicado": "2026-12-02T09:50:00+00:00",
+   "tickers": [],
+   "resumo": "As últimas oito semanas têm sido pedagógicas para nós investidores pessoas físicas, que devemos orientar nossos planos de investimento mirando o longo prazo. Nestes períodos entre os dois turnos da eleição presidencial e o pós segundo turno, dias de desespero e euforia se alterna"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Segurança começa na governança",
+   "url": "https://valorinveste.globo.com/blogs/zeca-doherty/coluna/seguranca-comeca-na-governanca.ghtml",
+   "publicado": "2026-12-02T09:40:01+00:00",
+   "tickers": [],
+   "resumo": "O mercado de capitais passou a operar na velocidade da tecnologia. Os ataques cibernéticos também.\nA cibersegurança deixou de ser um assunto restrito às equipes de TI. Os ataques atingem organizações de diferentes setores e portes e ganham novas formas à medida que a própria tecn"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Como o consumo feminino está mudando o mercado de bebidas energéticas",
+   "url": "https://investnews.com.br/the-wall-street-journal/por-que-as-mulheres-estao-mudando-o-mercado-de-bebidas-energeticas/",
+   "publicado": "2026-12-02T08:07:00+00:00",
+   "tickers": [],
+   "resumo": "Bebidas com cafeína e vendidas com o apelo de bem-estar estão desaparecendo das prateleiras no mercado americano"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "“Quando você ajuda alguém, você ajuda o mundo”",
+   "url": "https://braziljournal.com/quando-voce-ajuda-alguem-voce-ajuda-o-mundo",
+   "publicado": "2026-12-02T02:47:00+00:00",
+   "tickers": [],
+   "resumo": "Abaixo, um trecho da última carta de Thanksgiving de Warren Buffett, no mês passado. One perhaps self-serving observation. I’m happy to say I feel better about the second half of my life than the first. My advice: Don’t beat yourself up over past mistakes – learn at least a littl"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "MEMÓRIA. Warren Buffett, o investidor moral",
+   "url": "https://braziljournal.com/memoria-warren-buffett-o-investidor-moral",
+   "publicado": "2026-12-02T02:25:00+00:00",
+   "tickers": [],
+   "resumo": "Ao longo da história, alguns gênios mudaram a maneira como compreendemos o mundo.&nbsp; Newton e Einstein transformaram nossa compreensão da física. Darwin revolucionou a biologia. Warren Buffett transformou nossa maneira de pensar sobre investimentos, empresas e a geração de riq"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Ninguém acerta as seis dezenas da Mega-Sena 3093, e prêmio acumula em R$ 96 milhões; veja números",
+   "url": "https://valorinveste.globo.com/loterias/noticia/2026/12/01/ninguem-acerta-as-seis-dezenas-da-mega-sena-3093-e-premio-acumula-em-r-96-milhoes-veja-numeros.ghtml",
+   "publicado": "2026-12-02T01:28:51+00:00",
+   "tickers": [],
+   "resumo": "O resultado da Mega-Sena 3093 com prêmio de R$ 87,4 milhões foi divulgado nesta terça-feira (1º) em São Paulo, e ninguém acertou as seis dezenas. Com isso o prêmio acumulado vai a R$ 96 milhões no próximo sorteio que será realizado na quinta-feira (3).\nOs números sorteados hoje f"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "No mundo movido a rapidez, a lição de Buffett continua a ser a paciência para investir, diz Louise Barsi",
+   "url": "https://investnews.com.br/investimentos/licao-de-buffett-paciencia-louise-barsi/",
+   "publicado": "2026-12-02T01:07:10+00:00",
+   "tickers": [],
+   "resumo": "Fundadora da AGF destaca a capacidade de Buffett de traduzir a complexidade de Wall Street e dos negócios para o investidor comum"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "'Até os oráculos são mortais': mercado lamenta morte de Warren Buffett e exalta legado",
+   "url": "https://valorinveste.globo.com/produtos/investimento-no-exterior/noticia/2026/12/01/ate-os-oraculos-sao-mortais-mercado-lamenta-morte-de-warren-buffett-e-exalta-legado.ghtml",
+   "publicado": "2026-12-02T00:33:38+00:00",
+   "tickers": [],
+   "resumo": "A morte do megainvestidor americano Warren Buffett, aos 96 anos, anunciada nesta terça-feira (1º) pela Berkshire Hathaway, provocou uma onda de manifestações de grandes nomes do mercado financeiro internacional. \nDe banqueiros a gestores de recursos, passando por executivos de gi"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Morre Warren Buffett, o 'Oráculo de Omaha', aos 96 anos",
+   "url": "https://valorinveste.globo.com/educacao-financeira/noticia/2026/12/01/morre-warren-buffett-o-oraculo-de-omaha-aos-96-anos.ghtml",
+   "publicado": "2026-12-01T23:41:20+00:00",
+   "tickers": [],
+   "resumo": "Warren Buffett, um dos investidores mais bem-sucedidos e mais seguidos do mundo, morreu nesta terça-feira (1º), aos 96 anos. A morte foi confirmada pela Berkshire Hathaway. \nBuffett deixou o comando executivo da empresa em dezembro de 2025 e, em 18 de setembro, passou a presidênc"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Morre Warren Buffett aos 96 anos: o homem que fez da paciência uma fortuna",
+   "url": "https://www.suno.com.br/noticias/warren-buffett-morre-96-anos-trajetoria/",
+   "publicado": "2026-12-01T23:36:51+00:00",
+   "tickers": [],
+   "resumo": "Morre Warren Buffett aos 96 anos: o homem que fez da paciência uma fortunaWarren Buffett passou a vida ensinando que, no mercado financeiro, o tempo costuma recompensar quem sabe esperar. Nesta terça-feira (1º), o mundo dos investimentos se despediu de um de seus personagens mais"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "RPRI11 e VCJR11: fundos imobiliários serão liquidados até dezembro",
+   "url": "https://www.suno.com.br/noticias/fundos-imobiliarios-rpri11-vcjr11-liquidados-pcip11/",
+   "publicado": "2026-12-01T23:33:06+00:00",
+   "tickers": [
+    "PCIP11",
+    "RPRI11",
+    "VCJR11"
+   ],
+   "resumo": "RPRI11 e VCJR11: fundos imobiliários serão liquidados até dezembroOs fundos imobiliários RPRI11 (RBR Premium Recebíveis Imobiliários) e VCJR11 (Vectis Juros Real) serão liquidados após concluírem processo de reorganização patrimonial, segundo fatos relevantes divulgados nesta ter"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Warren Buffett, investidor mais admirado e influente do mundo, morre aos 96 anos",
+   "url": "https://investnews.com.br/the-wall-street-journal/warren-buffett-morre-96-anos/",
+   "publicado": "2026-12-01T23:22:33+00:00",
+   "tickers": [],
+   "resumo": "Bilionário influenciou gerações de investidores profissionais e amadores e deixou um legado no mercado financeiro e nos negócios"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Fundo imobiliário MCMV11 anuncia chamada de capital de R$18,5 mi",
+   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-mcmv11-chamada-de-capital/",
+   "publicado": "2026-12-01T23:15:26+00:00",
+   "tickers": [
+    "MCMV11",
+    "MCMV15"
+   ],
+   "resumo": "Fundo imobiliário MCMV11 anuncia chamada de capital de R$18,5 miO fundo imobiliário MCMV11 (BRM Minha Casa Minha Vida III) comunicou ao mercado, nesta terça-feira (1º), uma chamada de capital de R$ 18,5 milhões vinculada à primeira emissão de cotas da subclasse B (MCMV15). A oper"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Como usar a IA para analisar e escolher fundos imobiliários",
+   "url": "https://investnews.com.br/tecnologia/fii-ia-compara-alem-dividend-yield/",
+   "publicado": "2026-12-01T23:06:33+00:00",
+   "tickers": [],
+   "resumo": "ChatGPT compara FIIs estudando vacância, inquilinos, contratos, dívida e preço – de forma rápida e didática"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Vale projeta entrada em seleto grupo das mineradoras de 1 milhão de toneladas de cobre",
+   "url": "https://investnews.com.br/negocios/vale-clube-milhao-producao-cobre-2040/",
+   "publicado": "2026-12-01T22:52:26+00:00",
+   "tickers": [],
+   "resumo": "CEO Gustavo Pimenta detalhou expansão em três etapas do metal e disse que empresa poderá dobrar investimentos em projetos de cobre"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "HGRE11 amplia fatia em edifício que abriga o Nubank",
+   "url": "https://www.suno.com.br/noticias/hgre11-fatia-edificio-nubank-sao-paulo/",
+   "publicado": "2026-12-01T22:48:22+00:00",
+   "tickers": [
+    "HGRE11"
+   ],
+   "resumo": "HGRE11 amplia fatia em edifício que abriga o NubankO fundo imobiliário HGRE11, gerido pela Pátria Investimentos, concluiu nesta terça-feira (1º) a compra de uma participação adicional de 14,4% no Edifício Módulo Rebouças, em São Paulo, por R$ 33,67 milhões, reforçando sua posição"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "TRBL11 conclui venda de ativos e eleva dividendos",
+   "url": "https://www.suno.com.br/noticias/trbl11-vende-tres-imoveis-mais-dividendos/",
+   "publicado": "2026-12-01T22:20:32+00:00",
+   "tickers": [
+    "TRBL11"
+   ],
+   "resumo": "TRBL11 conclui venda de ativos e eleva dividendosO fundo imobiliário TRBL11 (Tellus Rio Bravo Renda Logística) informou nesta terça-feira (1º) a conclusão da venda de participações em três galpões logísticos por R$ 526,67 milhões, operação já aprovada pelos cotistas e que deve el"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Ibovespa perde 3,7 mil pontos após discurso de Trabuco; Movida (MOVI3) despenca",
+   "url": "https://www.suno.com.br/noticias/ibovespa-trabuco-movida-movi3/",
+   "publicado": "2026-12-01T22:12:54+00:00",
+   "tickers": [
+    "MOVI3"
+   ],
+   "resumo": "Ibovespa perde 3,7 mil pontos após discurso de Trabuco; Movida (MOVI3) despencaDezembro começou com uma dose de realidade para o Ibovespa. Depois de encerrar novembro com o segundo melhor desempenho mensal do ano, o principal índice da B3 recuou 2,08% nesta terça-feira (1º), aos "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Algar Telecom conclui venda de operação de IoT para grupo global por R$ 720 milhões",
+   "url": "https://investnews.com.br/negocios/algar-telecom-venda-iot-720-milhoes/",
+   "publicado": "2026-12-01T21:55:49+00:00",
+   "tickers": [],
+   "resumo": "Venda encerra um projeto que durou sete anos da operadora de telecom em operação de Internet das Coisas no mercado B2B"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "FIIs têm dia de perdas e IFIX cai mais de 2% na terça",
+   "url": "https://www.suno.com.br/noticias/ifix-cai-fundos-imobiliarios-dezembro/",
+   "publicado": "2026-12-01T21:52:41+00:00",
+   "tickers": [],
+   "resumo": "FIIs têm dia de perdas e IFIX cai mais de 2% na terçaO IFIX, índice que reúne os principais fundos imobiliários da B3, fechou nesta terça-feira (1º) em queda de 2,04%, aos 3.615,97 pontos. A perda de 75,13 pontos marcou o primeiro pregão de dezembro e ocorreu após o indicador rec"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Fundos imobiliários mais rentáveis de 2026: quem lidera o ranking",
+   "url": "https://www.suno.com.br/noticias/ranking-fundos-imobiliarios-mais-rentaveis-2026/",
+   "publicado": "2026-12-01T21:21:43+00:00",
+   "tickers": [
+    "MCCI11"
+   ],
+   "resumo": "Fundos imobiliários mais rentáveis de 2026: quem lidera o rankingUm levantamento da EQI Research, com dados da Economatica, apontou os fundos imobiliários mais rentáveis de 2026 até 25 de novembro, mostrando que os FIIs de papel dominam o ranking com oito das dez primeiras posiçõ"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Com o minério sob pressão, Vale mira o futuro no cobre",
+   "url": "https://braziljournal.com/com-o-minerio-sob-pressao-vale-mira-o-futuro-no-cobre",
+   "publicado": "2026-12-01T21:16:00+00:00",
+   "tickers": [],
+   "resumo": "NOVA YORK – A Vale decidiu mirar seu longo prazo no cobre, num momento em que as perspectivas para o minério de ferro se tornaram mais nebulosas. Em seu investor day aqui em Nova York, a mineradora admitiu a possibilidade de produzir menos minério no ano que vem, ao mesmo tempo e"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "VVRI11 encerra captação de R$ 137 milhões e incorpora VVCO11",
+   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-vvri11-capta-137-milhoes/",
+   "publicado": "2026-12-01T20:55:34+00:00",
+   "tickers": [
+    "VVCO11",
+    "VVRI11"
+   ],
+   "resumo": "VVRI11 encerra captação de R$ 137 milhões e incorpora VVCO11O fundo imobiliário VVRI11 (V2 Renda Imobiliária) concluiu sua quarta emissão de cotas, captando R$ 137,13 milhões como parte do processo de incorporação do VVCO11 (V2 Edifícios Corporativos). Com a operação, divulgada e"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Itaú (ITUB3, ITUB4) pode ultrapassar Vale (VALE3) em peso no Ibovespa com nova composição do índice",
+   "url": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/01/itau-itub3-itub4-pode-ultrapassar-vale-vale3-em-peso-no-ibovespa-com-nova-composicao-do-indice.ghtml",
+   "publicado": "2026-12-01T20:54:24+00:00",
+   "tickers": [
+    "AXIA3",
+    "ITUB3",
+    "ITUB4",
+    "MOVI3",
+    "PETR3",
+    "PETR4",
+    "VALE3"
+   ],
+   "resumo": "O Itaú Unibanco pode ultrapassar a Vale em representatividade no Ibovespa, principal índice de ações da bolsa brasileira, a partir de janeiro de 2027. A primeira prévia da nova carteira, divulgada nesta terça-feira (1º) pela B3, prevê a inclusão das ações ordinárias do banco (ITU"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Fundo imobiliário XPIN11 define amortização final em 2027",
+   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-xpin11-amortizacao-2027/",
+   "publicado": "2026-12-01T20:44:43+00:00",
+   "tickers": [
+    "IVBP11",
+    "XPIN11"
+   ],
+   "resumo": "Fundo imobiliário XPIN11 define amortização final em 2027O fundo imobiliário XPIN11 (In Vista Industrial), avaliado em cerca de R$ 344 milhões, decidiu encerrar suas atividades e amortizar integralmente as cotas a partir de 15 de março de 2027, repassando aos investidores cotas d"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Salário bruto x líquido: o que é descontado do seu holerite",
+   "url": "https://investnews.com.br/financas/salario-bruto-salario-liquido-descontado-holerite/",
+   "publicado": "2026-12-01T20:40:47+00:00",
+   "tickers": [],
+   "resumo": "O valor final do salário pode ser afetado por INSS, Imposto de Renda, benefícios, deduções e outros descontos"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Com Trabuco na Fazenda, maiores banqueiros do país falam até na volta do grau de investimento",
+   "url": "https://investnews.com.br/economia/com-trabuco-bancos-grau-de-investimento/",
+   "publicado": "2026-12-01T20:33:15+00:00",
+   "tickers": [],
+   "resumo": "CEOs de bancos demonstraram otimismo cauteloso em evento que contou com o primeiro discurso do futuro ministro da Fazenda"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "BC e CVM devem trabalhar em conjunto para fiscalizar tokenização",
+   "url": "https://valorinveste.globo.com/mercados/cripto/noticia/2026/12/01/bc-e-cvm-devem-trabalhar-em-conjunto-para-fiscalizar-tokenizacao.ghtml",
+   "publicado": "2026-12-01T19:26:04+00:00",
+   "tickers": [],
+   "resumo": "O Banco Central e a Comissão de Valores Mobiliários (CVM) estão conversando para criar um fórum de trabalho conjunto para fiscalizar o mercado de tokenização, após uma determinação do ministro do Supremo Tribunal Federal (STF) Flávio Dino no dia 19 de novembro. A análise é que ap"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Está no Simples e vendeu parcelado até 2027? O fisco já quer a parte dele em janeiro",
+   "url": "https://investnews.com.br/negocios/simples-nacional-caixa-competencia/",
+   "publicado": "2026-12-01T18:32:21+00:00",
+   "tickers": [],
+   "resumo": "Regra de transição prevê que quem adotou o regime de caixa em 2026 terá de incluir vendas a prazo na apuração de impostos de dezembro"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Em primeiro discurso, Trabuco diz que vai conter despesas e estabilizar a dívida pública",
+   "url": "https://investnews.com.br/economia/trabuco-promete-cumprir-metas-fiscais-conter-despesas-e-estabilizar-divida-publica/",
+   "publicado": "2026-12-01T17:03:40+00:00",
+   "tickers": [],
+   "resumo": "O futuro ministro da Fazenda assumiu compromisso de buscar o equilíbrio fiscal e manter o diálogo com outros poderes"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Em 1ª fala, Trabuco diz que responsabilidade fiscal não é escolha de ocasião",
+   "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/noticia/2026/12/01/em-1a-fala-trabuco-almoco-febraban.ghtml",
+   "publicado": "2026-12-01T17:01:44+00:00",
+   "tickers": [],
+   "resumo": "Em sua primeira declaração pública após aceitar o convite para assumir o Ministério da Fazenda, Luiz Carlos Trabuco, ex-presidente do conselho de administração do Bradesco, afirmou nesta terça-feira (1º) que o governo tem \"base sólida e robusta\" e compromissos claros: cumprir as "
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Na Argentina, Vaca Muerta atrai o maior investimento privado da história",
+   "url": "https://braziljournal.com/na-argentina-vaca-muerta-atrai-o-maior-investimento-privado-da-historia",
+   "publicado": "2026-12-01T16:40:00+00:00",
+   "tickers": [],
+   "resumo": "O Governo de Javier Milei está batendo o bumbo e comemorando o maior investimento privado da história do país. A estatal YPF, a italiana Eni e a XRG, controlada pela Adnoc, de Abu Dhabi, tomaram a decisão final de avançar com um projeto para transformar em gás natural liquefeito "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Presidentes do BC e do Itaú veem Trabuco na Fazenda como sinal de pragmatismo do governo Lula",
+   "url": "https://investnews.com.br/economia/presidentes-do-bc-e-do-itau-veem-trabuco-na-fazenda-como-sinal-de-pragmatismo-do-governo-lula/",
+   "publicado": "2026-12-01T16:34:04+00:00",
+   "tickers": [],
+   "resumo": "Maluhy pediu que Trabuco lidere o movimento para o Brasil conquistar o selo de bom pagador; Galípolo elogiou a indicação feita por Lula"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "O bilionário que cobiça ativos de petróleo russos pelo mundo (com apoio dos EUA)",
+   "url": "https://braziljournal.com/o-bilionario-que-cobica-ativos-de-petroleo-russos-pelo-mundo-com-apoio-dos-eua",
+   "publicado": "2026-12-01T16:22:00+00:00",
+   "tickers": [],
+   "resumo": "O empresário Todd Boehly, que tem entre seus negócios participações minoritárias no Los Angeles Lakers e no Dodgers, além dos direitos das músicas de Bruce Springsteen, assinou um acordo para comprar os ativos internacionais da petroleira russa Lukoil. Ele não é o primeiro a tent"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Petrobras vai rever plano de investimentos de US$ 122 bilhões seis meses após anúncio",
+   "url": "https://investnews.com.br/negocios/petrobras-vai-rever-plano-de-investimentos-de-us-122-bilhoes-seis-meses-apos-anuncio/",
+   "publicado": "2026-12-01T16:15:29+00:00",
+   "tickers": [],
+   "resumo": "Segundo a Bloomberg, a Petrobras antecipa revisão para considerar oscilações do petróleo e do real e alta dos custos"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Seu EBITDA vai bem. E o seu caixa?",
+   "url": "https://braziljournal.com/seu-ebitda-vai-bem-e-o-seu-caixa",
+   "publicado": "2026-12-01T16:10:00+00:00",
+   "tickers": [],
+   "resumo": "Uma empresa pode ter um endividamento aparentemente aceitável – e, ainda assim, não gerar caixa para pagar o que deve. Parece contradição. Não é."
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Refinaria do homem mais rico da África sobe 24% após IPO",
+   "url": "https://investnews.com.br/negocios/refinaria-homem-mais-rico-da-africa-ipo/",
+   "publicado": "2026-12-01T16:02:30+00:00",
+   "tickers": [],
+   "resumo": "Aliko Dangote anuncia US$ 1,5 bilhão em dividendos após maior IPO da história da África"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Paulo Caffarelli e Alexandre Abreu são avaliados para presidência do BB (BBAS3), dizem fontes",
+   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/01/paulo-caffarelli-e-alexandre-abreu-sao-avaliados-para-presidencia-do-bb-bbas3-dizem-fontes.ghtml",
+   "publicado": "2026-12-01T15:24:32+00:00",
+   "tickers": [
+    "BBAS3"
+   ],
+   "resumo": "Os nomes de Paulo Caffarelli e Alexandre Abreu passaram a despontar para a presidência do Banco do Brasil, após a reunião do presidente Luiz Inácio Lula da Silva com a direção da instituição nessa segunda-feira (30). Segundo fontes do Palácio do Planalto e do banco, os executivos"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "CEO da Nvidia nega ligação com espionagem chinesa; leia a íntegra do depoimento",
+   "url": "https://investnews.com.br/negocios/ceo-da-nvidia-nega-ligacao-com-espionagem-chinesa-leia-a-integra-do-depoimento/",
+   "publicado": "2026-12-01T15:01:56+00:00",
+   "tickers": [],
+   "resumo": "Em audiência no Congresso dos EUA, executivo negou ter repassado informações confidenciais a Alice Huang"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "A próxima carreira de Rosiane Pecora",
+   "url": "https://braziljournal.com/a-proxima-carreira-de-rosiane-pecora",
+   "publicado": "2026-12-01T14:45:00+00:00",
+   "tickers": [],
+   "resumo": "Rosiane Pecora, a executive vice chair do UBS para a América Latina, está deixando o banco para focar na gestão dos recursos de sua família – encerrando uma carreira de mais de três décadas em wealth management que começou no Banco Garantia.&nbsp; Pessoas próximas a Rosiane disse"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Posse de Lula: veja data, horário e o que se sabe sobre os shows",
+   "url": "https://investnews.com.br/economia/posse-de-lula-data-horario-shows/",
+   "publicado": "2026-12-01T14:24:47+00:00",
+   "tickers": [],
+   "resumo": "Cerimônia de posse de Lula para o quarto mandato será realizada em 5 de janeiro de 2027, pela primeira vez sob a nova regra constitucional."
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Vale prevê sustentar produção apesar de cenário mais difícil em 2027",
+   "url": "https://investnews.com.br/negocios/vale-mantem-producao-de-minerio-de-ferro-estavel-apesar-de-cenario-mais-dificil-em-2027/",
+   "publicado": "2026-12-01T13:57:55+00:00",
+   "tickers": [],
+   "resumo": "Os preços do minério de ferro sofreram pressão devido à menor demanda chinesa por aço"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Operação Iznop: PF mira suspeita de pirâmide com criptoativos",
+   "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/12/01/operacao-iznop-pf-mira-suposta-piramide-com-criptoativos.ghtml",
+   "publicado": "2026-12-01T13:32:00+00:00",
+   "tickers": [],
+   "resumo": "A Polícia Federal deflagrou, nesta terça-feira (1), a Operação Iznop, com o objetivo de desarticular organização criminosa suspeita de atuar na captação irregular de recursos de investidores, na prática de fraudes com ativos virtuais, em crimes contra o Sistema Financeiro Naciona"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "QI Tech compra a Finaxis para crescer em administração e custódia",
+   "url": "https://braziljournal.com/qi-tech-compra-a-finaxis-para-crescer-em-administracao-e-custodia",
+   "publicado": "2026-12-01T13:20:00+00:00",
+   "tickers": [],
+   "resumo": "A QI Tech – que oferece infraestrutura de serviços financeiros para empresas como Wellhub,  Ant International e Vivo – está adquirindo a Finaxis numa transação que fortalece sua vertical de administração fiduciária e custódia, que já responde por 30% da receita. A aquisição, cujo"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Copa do Mundo Feminina 2027: ingressos começam a ser vendidos nesta terça; veja preços e como comprar",
+   "url": "https://investnews.com.br/off-work/copa-do-mundo-feminina-2027-ingressos-comecam-a-ser-vendidos-nesta-terca-veja-precos-e-como-comprar/",
+   "publicado": "2026-12-01T13:17:55+00:00",
+   "tickers": [],
+   "resumo": "Pacotes para acompanhar os três jogos do Brasil na primeira fase custam a partir de R$ 205; torneio será disputado em oito cidades"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Tesouro Direto hoje: taxas longas sobem e só o Prefixado 2029 recua",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-taxas-longas-sobem-01122026/",
+   "publicado": "2026-12-01T12:52:01+00:00",
+   "tickers": [],
+   "resumo": "Retornos maiores nos papéis de vencimento distante baixam preços e reduzem o saldo de quem já investiu. Veja a simulação com R$ 10 mil"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Prada muda nome para 1913 Group",
+   "url": "https://investnews.com.br/negocios/prada-muda-nome-para-1913-group/",
+   "publicado": "2026-12-01T12:37:38+00:00",
+   "tickers": [],
+   "resumo": "Mudança homenageia o ano de fundação da grife e acompanha a expansão do grupo, que inclui Miu Miu e Versace"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "A próxima era da liderança em sustentabilidade",
+   "url": "https://valorinveste.globo.com/blogs/sonia-consiglio/coluna/a-proxima-era-da-lideranca-em-sustentabilidade.ghtml",
+   "publicado": "2026-12-01T12:25:17+00:00",
+   "tickers": [],
+   "resumo": "Gosto de revisitar a trajetória percorrida para entender melhor o presente e poder planejar o futuro com mais base e inspiração. Por isso, achei interessante a publicação Turning the Key – Unlocking the next Era of Sustainability Leadership, em tradução livre: \"Virando a chave: d"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Ford encerrará produção de carros na Alemanha após quase 100 anos",
+   "url": "https://investnews.com.br/negocios/ford-encerrara-producao-de-carros-na-alemanha-apos-quase-100-anos/",
+   "publicado": "2026-12-01T12:23:51+00:00",
+   "tickers": [],
+   "resumo": "Ford deixará de fabricar veículos de passeio em Colônia em 2028; decisão afetará 2.300 trabalhadores"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Mercado de petróleo pode ter excedente de 5 milhões de barris por dia em 2027",
+   "url": "https://investnews.com.br/economia/mercado-de-petroleo-pode-ter-excedente-de-5-milhoes-de-barris-por-dia-em-2027/",
+   "publicado": "2026-12-01T12:06:48+00:00",
+   "tickers": [],
+   "resumo": "Excesso de oferta pode pressionar os preços e levar países produtores a reduzir a produção de petróleo"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Vale (VALE3), Sabesp (SBSP3), Oncoclínicas (ONCO3) e mais: veja os destaques das empresas",
+   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/01/vale-vale3-sabesp-sbsp3-oncoclinicas-onco3-e-mais-veja-os-destaques-das-empresas.ghtml",
+   "publicado": "2026-12-01T11:23:17+00:00",
+   "tickers": [
+    "ALOS3",
+    "CSNA3",
+    "DXCO3",
+    "EQTL3",
+    "FLRY3",
+    "FRAS3",
+    "GGBR4",
+    "MRVE3",
+    "ONCO3",
+    "RAIZ4",
+    "SBSP3",
+    "UNIP6",
+    "VALE3"
+   ],
+   "resumo": "Nesta terça-feira (1°), em Nova York, a Vale realizará o Vale Day, encontro anual com analistas e investidores, em busca de dar flexibilidade ao negócio de minério de ferro e aumentar a frente de cobre. No evento, a mineradora irá anunciar novas metas de produção para os dois pro"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Operação da PF mira grupo suspeito de invadir sistemas de bancos",
+   "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/12/01/operacao-da-pf-mira-grupo-suspeito-de-invadir-sistemas-de-bancos.ghtml",
+   "publicado": "2026-12-01T10:53:01+00:00",
+   "tickers": [],
+   "resumo": "A Polícia Federal realiza, nesta terça-feira (1), a Operação Kill Switch, com o objetivo de combater ataques cibernéticos coordenados contra instituições financeiras públicas e privadas integrantes do Sistema Financeiro Nacional.\nForam cumpridos um mandado de prisão temporária, e"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Fala de Trabuco e emprego nos EUA testam apetite dos mercados",
+   "url": "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/12/01/fala-de-trabuco-e-emprego-nos-eua-testam-apetite-dos-mercados.ghtml",
+   "publicado": "2026-12-01T10:37:55+00:00",
+   "tickers": [],
+   "resumo": "Uma das principais agendas desta terça-feira (1º) é o almoço de fim de ano da Federação Brasileira de Bancos (Febraban). Além de reunir nomes centrais do mercado financeiro, como o atual ministro da Fazenda, Dario Durigan, e o presidente do Banco Central, Gabriel Galípolo, espera"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Bitcoin tem pior mês em 4 anos. O que esperar de dezembro?",
+   "url": "https://investnews.com.br/investimentos/bitcoin-tem-pior-mes-em-4-anos-o-que-esperar-de-dezembro/",
+   "publicado": "2026-12-01T10:24:20+00:00",
+   "tickers": [],
+   "resumo": "O cenário ainda aponta para alguma instabilidade neste mês e, possivelmente, novas quedas, segundo analistas"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Condomínio caro pesa no bolso e faz brasileiro descartar imóvel",
+   "url": "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/12/01/condominio-caro-pesa-no-bolso-e-faz-brasileiro-descartar-imovel.ghtml",
+   "publicado": "2026-12-01T10:18:45+00:00",
+   "tickers": [],
+   "resumo": "O valor do condomínio é considerado um fator decisivo na escolha de um imóvel para a maioria dos brasileiros (63%) e impacta tanto quem quer alugar quanto quem pretende comprar, aponta levantamento do DataZAP, fonte de inteligência imobiliária do Grupo OLX. \nO peso varia entre qu"
   },
   {
    "fonte": "Valor Investe",
@@ -20,19 +684,19 @@
   },
   {
    "fonte": "Brazil Journal",
-   "titulo": "Big Bets e Vivo investem na Khal, que automatiza call centers com AI",
-   "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
-   "publicado": "2026-12-01T09:50:00+00:00",
-   "tickers": [],
-   "resumo": "A Khal – uma startup que ajuda grandes empresas a implementar agentes de AI em suas operações de call center – acaba de fechar sua primeira rodada, ganhando fôlego para acelerar seus esforços comerciais e desenvolver um modelo proprietário de AI. A rodada seed, de R$ 10 milhões, "
-  },
-  {
-   "fonte": "Brazil Journal",
    "titulo": "E se a criptografia acabar?",
    "url": "https://braziljournal.com/e-se-a-criptografia-acabar",
    "publicado": "2026-12-01T09:50:00+00:00",
    "tickers": [],
    "resumo": "Os modelos de AI estão revolucionando a pesquisa na matemática – e para além dos debates acadêmicos, isso pode representar uma ameaça inédita para os métodos de criptografia que protegem desde as senhas na internet até sua conta bancária. Na semana passada, o presidente do Banco "
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Big Bets e Vivo investem na Khal, que automatiza call centers com AI",
+   "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
+   "publicado": "2026-12-01T09:50:00+00:00",
+   "tickers": [],
+   "resumo": "A Khal – uma startup que ajuda grandes empresas a implementar agentes de AI em suas operações de call center – acaba de fechar sua primeira rodada, ganhando fôlego para acelerar seus esforços comerciais e desenvolver um modelo proprietário de AI. A rodada seed, de R$ 10 milhões, "
   },
   {
    "fonte": "Brazil Journal",
@@ -59,60 +723,12 @@
    "resumo": "Tão logo o presidente Lula indicou Luiz Carlos Trabuco como seu futuro ministro da Fazenda, e diante da reação positiva dos mercados, começou a surgir nas redes sociais de políticos e eleitores de esquerda a versão de que o presidente do conselho de administração do Bradesco – um"
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta terça-feira (1º)",
-   "url": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-terca-feira-mlem-3/",
-   "publicado": "2026-12-01T09:30:00+00:00",
-   "tickers": [],
-   "resumo": "A agenda econômica desta terça-feira (1º) será marcada por uma série de indicadores de atividade que podem ajudar investidores a avaliar o ritmo de recuperação das principais economias globais. O destaque fica para a divulgação dos PMIs industriais da Europa, Reino Unido, Brasil "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Primeira Turma do STF rejeita pedido de Flávio e mantém suspensão de passaportes",
-   "url": "https://www.moneytimes.com.br/primeira-turma-do-stf-rejeita-pedido-de-flavio-e-mantem-suspensao-de-passaportes-fets/",
-   "publicado": "2026-12-01T09:24:00+00:00",
-   "tickers": [],
-   "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) recusou o agravo regimental do senador e ex-candidato derrotado à presidência da República, Flávio Bolsonaro (PL), contra a determinação de apreensão de seus passaportes. Os ministros apresentaram seus votos na sessão virtual ini"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Bolsas da Ásia fecham mistas após defesa de limites à IA limitar alta de ações de tecnologia",
-   "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-mistas-apos-defesa-de-limites-a-ia-limitar-alta-de-acoes-de-tecnologia-fets/",
-   "publicado": "2026-12-01T09:14:00+00:00",
-   "tickers": [],
-   "resumo": "As bolsas asiáticas fecharam sem direção única nesta terça-feira (1º). A defesa de limites ao desenvolvimento de modelos de inteligência artificial pelo CEO da Anthropic, Dario Amodei, moderou o otimismo em torno dos investimentos no setor. Apesar disso, a recuperação das ações l"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Tempo real: Ibovespa acompanha inflação no Brasil e relatório Jolts nos EUA; veja os destaques desta terça-feira (1)",
-   "url": "https://www.moneytimes.com.br/tempo-real-01-12-2026-davs-lils/",
-   "publicado": "2026-12-01T09:00:00+00:00",
-   "tickers": [],
-   "resumo": "Resumo: O Ibovespa (IBOV) acompanha hoje a divulgação do Índice de Gerentes de Compras (PMI) industrial do Brasil, dos EUA, do Reino Unido e da Zona do Euro. Porém, o destaque do dia fica por conta do elatório de vagas de emprego (JOLTS) de outubro dos Estados Unidos. Os investid"
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "Agenda de dividendos de dezembro: o mês mais movimentados de 2026",
    "url": "https://investnews.com.br/investimentos/agenda-de-dividendos-de-dezembro-o-mes-mais-movimentados-de-2026/",
    "publicado": "2026-12-01T09:00:00+00:00",
    "tickers": [],
    "resumo": "Entre os pagamentos, há oito empresas com dividend yield de dois dígitos"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Atividade industrial da Ásia se expande, mas perspectivas estão obscuras por incertezas relacionadas à inteligência artificial",
-   "url": "https://www.moneytimes.com.br/atividade-industrial-da-asia-se-expande-mas-perspectivas-estao-obscuras-por-incertezas-relacionadas-a-inteligencia-artificial-fets/",
-   "publicado": "2026-12-01T08:51:42+00:00",
-   "tickers": [],
-   "resumo": "A atividade industrial da Ásia se expandiu em novembro, segundo pesquisas divulgadas nesta terça-feira (1º), sugerindo que a queda acentuada dos mercados de ações, provocada por preocupações com a rentabilidade da inteligência artificial (IA), ainda não afetou a demanda global e "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Transpetro planeja novo terminal para o agro em MT e estuda apoio à Margem Equatorial",
-   "url": "https://www.moneytimes.com.br/transpetro-planeja-novo-terminal-para-o-agro-em-mt-e-estuda-apoio-a-margem-equatorial-fets/",
-   "publicado": "2026-12-01T08:21:00+00:00",
-   "tickers": [],
-   "resumo": "A Transpetro, subsidiária de transporte e logística da Petrobras, planeja construir um novo terminal no Centro-Oeste, em Rondonópolis (MT), como parte de uma estratégia para expandir a oferta de combustíveis ao agronegócio, ao mesmo tempo em que avalia alternativas para o petróle"
   },
   {
    "fonte": "InvestNews",
@@ -131,46 +747,12 @@
    "resumo": "Desvalorização se concentra nos SUVs, a categoria que a China mais ataca. Modelos de Jeep, Renault e Chevrolet estão mais em conta"
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Petróleo sobe mais de 2% com interrupções no Oriente Médio compensando preocupações com excesso de oferta",
-   "url": "https://www.moneytimes.com.br/petroleo-sobe-mais-de-2-com-interrupcoes-no-oriente-medio-compensando-preocupacoes-com-excesso-de-oferta-fets/",
-   "publicado": "2026-12-01T07:46:57+00:00",
-   "tickers": [],
-   "resumo": "Os preços do petróleo sobem mais de 2% nesta terça-feira (1º), à medida que os ataques a embarcações no Estreito de Ormuz compensaram os sinais de melhora na oferta de petróleo bruto. Os contratos futuros do petróleo Brent subiam US$ 1,82, ou 2,01%, para US$ 92,26 por barril, às "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Brasil e Venezuela concordam em conversar sobre dívida pendente de quase US$ 2 bilhões",
-   "url": "https://www.moneytimes.com.br/brasil-e-venezuela-concordam-em-conversar-sobre-divida-pendente-de-quase-us-2-bilhoes-fets/",
-   "publicado": "2026-12-01T07:18:37+00:00",
-   "tickers": [],
-   "resumo": "Os governos do Brasil e da Venezuela concordaram em discutir o pagamento de uma dívida pendente dos venezuelanos, informou declaração conjunta divulgada nesta segunda-feira (30). Assinada pelos ministros das Relações Exteriores dos dois países, a declaração menciona ainda a inici"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Globo e BTG lançam iniciativa para transformar gastos do cartão em doações recorrentes",
-   "url": "https://www.moneytimes.com.br/globo-e-btg-lancam-iniciativa-para-transformar-gastos-do-cartao-em-doacoes-recorrentes/",
-   "publicado": "2026-12-01T03:01:00+00:00",
-   "tickers": [],
-   "resumo": "A Globo e o BTG Pactual anunciaram uma parceria para incentivar doações recorrentes a organizações sociais por meio dos gastos do dia a dia. Batizada de Efeito 1%, a iniciativa permitirá que clientes do banco destinem automaticamente 1% do valor da fatura do cartão de crédito par"
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "Ibovespa sobe 6% e tem melhor mês desde janeiro; Magazine Luiza dispara 127%",
    "url": "https://investnews.com.br/investimentos/ibovespa-fecha-alta-30-11-2026/",
    "publicado": "2026-11-30T22:48:25+00:00",
    "tickers": [],
    "resumo": "Bolsa fecha em alta de 1% no último dia do mês com \"efeito Trabuco\" e acompanhando os índices dos EUA; varejista dispara 15% na sessão"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário RDCI11 conclui venda e caminha para liquidação",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-rdci11-venda-imoveis-liquidacao/",
-   "publicado": "2026-11-30T22:33:37+00:00",
-   "tickers": [
-    "RDCI11"
-   ],
-   "resumo": "Fundo imobiliário RDCI11 conclui venda e caminha para liquidaçãoFundo imobiliário RDCI11 (RBR Desenvolvimento Comercial I) vendeu nesta segunda-feira (30) os três últimos imóveis de seu portfólio por R$ 475 milhões, concluindo o ciclo de desinvestimentos e preparando a liquidação"
   },
   {
    "fonte": "InvestNews",
@@ -181,48 +763,12 @@
    "resumo": "Registro na categoria \"B\" da CVM aumenta o público das ofertas de debêntures enquanto o grupo busca alongar suas dívidas"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Raízen vende fatia no Paraguai por US$ 60 milhões e concentra negócios no Brasil",
-   "url": "https://investnews.com.br/negocios/raizen-vende-paraguai-60mi-2026/",
-   "publicado": "2026-11-30T22:27:27+00:00",
-   "tickers": [],
-   "resumo": "Venda dos 27,4% restantes na distribuidora da bandeira Shell foi paga à vista, três meses após a saída da Argentina"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Ibovespa tem segundo melhor mês do ano e Magalu (MGLU3) dispara mais de 120%",
-   "url": "https://www.suno.com.br/noticias/ibovespa-fechamento-mensal-magalu-mglu3/",
-   "publicado": "2026-11-30T22:18:53+00:00",
-   "tickers": [
-    "MGLU3"
-   ],
-   "resumo": "Ibovespa tem segundo melhor mês do ano e Magalu (MGLU3) dispara mais de 120%Novembro começou cercado de incertezas e terminou com um dos melhores resultados da Bolsa brasileira em 2026. Nesta segunda-feira (30), o Ibovespa avançou 1,01%, aos 178.348,24 pontos, encerrando o mês co"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "O que rendeu mais de 20% em apenas um mês? Confira os melhores investimentos de novembro",
    "url": "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/11/30/o-que-rendeu-mais-de-20percent-em-apenas-um-mes-confira-os-melhores-investimentos-de-novembro.ghtml",
    "publicado": "2026-11-30T22:16:18+00:00",
    "tickers": [],
    "resumo": "Plot twist no mercado: os grandes perdedores de outubro se tornaram os grandes vencedores de novembro. Depois de amargarem perdas expressivas com a reação do mercado financeiro ao resultado das eleições presidenciais, os índices de ações dos setores imobiliário e de consumo e de "
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Sob pressão do aço chinês, Gerdau corta em 40% verba para expansão e modernização",
-   "url": "https://investnews.com.br/negocios/gerdau-orcamento-2027-aco-queda/",
-   "publicado": "2026-11-30T22:05:44+00:00",
-   "tickers": [],
-   "resumo": "Orçamento global de 2027 soma R$ 4,2 bilhões, dos quais R$ 3 bilhões vão para a manutenção das usinas"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "IFIX avança 0,74% e BPML11 sobe mais de 10% no pregão",
-   "url": "https://www.suno.com.br/noticias/ifix-alta-bpml11-dispara-fundos-imobiliarios/",
-   "publicado": "2026-11-30T22:00:22+00:00",
-   "tickers": [
-    "BPML11"
-   ],
-   "resumo": "IFIX avança 0,74% e BPML11 sobe mais de 10% no pregãoO IFIX, índice que reúne os principais fundos imobiliários negociados na B3, fechou nesta segunda-feira (30) em 3.691,10 pontos, alta de 0,74%. O destaque da sessão ficou com o BPML11, fundo BTG Pactual Shoppings, que disparou "
   },
   {
    "fonte": "Valor Investe",
@@ -260,30 +806,12 @@
    "resumo": "Em um mês marcado por fortes turbulências nos mercados financeiros, as ações de empresas que mais sofrem com os juros elevados no Brasil deram a volta por cima. Entre as dez maiores altas do Ibovespa, principal índice da bolsa brasileira, em novembro, predominam papéis de companh"
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário CTXT11 encerra outubro com vacância total",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-ctxt11-vacancia-total-outubro/",
-   "publicado": "2026-11-30T21:16:55+00:00",
-   "tickers": [
-    "CTXT11"
-   ],
-   "resumo": "Fundo imobiliário CTXT11 encerra outubro com vacância totalO fundo imobiliário Centro Têxtil Internacional (CTXT11), administrado pela Rio Bravo Investimentos, encerrou outubro de 2025 com vacância de 100% e sem distribuir rendimentos aos cotistas. O resultado negativo de R$ 726,"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Contratos de agronegócio devem ser os primeiros em apostas preditivas, diz presidente de CVM",
    "url": "https://valorinveste.globo.com/mercados/derivativos/noticia/2026/11/30/contratos-de-agronegocio-devem-ser-os-primeiros-em-apostas-preditivas-diz-presidente-de-cvm.ghtml",
    "publicado": "2026-11-30T21:05:00+00:00",
    "tickers": [],
    "resumo": "Os contratos do agronegócio devem ser os primeiros a sair, assim que a regulamentação das apostas preditivas entrarem em vigor, afirmou o presidente da Comissão de Valores Mobiliários, Otto Lobo, durante o evento de celebração aos 50 anos da autarquia. \"O agro é enorme no Brasil,"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Anthropic adia treinamento de nova IA após corrigir 18 mil falhas de segurança",
-   "url": "https://www.suno.com.br/noticias/anthropic-adia-treinamento-ia-falhas-seguranca-mt/",
-   "publicado": "2026-11-30T20:46:00+00:00",
-   "tickers": [],
-   "resumo": "Anthropic adia treinamento de nova IA após corrigir 18 mil falhas de segurançaA Anthropic adiou o pré-treinamento de seu próximo modelo em pelo menos seis semanas para aprimorar os mecanismos de segurança, uma vez que o CEO Dario Amodei continua a expressar preocupações sobre a s"
   },
   {
    "fonte": "Valor Investe",
@@ -294,92 +822,12 @@
    "resumo": "As debêntures incentivadas passaram por um processo de correção nos preços e subida das taxas recentemente, porque os investidores fugiram dessa categoria de crédito privado para títulos de volatilidade menor, como os emitidos pelos bancos. Assim, as debêntures incentivadas estão"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "ETFs no Brasil e no exterior: entenda as regras do Imposto de Renda",
-   "url": "https://investnews.com.br/investimentos/imposto-sobre-etf-bdr-exterior/",
-   "publicado": "2026-11-30T20:12:40+00:00",
-   "tickers": [],
-   "resumo": "Alíquota, prazo de pagamento e regra dos dividendos mudam conforme o caminho do investidor"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Bitcoin desaba 25% em novembro e tem pior desempenho mensal em quatro anos; e agora?",
    "url": "https://valorinveste.globo.com/mercados/cripto/noticia/2026/11/30/bitcoin-desaba-25percent-em-novembro-e-tem-pior-desempenho-mensal-em-quatro-anos-e-agora.ghtml",
    "publicado": "2026-11-30T20:01:41+00:00",
    "tickers": [],
    "resumo": "O Bitcoin (BTC) encerra novembro com desvalorização de cerca de 25%, a maior queda mensal desde junho de 2022, quando o colapso do ecossistema Terra/Luna desencadeou uma crise de confiança no mercado de criptoativos. Com o desempenho deste mês, acumula perda de cerca de 35% em 20"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "LMAI11 aciona Justiça contra locatária inadimplente em Jarinu",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-lmai11-acao-inquilino-inadimplente/",
-   "publicado": "2026-11-30T19:50:16+00:00",
-   "tickers": [
-    "LMAI11"
-   ],
-   "resumo": "LMAI11 aciona Justiça contra locatária inadimplente em JarinuO fundo imobiliário LMAI11 (Labina Multi Ativos Imobiliários) ajuizou uma ação de despejo contra a Unistamp, locatária de um galpão industrial em Jarinu (SP), por inadimplência. A medida, divulgada pela gestão em comuni"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "A conta chegou à Rua Javari: Juventus da Mooca tem estádio penhorado por dívida milionária",
-   "url": "https://www.suno.com.br/noticias/juventus-da-mooca-rua-javari-estadio-penhorado/",
-   "publicado": "2026-11-30T19:40:35+00:00",
-   "tickers": [],
-   "resumo": "A conta chegou à Rua Javari: Juventus da Mooca tem estádio penhorado por dívida milionáriaA Rua Javari já foi palco de um dos gols mais famosos de Pelé. Agora, o endereço histórico do futebol paulista entrou em uma disputa bem menos gloriosa. A Justiça de São Paulo determinou a p"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário FATN11 compra prédio em Pinheiros, SP",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-compra-predio-pinheiros-lucro/",
-   "publicado": "2026-11-30T19:37:09+00:00",
-   "tickers": [
-    "FATN11"
-   ],
-   "resumo": "Fundo imobiliário FATN11 compra prédio em Pinheiros, SPO fundo imobiliário FATN11 (BRC Renda Corporativa) comprou em outubro o Edifício Palaia, em Pinheiros, São Paulo, e concluiu a primeira etapa da venda de escritórios no Edifício Atrium Jardins, com ganho de capital de cerca d"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário GATT11 avança em oferta de R$ 550 milhões",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-gatt11-oferta-inter-dtvm/",
-   "publicado": "2026-11-30T19:22:40+00:00",
-   "tickers": [
-    "GATT11"
-   ],
-   "resumo": "Fundo imobiliário GATT11 avança em oferta de R$ 550 milhõesO fundo imobiliário GATT11 (Gatti Logística), administrado pela Inter DTVM e gerido pela AF Invest Real Estate, avança nos preparativos para estrear na B3 com oferta pública inicial de até R$ 550 milhões, via emissão de 5"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Kepler Weber (KEPL3) recebe oferta de R$ 460 milhões; o que muda para as ações?",
-   "url": "https://www.suno.com.br/noticias/kepler-weber-kepl3-oferta-mubadala-acoes/",
-   "publicado": "2026-11-30T18:30:22+00:00",
-   "tickers": [
-    "KEPL3"
-   ],
-   "resumo": "Kepler Weber (KEPL3) recebe oferta de R$ 460 milhões; o que muda para as ações?A Kepler Weber (KEPL3) entrou no radar de um investidor de peso internacional. Um fundo ligado à Mubadala Capital, gestora de investimentos de Abu Dhabi, apresentou uma oferta pública para comprar até "
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Com recuperação extrajudicial encaminhada, Braskem deve pagar mais para antecipar recebíveis",
-   "url": "https://investnews.com.br/negocios/braskem-fidc-juros-mais-altos/",
-   "publicado": "2026-11-30T18:05:24+00:00",
-   "tickers": [],
-   "resumo": "Com juros mais altos, novo FIDC prevê captar R$ 600 milhões para uma operação que faz parte da rotina da petroquímica desde 2003"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Inflação em alta e juros elevados reforçam a janela de oportunidade no Tesouro IPCA+",
-   "url": "https://investnews.com.br/investimentos/inflacao-em-alta-e-juros-elevados-reforcam-a-janela-de-oportunidade-no-tesouro-ipca/",
-   "publicado": "2026-11-30T17:32:38+00:00",
-   "tickers": [],
-   "resumo": "Especialistas recomendam títulos Tesouro IPCA+ com vencimentos de médio prazo"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Dívida pública bate maior nível desde 2021 e mostra o desafio de Trabuco na Fazenda",
-   "url": "https://investnews.com.br/economia/divida-publica-maior-desde21-trabuco/",
-   "publicado": "2026-11-30T17:27:22+00:00",
-   "tickers": [],
-   "resumo": "Endividamento chegou a R$ 11,3 trilhões em outubro, o equivalente a 83,7% do PIB"
   },
   {
    "fonte": "Valor Investe",
@@ -404,62 +852,6 @@
    "resumo": "A Comissão de Valores Mobiliários (CVM) planeja regular as apostas dos mercados preditivos até o fim de 2026, afirmou Otto Lobo, presidente da autarquia, em um evento de celebração aos 50 anos da CVM nesta segunda-feira (30). “É uma oportunidade que temos de regular um novo merca"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Embraer trava queda de braço com acionistas por bônus de executivos",
-   "url": "https://investnews.com.br/negocios/embraer-enfrenta-oposicao-de-acionistas-a-plano-de-bonus/",
-   "publicado": "2026-11-30T16:03:06+00:00",
-   "tickers": [],
-   "resumo": "Fabricante quer pagar executivos em ações para conter bônus que custaram US$ 244 milhões em 2025"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Vietnamita VinFast compra fábrica da Mercedes e Nissan no México",
-   "url": "https://investnews.com.br/negocios/vinfast-compra-mercedes-nissan-mexico/",
-   "publicado": "2026-11-30T15:51:02+00:00",
-   "tickers": [],
-   "resumo": "Montadora de elétricos paga US$ 370 milhões e quer atender México e outros mercados da região"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Argentina confirma projeto de gás de US$ 24 bilhões, um dos maiores da América Latina",
-   "url": "https://investnews.com.br/negocios/ypf-confirma-projeto-de-gas-us-24-bilhoes/",
-   "publicado": "2026-11-30T15:34:39+00:00",
-   "tickers": [],
-   "resumo": "Sócios apostam que regras de Milei vão sobreviver à eleição presidencial do ano que vem"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Equipe de Lula quer nova PEC de ajuste fiscal nesta semana, antes do novo Senado",
-   "url": "https://investnews.com.br/economia/equipe-lula-nova-pec-ajuste-fiscal/",
-   "publicado": "2026-11-30T15:12:51+00:00",
-   "tickers": [],
-   "resumo": "Opções incluem limite a emendas e gatilhos de gastos, mas regra do salário mínimo fica de fora"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "De menor aprendiz a empresário da saúde: o self-made man por trás da nova caneta emagrecedora no Brasil",
-   "url": "https://investnews.com.br/negocios/anvisa-caneta-obesidade-althaia/",
-   "publicado": "2026-11-30T14:14:12+00:00",
-   "tickers": [],
-   "resumo": "Jairo Yamamoto começou no Banco do Brasil, comandou a Medley de Xandy Negrão e agora projeta R$ 300 milhões em vendas com a Moduclick"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Anvisa aprova semaglutida sintética para emagrecimento; veja diferença para Ozempic",
-   "url": "https://investnews.com.br/economia/anvisa-aprova-semaglutida-sintetica-para-emagrecimento-veja-diferenca-para-ozempic/",
-   "publicado": "2026-11-30T13:45:28+00:00",
-   "tickers": [],
-   "resumo": "Moduclick, da farmacêutica Althaia, é o primeiro medicamento da categoria aprovado no Brasil para controle de peso"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Ford vê potencial na Venezuela com recuperação gradual do setor",
-   "url": "https://investnews.com.br/negocios/ford-ve-potencial-na-venezuela-com-recuperacao-gradual-do-setor/",
-   "publicado": "2026-11-30T13:28:53+00:00",
-   "tickers": [],
-   "resumo": "Ford vê avanço do mercado venezuelano, mas não planeja retomar a produção local no curto prazo"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Tem ações do Itaú (ITUB3; ITUB4)? Veja quanto vai cair na sua conta em 2027",
    "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/11/30/tem-acoes-do-itau-itub3-itub4-veja-quanto-vai-cair-na-sua-conta-em-2027.ghtml",
@@ -471,52 +863,12 @@
    "resumo": "O Itaú Unibanco (ITUB3; ITUB4) anunciou nesta segunda-feira (30) o calendário de pagamento de juros sobre o capital próprio (JCP) mensais referentes ao exercício de 2027. \nO valor bruto será de R$ 0,018182 por ação. Com a retenção de 17,5% de Imposto de Renda na fonte, o pagament"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Primeira parcela do 13º salário deve ser paga até esta segunda-feira; veja quem tem direito",
-   "url": "https://investnews.com.br/economia/primeira-parcela-do-13o-salario-deve-ser-paga-ate-esta-segunda-feira-veja-quem-tem-direito/",
-   "publicado": "2026-11-30T13:01:47+00:00",
-   "tickers": [],
-   "resumo": "Pagamento pode ser antecipado, mas prazo legal termina hoje; segunda parcela deve ser depositada em dezembro"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Receita paga R$ 666 milhões em restituições da malha fina nesta segunda-feira",
-   "url": "https://investnews.com.br/financas/receita-paga-r-666-milhoes-em-restituicoes-da-malha-fina-nesta-segunda-feira/",
-   "publicado": "2026-11-30T12:52:01+00:00",
-   "tickers": [],
-   "resumo": "Pagamento contempla 223,7 mil contribuintes que regularizaram pendências com o Fisco"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Tesouro Direto hoje: prefixados caem, mas IPCA+ sobe com ajuste de expectativa de inflação",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-caem-ipca-sobe-30112026/",
-   "publicado": "2026-11-30T12:42:51+00:00",
-   "tickers": [],
-   "resumo": "Papéis com juro fixo ficam mais caros e quem já aplicou neles ganha. Veja a simulação em reais e a tabela."
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Boletim Focus: projeção de inflação sobe e mercado vê dólar mais alto",
    "url": "https://valorinveste.globo.com/mercados/moedas-e-juros/noticia/2026/11/30/boletim-focus-projecao-de-inflacao-sobe-e-mercado-ve-dolar-mais-alto.ghtml",
    "publicado": "2026-11-30T11:56:44+00:00",
    "tickers": [],
    "resumo": "A expectativa dos economistas para a inflação, o dólar e os juros de longo prazo voltou a subir, enquanto a previsão para o crescimento da economia brasileira em 2027 caiu para abaixo de 1%, segundo o Boletim Focus divulgado nesta segunda-feira (30) pelo Banco Central (BC).\nAs re"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Porto atrai investimento de US$ 80 milhões da IFC, do Banco Mundial, para sua empresa de saúde",
-   "url": "https://investnews.com.br/negocios/porto-seguro-anuncia-investimento-de-us-80-milhoes-da-ifc-do-banco-mundial/",
-   "publicado": "2026-11-30T11:54:51+00:00",
-   "tickers": [],
-   "resumo": "O braço de investimentos do Banco Mundial se tornou o primeiro investidor minoritário da Porto Saúde"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Comerc exerce opções e vende participação em complexos eólicos da Casa dos Ventos",
-   "url": "https://investnews.com.br/negocios/comerc-exerce-opcoes-e-vende-participacao-em-complexos-eolicos-da-casa-dos-ventos/",
-   "publicado": "2026-11-30T11:54:48+00:00",
-   "tickers": [],
-   "resumo": "Comercializadora de energia acionou cláusulas contratuais firmadas entre 2019 e 2021 para vender fatias por R$ 622,4 mi"
   },
   {
    "fonte": "Valor Investe",
@@ -543,14 +895,6 @@
    "publicado": "2026-11-30T10:39:15+00:00",
    "tickers": [],
    "resumo": "A semana começa em clima mais leve nos mercados após a confirmação, na semana passada, de Luiz Carlos Trabuco para chefiar o Ministério da Fazenda a partir de 2027. O nome do presidente do Conselho do Bradesco foi bem recebido nas últimas sessões por ser visto como mais alinhado "
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Stablecoins perdem quase US$ 20 bilhões no ano. E o bitcoin sente",
-   "url": "https://investnews.com.br/investimentos/stablecoins-perdem-quase-us-20-bilhoes-no-ano-e-o-bitcoin-sente/",
-   "publicado": "2026-11-30T10:32:01+00:00",
-   "tickers": [],
-   "resumo": "Movimento sinaliza que investidores estão retirando dinheiro das criptomoedas para buscar oportunidades em outros mercados"
   },
   {
    "fonte": "Brazil Journal",
@@ -601,22 +945,6 @@
    "resumo": "Optei por não escrever sobre a indicação de Luiz Trabuco para o ministério da Fazenda porque preciso digerir melhor essa surpresa. Entender se teremos algo mais assemelhado a Lula I ou Dilma II. Prometo, em breve, emitir minhas considerações. Nesta coluna vou de mercado externo.\n"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Rotação de ações na bolsa: as empresas que ganham fôlego com o ‘efeito Trabuco’",
-   "url": "https://investnews.com.br/investimentos/rotacao-de-acoes-efeito-trabuco/",
-   "publicado": "2026-11-30T09:30:00+00:00",
-   "tickers": [],
-   "resumo": "Bancos, construtoras e empresas mais endividadas estão entre as recomendações de analistas com o esperado menor risco fiscal"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Segunda parcela do 13º salário 2026: quando cai e quais são os descontos?",
-   "url": "https://investnews.com.br/economia/segunda-parcela-do-13o-salario-2026/",
-   "publicado": "2026-11-30T09:28:00+00:00",
-   "tickers": [],
-   "resumo": "Pagamento do 13º salário deve ocorrer dois dias antes do prazo legal"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Mercado volta no tempo e agora aposta no corte dos juros",
    "url": "https://valorinveste.globo.com/blogs/marcelo-dagosto/post/2026/11/mercado-volta-no-tempo-e-agora-aposta-no-corte-dos-juros.ghtml",
@@ -625,296 +953,12 @@
    "resumo": "Depois de muita volatilidade durante o período eleitoral, as projeções de mercado voltaram a levar em conta a queda das taxas de juros. Os contratos de DI futuro negociados na B3 indicam, agora, que a taxa Selic vai ser de 13,5% para o ano de 2027 e de 13,25% para 2028.\nNo começo"
   },
   {
-   "fonte": "Valor Investe",
-   "titulo": "Maior parte das gestoras possui nível médio de governança e as grandes têm as melhores práticas",
-   "url": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/11/30/maior-parte-das-gestoras-possui-nivel-medio-de-governanca-e-as-grandes-tem-as-melhores-praticas.ghtml",
-   "publicado": "2026-11-30T09:00:00+00:00",
-   "tickers": [],
-   "resumo": "O setor de investimentos no Brasil apresenta hoje um nível intermediário de governança corporativa. É o que mostra uma pesquisa inédita da Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais (Anbima) à qual o Valor Investe teve acesso. O levantamento feito e"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Eles prometeram doar até 80% da renda por toda a vida. Agora, alguns são bilionários da IA",
-   "url": "https://investnews.com.br/the-wall-street-journal/eles-prometeram-doar-10-da-renda-agora-sao-bilionarios-da-inteligencia-artificial/",
-   "publicado": "2026-11-30T08:07:00+00:00",
-   "tickers": [],
-   "resumo": "Dario Amodei, da Anthropic: promessa que começou com 23 pessoas se tornou um movimento global com 11.500 participantes"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Porções menores e mais churrasco: as estratégias de um Natal atípico para JBS e MBRF",
-   "url": "https://investnews.com.br/negocios/o-natal-2026-jbs-mbrf/",
-   "publicado": "2026-11-30T08:00:00+00:00",
-   "tickers": [],
-   "resumo": "Frigoríficos discutem o efeito das canetas emagrecedoras nas vendas, com o orçamento das famílias sob pressão"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Não recebeu a primeira parcela do décimo terceiro? Saiba o que fazer",
-   "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/11/30/nao-recebeu-a-primeira-parcela-do-decimo-terceiro-saiba-o-que-fazer.ghtml",
-   "publicado": "2026-11-30T03:00:34+00:00",
-   "tickers": [],
-   "resumo": "Termina nesta segunda-feira (30) o prazo limite para o pagamento da primeira parcela do décimo terceiro salário de 2026. A segunda parcela, por sua vez, deve ser paga pelas empresas até o dia 20 de dezembro.\nLEIA TAMBÉM:\n- Primeira parcela do 13º deve ser paga até hoje; quem tem "
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Primeira parcela do décimo terceiro salário deve ser paga hoje; veja quem tem direito e como calcular",
-   "url": "https://valorinveste.globo.com/educacao-financeira/noticia/2026/11/30/primeira-parcela-do-decimo-terceiro-salario-deve-ser-paga-hoje-veja-quem-tem-direito-e-como-calcular.ghtml",
-   "publicado": "2026-11-30T03:00:27+00:00",
-   "tickers": [],
-   "resumo": "A primeira parcela do décimo terceiro salário de 2026 deve ser paga hoje pelas empresas e empregadores. E a segunda parcela, que vem com descontos de INSS e Imposto de Renda, deve cair na conta até 20 de dezembro.\nVEJA TAMBÉM:\n- Não recebeu a primeira parcela do décimo terceiro? "
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Mutirão de negociação de dívidas com bancos termina hoje; veja como participar",
-   "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/11/30/mutirao-de-negociacao-de-dividas-com-bancos-termina-hoje-veja-como-participar.ghtml",
-   "publicado": "2026-11-30T03:00:01+00:00",
-   "tickers": [],
-   "resumo": "Consumidores brasileiros com dívidas em bancos e instituições financeiras poderão renegociar, até esta segunda-feira (30), os débitos junto ao mutirão nacional de negociação de dívidas e orientação financeira, que acaba hoje. \nA iniciativa, que conta com mais de 160 instituições,"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "De volta ao comando da Nvidia, Jensen Huang enfrenta um Congresso hostil",
-   "url": "https://investnews.com.br/negocios/nvidia-jensen-huang-congresso-hostil/",
-   "publicado": "2026-11-29T19:59:32+00:00",
-   "tickers": [],
-   "resumo": "Parlamentares dos EUA cobram explicações sobre suspeitas de contrabando de chips para a China"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Opep+ prorroga revisão da capacidade de produção até 2027, dizem delegados",
-   "url": "https://investnews.com.br/economia/opep-prorroga-revisao-producao-2027/",
-   "publicado": "2026-11-29T19:36:25+00:00",
-   "tickers": [],
-   "resumo": "A Opep+ adiou para o ano que vem a conclusão de uma revisão controversa da capacidade de produção de petróleo de cada integrante do grupo, segundo três delegados que pediram para não ser identificados. O grupo pretendia usar os resultados da auditoria, realizada ao longo do últim"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "Estou bem desde que — by Pedro Vinicio",
    "url": "https://braziljournal.com/estou-bem-desde-que-by-pedro-vinicio",
    "publicado": "2026-11-29T18:02:00+00:00",
    "tickers": [],
    "resumo": "Ver o último."
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Ninguém acerta as seis dezenas da Mega-Sena 3092, e prêmio acumula R$ 88 milhões; veja números sorteados",
-   "url": "https://valorinveste.globo.com/loterias/noticia/2026/11/29/resultado-da-mega-sena-3092-hoje-veja-numeros-sorteados.ghtml",
-   "publicado": "2026-11-29T14:40:29+00:00",
-   "tickers": [],
-   "resumo": "O resultado da Mega-Sena 3092 com prêmio de R$ 79,8 milhões foi divulgado neste domingo (29) em São Paulo, e ninguém acertou as seis dezenas. Com isso o prêmio acumulado vai a R$ 88 milhões no próximo sorteio que será realizado na terça-feira (1º).\nOs números sorteados hoje foram"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "OPINIÃO. Resgatando Fernando Henrique e seu lugar na História",
-   "url": "https://braziljournal.com/opiniao-resgatando-fernando-henrique-e-seu-lugar-na-historia",
-   "publicado": "2026-11-29T09:50:00+00:00",
-   "tickers": [],
-   "resumo": "Em 20 de janeiro de 1993, ao entrar pela primeira vez no Salão Oval como presidente, Bill Clinton encontrou sobre a mesa um bilhete manuscrito. Era de George H. W. Bush, o homem que ele acabara de derrotar. Bush desejava sorte ao sucessor, pedia que não se deixasse abater pelos c"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "Em ‘Rather’, a carreira de um totem do telejornalismo americano",
-   "url": "https://braziljournal.com/em-rather-a-carreira-de-um-totem-do-telejornalismo-americano",
-   "publicado": "2026-11-29T09:50:00+00:00",
-   "tickers": [],
-   "resumo": "Lugar de repórter é na rua, reza a máxima do jornalismo. Para Dan Rather, o icônico repórter e âncora que ao longo de décadas foi uma das figuras mais combativas e influentes do telejornalismo nos EUA, essa sempre foi uma premissa lapidar de seu exercício da profissão."
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "A “greve das cores” que causou uma virada estética",
-   "url": "https://braziljournal.com/a-greve-das-cores-que-causou-uma-virada-estetica",
-   "publicado": "2026-11-29T03:25:00+00:00",
-   "tickers": [],
-   "resumo": "O Brasil já viveu todo tipo de planos e medidas econômicas – mas raramente uma delas atingiu a produção artística tão direta e profundamente quanto o que aconteceu entre 1953/54. Naquela época – um período traumático para o País que culminaria com o suicídio de Getúlio Vargas em "
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "A matemática da vida – e as provas que ninguém entende",
-   "url": "https://braziljournal.com/a-matematica-da-vida-e-as-provas-que-ninguem-entende",
-   "publicado": "2026-11-29T03:25:00+00:00",
-   "tickers": [],
-   "resumo": "CAMPINA GRANDE – Numa noite de sexta-feira, levei meus três filhos para ver a inauguração da iluminação de Natal no Parque do Açude Novo, aqui em minha cidade. Enquanto a gente admirava as luzes, comprei pipoca de seu Pedrosa, um vendedor que empurrava o carrinho no meio da multi"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "OPINIÃO. Para além da maioridade penal: reformas simples e necessárias",
-   "url": "https://braziljournal.com/opiniao-para-alem-da-maioridade-penal-reformas-simples-e-necessarias",
-   "publicado": "2026-11-29T03:24:00+00:00",
-   "tickers": [],
-   "resumo": "A sala de audiências é fria, e os 19º C impostos pelo ar condicionado central do Fórum contrastam com os 40º lá fora. Vitinho, um adolescente de 15 anos, está ao lado de seu defensor, encarando o juiz e o promotor. A mãe, dona Mariluce, sentada no fundo, segura a bolsa no colo co"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "OPINIÃO. Toda sucessão deve ser conversada. Foque na TIR da união familiar",
-   "url": "https://braziljournal.com/opiniao-toda-sucessao-deve-ser-conversada-foque-na-tir-da-uniao-familiar",
-   "publicado": "2026-11-28T08:44:00+00:00",
-   "tickers": [],
-   "resumo": "Em operações de compra e venda de participações societárias, os chamados M&amp;As, nós, advogados, gastamos um bom tempo discutindo o acordo de acionistas. Quem manda na sociedade, como entrar e sair dela e o que acontece se os sócios não se entenderem. Como bem resume Paulo Ceza"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "Mubadala anuncia OPA para chegar a 45% da Kepler Weber",
-   "url": "https://braziljournal.com/breaking-mubadala-anuncia-opa-para-chegar-a-45-da-kepler-weber",
-   "publicado": "2026-11-28T03:16:00+00:00",
-   "tickers": [],
-   "resumo": "O Mubadala Capital acaba de anunciar uma oferta pública para comprar até 35% do capital da Kepler Weber, a maior fabricante de equipamentos para armazenagem de grãos da América Latina. A gestora de ativos alternativos do fundo soberano de Abu Dhabi está oferecendo R$ 7,50 por açã"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "B3 e grandes bancos entram na blockchain com a stablecoin Open BRL",
-   "url": "https://braziljournal.com/b3-e-grandes-bancos-entram-na-blockchain-com-a-stablecoin-open-brl",
-   "publicado": "2026-11-27T22:39:00+00:00",
-   "tickers": [],
-   "resumo": "É um marco da tecnologia cripto sendo abraçada pelas finanças tradicionais. A B3 e seis dos maiores bancos do País anunciaram hoje a criação da Open BRL – uma stablecoin atrelada ao real para explorar, em uma mesma infraestrutura compartilhada, os recursos e as aplicações do ativ"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Dólar derrete com efeito Trabuco, mas o alívio do mercado vai seguir ajudando os ativos?",
-   "url": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/11/27/dolar-derrete-com-efeito-trabuco-mas-o-alivio-do-mercado-vai-seguir-ajudando-os-ativos.ghtml",
-   "publicado": "2026-11-27T21:37:28+00:00",
-   "tickers": [],
-   "resumo": "O alívio do mercado com a notícia de que o banqueiro Luiz Carlos Trabuco assumirá o comando do Ministério da Fazenda fez os juros futuros e o dólar derreterem nesta sexta-feira (27). Já o Ibovespa destoou e encerrou estável , pressionado pela forte baixa das ações da Petrobras e "
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Tesouro Direto: Prefixados e títulos atrelados à inflação ganham espaço entre investidores",
-   "url": "https://valorinveste.globo.com/produtos/renda-fixa/tesouro-direto/noticia/2026/11/27/tesouro-direto-prefixados-e-titulos-atrelados-a-inflacao-ganham-espaco-entre-investidores.ghtml",
-   "publicado": "2026-11-27T19:36:09+00:00",
-   "tickers": [],
-   "resumo": "Os títulos públicos prefixados e os atrelados à inflação ganharam espaço na carteira de novos investimentos dos brasileiros em outubro. Embora ainda sejam os preferidos dos investidores do Tesouro Direto, os papéis vinculados à taxa Selic passaram a responder por menos da metade "
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Fictor teria inflado patrimônio em quase R$ 1 bilhão; o que isso significa para investidores?",
-   "url": "https://valorinveste.globo.com/mercados/noticia/2026/11/27/fictor-teria-inflado-patrimonio-em-quase-r-1-bilhao-o-que-isso-significa-para-investidores.ghtml",
-   "publicado": "2026-11-27T19:11:33+00:00",
-   "tickers": [],
-   "resumo": "As investigações sobre o Grupo Fictor, que ficou conhecido pela frustrada tentativa de comprar o Banco Master, levantam dúvidas sobre a real capacidade financeira do conglomerado de honrar seus compromissos com investidores. O grupo, em recuperação judicial, acumula uma dívida de"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Por que o UBS compara Trabuco na Fazenda ao desafio de Joaquim Levy",
-   "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/noticia/2026/11/27/por-que-ubs-compara-trabuco-na-fazenda-ao-desafio-de-joaquim-levy.ghtml",
-   "publicado": "2026-11-27T14:23:26+00:00",
-   "tickers": [],
-   "resumo": "A escolha de Luiz Carlos Trabuco para o Ministério da Fazenda é vista como positiva para o mercado financeiro, mas o principal diferencial da indicação está menos no currículo do novo ministro e mais nas condições políticas para sua atuação, avalia o UBS em relatório divulgado ne"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Tesouro Direto: taxas caem forte com 'efeito Trabuco' e IPCA+ paga até 7,35%",
-   "url": "https://valorinveste.globo.com/produtos/renda-fixa/tesouro-direto/noticia/2026/11/27/tesouro-direto-taxas-caem-trabuco-fazenda.ghtml",
-   "publicado": "2026-11-27T13:08:05+00:00",
-   "tickers": [],
-   "resumo": "As taxas dos títulos do Tesouro Direto registraram queda significativa nesta sexta-feira (27), na esteira da escolha do presidente do conselho do Bradesco, Luiz Carlos Trabuco, para assumir o Ministério da Fazenda, embora tenham aliviado a pressão ante o forte recuo observado pel"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Bradesco (BBDC4) dispara com Trabuco na Fazenda; o que muda para a ação?",
-   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/11/27/bradesco-trabuco-ida-fazenda-o-que-muda-no-banco.ghtml",
-   "publicado": "2026-11-27T12:43:11+00:00",
-   "tickers": [
-    "BBAS3",
-    "BBDC4",
-    "BPAC11",
-    "ITUB4"
-   ],
-   "resumo": "No pregão desta sexta-feira (27), as ações do Bradesco seguiram surfando na euforia dos investidores diante da nomeação de Luiz Carlos Trabuco, presidente do Conselho do banco, para chefiar o Ministério da Fazenda no governo Lula 4. Só ontem, o papel preferencial (BBDC4), o mais "
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Dólar tem maior queda semanal desde 2008, pressiona Vale e Petrobras, e Ibovespa fica no zero a zero",
-   "url": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/11/27/dolar-e-ibovespa-hoje-escolha-de-trabuco-para-fazenda-27-11-2026.ghtml",
-   "publicado": "2026-11-27T11:59:21+00:00",
-   "tickers": [
-    "BLUE3",
-    "PETR4",
-    "VALE3"
-   ],
-   "resumo": "A confirmação de Luiz Carlos Trabuco, presidente do Conselho do Bradesco, para chefiar o Ministério da Fazenda no governo Lula 4 trouxe euforia ao mercado brasileiro, fazendo o Ibovespa disparar pela manhã e a cotação de dólar registrar a maior queda semanal desde 2008. O tombo d"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "'Efeito Trabuco' faz empresas da B3 ganharem R$ 232 bi em 1 dia",
-   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/11/27/efeito-trabuco-faz-empresas-da-b3-ganharem-r-232-bi-em-1-dia.ghtml",
-   "publicado": "2026-11-27T11:57:04+00:00",
-   "tickers": [],
-   "resumo": "Mesmo antes de ter o martelo batido sobre assumir o Ministério da Fazenda, o nome de Luiz Carlos Trabuco já trouxe efeitos positivos para o mercado. Com o nome mais forte cogitado nos últimos dias para chefiar a pasta, o movimento trouxe ânimo para os mercados e uma forte recuper"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Brava (BRAV3), Taesa (TAEE11), CSN (CSNA3) e mais: veja os destaques das empresas",
-   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/11/27/brava-brav3-taesa-taee11-csn-csna3-e-mais-veja-os-destaques-das-empresas.ghtml",
-   "publicado": "2026-11-27T11:12:21+00:00",
-   "tickers": [
-    "AXIA3",
-    "BRAV3",
-    "CSNA3",
-    "DXCO3",
-    "EMAE3",
-    "FRAS3",
-    "SBSP3",
-    "TAEE11",
-    "TCSA3",
-    "TPIS3"
-   ],
-   "resumo": "A Brava Energia anunciou nesta quinta-feira (26) o início da produção do Poço PPT-53, no Campo Papa-Terra, após a autorização do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama).\nAxia (AXIA3)\nO conselho de administração da Axia Energia aprovou o re"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Itaú detalha regras do Minha Casa Minha Vida; veja como pedir",
-   "url": "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/11/27/itau-detalha-regras-do-minha-casa-minha-vida-veja-como-pedir.ghtml",
-   "publicado": "2026-11-27T11:05:27+00:00",
-   "tickers": [],
-   "resumo": "O Itaú Unibanco, que anunciou na semana passada sua entrada no Minha Casa Minha Vida (MCMV), detalhou as regras e o passo a passo para contratar financiamento imobiliário dentro do programa habitacional do governo federal.\nSegundo o banco, serão aplicadas as mesmas taxas de juros"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Bolsa e bancos se unem para criar  ‘stablecoin’ em reais",
-   "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/11/27/bolsa-e-bancos-se-unem-para-criar-stablecoin-em-reais.ghtml",
-   "publicado": "2026-11-27T10:41:27+00:00",
-   "tickers": [],
-   "resumo": "A B3 e seis instituições financeiras se uniram para desenvolver uma stablecoin referenciada em reais, que foi batizada de Open BRL, além de  uma infraestrutura compartilhada para movimentação de valores e liquidação de operações com ativos digitais. Participam da iniciativa Brade"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Trabuco confirmado na Fazenda anima mercados e abre dia de otimismo",
-   "url": "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/11/27/trabuco-confirmado-na-fazenda.ghtml",
-   "publicado": "2026-11-27T10:33:22+00:00",
-   "tickers": [],
-   "resumo": "Nesta sexta-feira (27), o investidor acompanha a repercussão da confirmação oficial de Luiz Carlos Trabuco Cappi no comando do Ministério da Fazenda a partir de 2027, anunciada pelo governo Lula após o fechamento do mercado na véspera, além das reações de entidades e instituições"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Além das compras: brasileiro usa Black Friday para negociar dívidas",
-   "url": "https://valorinveste.globo.com/objetivo/organize-as-contas/noticia/2026/11/27/alem-das-compras-brasileiro-usa-black-friday-para-negociar-dividas.ghtml",
-   "publicado": "2026-11-27T10:03:52+00:00",
-   "tickers": [],
-   "resumo": "O brasileiro tem aproveitado a Black Friday — data tradicionalmente marcada pelas promoções no varejo — para negociar dívidas e colocar as contas em ordem. É o que aponta um levantamento do Pagou Fácil, plataforma de negociação da Paschoalotto, realizado com base no volume de pes"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "O prêmio Nobel de Robert Hall e as lições do flat tax",
-   "url": "https://valorinveste.globo.com/blogs/alexandre-evaristo-pinto/coluna/o-premio-nobel-de-robert-hall-e-as-licoes-do-flat-tax.ghtml",
-   "publicado": "2026-11-27T09:50:00+00:00",
-   "tickers": [],
-   "resumo": "A concessão do Nobel de Economia de 2026 a Robert E. Hall e Michael Woodford reconhece suas contribuições aos fundamentos microeconômicos da estabilização macroeconômica. Embora o prêmio não decorra de sua obra tributária, o reconhecimento oferece uma oportunidade para revisitar "
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Inteligência Artificial está mudando as regras da segurança digital",
-   "url": "https://valorinveste.globo.com/blogs/fabio-plein/coluna/inteligencia-artificial-esta-mudando-as-regras-da-seguranca-digital.ghtml",
-   "publicado": "2026-11-27T09:40:00+00:00",
-   "tickers": [],
-   "resumo": "A  inteligência  artificial  está  transformando  a  maneira  como  pessoas  e  empresas  trabalham, consomem  e  interagem  com  serviços  digitais. Embora  crie  novas  oportunidades  de inovação,  também  está  mudando  o  cenário  das  ameaças  cibernéticas.  Golpes  envolven"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Dezembro farto, janeiro apertado: como equilibrar o orçamento na reta final do ano",
-   "url": "https://valorinveste.globo.com/blogs/carlos-heitor-campani/coluna/dezembro-farto-janeiro-apertado-como-equilibrar-o-orcamento-na-reta-final-do-ano.ghtml",
-   "publicado": "2026-11-27T09:30:00+00:00",
-   "tickers": [],
-   "resumo": "Chegamos àquela época do calendário em que a relação dos brasileiros com o dinheiro sofre uma curiosa metamorfose. Entre o pagamento da primeira parcela do décimo terceiro salário, no fim de novembro, a segunda parcela em dezembro e o anúncio dos bônus anuais ou participações nos"
   }
  ]
 }
