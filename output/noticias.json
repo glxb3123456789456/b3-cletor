@@ -4,21 +4,385 @@
  "dados": [
   {
    "fonte": "Money Times",
-   "titulo": "Fundo imobiliário anuncia pagamento de R$ 5,88 por cota; IFIX volta a cair",
-   "url": "https://www.moneytimes.com.br/fundo-imobiliario-anuncia-pagamento-de-r-588-por-cota-ifix-volta-a-cair-igdl/",
-   "publicado": "2026-12-04T10:40:14+00:00",
+   "titulo": "Casas Bahia (BHIA3) adia divulgação do balanço do 3T26 em meio à recuperação judicial",
+   "url": "https://www.moneytimes.com.br/casas-bahia-bhia3-adia-divulgacao-do-balanco-do-3t26-em-meio-a-recuperacao-judicial-pads/",
+   "publicado": "2026-12-04T22:07:42+00:00",
    "tickers": [
-    "RBIR11"
+    "BHIA3"
    ],
-   "resumo": "O fundo imobiliário RB Capital Desenvolvimento Residencial IV (RBIR11) anunciou que fará uma amortização extraordinária de capital de R$ 9 milhões, equivalente a R$ 5,88 por cota. Segundo fato relevante divulgado ao mercado, terão direito ao recebimento os investidores que estava"
+   "resumo": "O Grupo Casas Bahia (BHIA3) informou nesta sexta-feira (4) o adiamento da divulgação de suas demonstrações financeiras referentes ao terceiro trimestre de 2026 (3T26). Segundo comunicado ao mercado, a varejista, que está em recuperação judicial, postergou a divulgação dos resulta"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "CVM, Fazenda e B3 avançam na estruturação do mercado de carbono no Brasil",
+   "url": "https://valorinveste.globo.com/mercados/noticia/2026/12/04/cvm-fazenda-e-b3-avancam-na-estruturacao-do-mercado-de-carbono-no-brasil.ghtml",
+   "publicado": "2026-12-04T22:02:07+00:00",
+   "tickers": [],
+   "resumo": "A Comissão de Valores Mobiliários (CVM), o Ministério da Fazenda e a B3 avançaram nesta sexta-feira (4) na preparação do mercado regulado de carbono brasileiro. As instituições formalizaram parcerias para desenvolver as regras e a infraestrutura necessárias à negociação de ativos"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Ibovespa perde 3,56% na semana, efeito Trabuco esfria e dólar supera R$ 5,70",
+   "url": "https://www.suno.com.br/noticias/ibovespa-fechamento-semanal-dolar/",
+   "publicado": "2026-12-04T21:55:45+00:00",
+   "tickers": [],
+   "resumo": "Ibovespa perde 3,56% na semana, efeito Trabuco esfria e dólar supera R$ 5,70O primeiro saldo semanal de dezembro mostra que o entusiasmo do mercado com a futura equipe econômica teve vida curta. Nesta sexta-feira (4), o Ibovespa recuou 0,25%, aos 170.284,48 pontos, registrando su"
   },
   {
    "fonte": "Money Times",
-   "titulo": "Payroll mexe com mercados em dia de novo pacote fiscal; Ibovespa em dólar cai nesta sexta-feira (4)",
-   "url": "https://www.moneytimes.com.br/payroll-mexe-com-mercados-em-dia-de-novo-pacote-fiscal-ibovespa-em-dolar-cai-nesta-sexta-feira-4-rens/",
-   "publicado": "2026-12-04T10:14:55+00:00",
+   "titulo": "Ibovespa tem 4º dia seguido de perdas com pressão de NY; dólar sobe a R$ 5,70",
+   "url": "https://www.moneytimes.com.br/ibovespa-4-12-26-lils/",
+   "publicado": "2026-12-04T21:27:16+00:00",
    "tickers": [],
-   "resumo": "A agenda de indicadores desta sexta-feira (4) conta com a publicação do payroll, o relatório de empregos mais importante dos Estados Unidos. O dado pode confirmar ou jogar por terra as perspectivas de elevação de juros por parte do Federal Reserve (Fed, o Banco Central dos EUA). "
+   "resumo": "Na quarta sessão de perdas consecutivas, o Ibovespa (IBOV) cedeu à pressão negativa de Wall Street. As incertezas sobre o cenário fiscal no governo Lula 4 também manteve os investidores mais avessos a risco. Nesta sexta-feira (4), o principal índice da bolsa brasileira terminou a"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "As 10 celebridades mortas que mais ganharam dinheiro em 2026",
+   "url": "https://investnews.com.br/off-work/as-10-celebridades-mortas-que-mais-ganharam-dinheiro-em-2026/",
+   "publicado": "2026-12-04T21:17:23+00:00",
+   "tickers": [],
+   "resumo": "De direitos sobre os álbuns de Michael Jackson a parques temáticos, conheça os negócios que continuam rendendo milhões após a morte de seus criadores"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "BB-BI eleva Vale (VALE3) para compra, mas corta preço-alvo; entenda a tese por trás das mudanças",
+   "url": "https://www.moneytimes.com.br/bb-bi-eleva-vale-vale3-para-compra-mas-corta-preco-alvo-entenda-a-tese-por-tras-das-mudancas-ccgg/",
+   "publicado": "2026-12-04T21:14:01+00:00",
+   "tickers": [
+    "VALE3"
+   ],
+   "resumo": "O BB Investimentos (BB-BI) elevou a recomendação para as ações da Vale (VALE3) de neutra para compra. Ao mesmo tempo, cortou o preço-alvo de R$ 89, que valia para o fim de 2026, para R$ 79, com horizonte no fim de 2027. O banco explica essa ação dupla pela atualização do modelo f"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Nvidia (NVDA) puxa queda das bolsas de Nova York e Nasdaq recua 2%",
+   "url": "https://www.moneytimes.com.br/wall-street-4-12-26-lils/",
+   "publicado": "2026-12-04T21:06:42+00:00",
+   "tickers": [],
+   "resumo": "Wall Street teve mais uma sessão negativa nesta sexta-feira (4), com investidores liquidando o setor de tecnologia em meio à notícias de desaceleração do crescimento de empresas de inteligência artificial (IA) e novos rumores sobre Nvidia (NVDA). Novos dados do mercado de trabalh"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Liquidação do BMP pelo Banco Central é novo alerta para investidores sobre riscos em FIDCs",
+   "url": "https://investnews.com.br/investimentos/liquidacao-bmp-acende-alerta-fidcs/",
+   "publicado": "2026-12-04T20:35:38+00:00",
+   "tickers": [],
+   "resumo": "Grupo  fornecia infraestrutura financeira a empresas e aparecoa entre os cedentes de 171 FIDCs, segundo levantamento"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Mercado Livre (MELI34) fica de fora de novidade da Meta, e analistas veem ameaça ao negócio",
+   "url": "https://www.suno.com.br/noticias/mercado-livre-meli34-meta-muse-xp-riscos/",
+   "publicado": "2026-12-04T20:35:06+00:00",
+   "tickers": [
+    "MELI34"
+   ],
+   "resumo": "Mercado Livre (MELI34) fica de fora de novidade da Meta, e analistas veem ameaça ao negócioO Mercado Livre (MELI34) pode ter encontrado um novo concorrente onde menos esperava: na inteligência artificial. A Meta lançou no Brasil o Muse, um assistente capaz de pesquisar produtos e"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Petróleo cai mais de 1% com alívio nas preocupações com a oferta e Oriente Médio no radar",
+   "url": "https://www.moneytimes.com.br/petroleo-4-12-26-lils/",
+   "publicado": "2026-12-04T20:25:20+00:00",
+   "tickers": [],
+   "resumo": "As perspectivas positivas se sobrepuseram às preocupações com os ataques no Oriente Médio"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "As megabaterias começam a virar realidade no Brasil, mas a conta ainda precisa fechar",
+   "url": "https://investnews.com.br/negocios/leila-megabaterias-governo-bess/",
+   "publicado": "2026-12-04T20:24:59+00:00",
+   "tickers": [],
+   "resumo": "Os vencedores têm 20 meses para instalar 93 sistemas. O Congresso discute quem paga os R$ 2,61 bilhões anuais"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Bunge encerra negócio de açúcar em meio à queda dos preços",
+   "url": "https://investnews.com.br/negocios/bunge-encerra-negocio-de-acucar-em-meio-a-queda-dos-precos/",
+   "publicado": "2026-12-04T20:16:10+00:00",
+   "tickers": [],
+   "resumo": "Segundo a Bloomberg, a empresa busca concentrar operações em grãos e óleos vegetais após pressão sobre as margens do açúcar"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana",
+   "url": "https://www.moneytimes.com.br/dolar-4-12-26-lils/",
+   "publicado": "2026-12-04T20:08:00+00:00",
+   "tickers": [],
+   "resumo": "O dólar encerrou o último pregão da semana com dupla alta, em meio à incertezas fiscais no governo Lula 4 e dados de emprego nos Estados Unidos mais fracos do que o esperado. A divisa avançou 0,39% e fechou o dia cotada a R$ 5,7084, no mercado à vista. O movimento local destoou d"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade",
+   "url": "https://www.moneytimes.com.br/petrobras-avalia-apenas-mais-um-poco-para-verificar-comercialidade-de-descobertas-na-foz/",
+   "publicado": "2026-12-04T20:03:40+00:00",
+   "tickers": [
+    "PETR4"
+   ],
+   "resumo": "A Petrobras (PETR4) avalia que as descobertas realizadas no poço de Morpho, na Bacia da Foz do Amazonas, poderão contar com apenas mais uma perfuração para verificar sua comercialidade, ante três autorizadas previamente pelo órgão ambiental federal Ibama, afirmou a diretora de ex"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "A brecha na Anvisa que criou um mercado ilegal de bilhões",
+   "url": "https://braziljournal.com/a-brecha-na-anvisa-que-criou-um-mercado-ilegal-de-bilhoes",
+   "publicado": "2026-12-04T20:01:00+00:00",
+   "tickers": [],
+   "resumo": "Uma brecha regulatória na Anvisa está criando um mercado bilionário paralelo e ilegal na corrida das canetas emagrecedoras.&nbsp; A regulamentação brasileira permite que farmácias de manipulação importem princípios ativos para preparar medicamentos sob medida, conforme as exigênc"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Dividendos: as melhores ações para ter na carteira agora, segundo BTG",
+   "url": "https://www.moneytimes.com.br/dividendos-as-melhores-acoes-para-ter-na-carteira-agora-segundo-btg/",
+   "publicado": "2026-12-04T19:59:42+00:00",
+   "tickers": [
+    "ALOS3",
+    "CXSE3",
+    "CYRE3",
+    "GGBR4",
+    "ITUB4",
+    "PETR4",
+    "PSSA3",
+    "VALE3"
+   ],
+   "resumo": "O BTG Pactual promoveu mudanças em sua carteira recomendada de dividendos para dezembro. A corretora retirou Allos (ALOS3), Caixa Seguridade (CXSE3) e Vale (VALE3), além de reduzir a participação de Itaú (ITUB4) e Petrobras (PETR4). Para abrir espaço, foram incluídas Cyrela (CYRE"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Lula sobre ministra negra para o STF: “não podem ter pressa”",
+   "url": "https://www.moneytimes.com.br/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-ccgg/",
+   "publicado": "2026-12-04T19:58:01+00:00",
+   "tickers": [],
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) falou a apoiadores sobre a indicação de uma ministra negra no Supremo Tribunal Federal (STF). Segundo ele, é preciso esperar, pois haverá a oportunidade de indicar quatro nomes no quarto mandato à frente da Presidência. A declaração foi"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "As demissões na grande mídia",
+   "url": "https://braziljournal.com/as-demissoes-na-grande-midia",
+   "publicado": "2026-12-04T19:44:00+00:00",
+   "tickers": [],
+   "resumo": "Grandes empresas de mídia como Globo, Estadão, CNN Brasil e Record estão terminando o ano com cortes generalizados de pessoal que já somam mais de 100 jornalistas ao longo do último mês.&nbsp; Além do enfraquecimento do mercado de mídia global – em parte graças à AI – os veículos"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Banco Central liquida mais três instituições e número de casos chega a 24 em 2026",
+   "url": "https://www.suno.com.br/noticias/banco-central-liquida-tres-instituicoes/",
+   "publicado": "2026-12-04T19:30:24+00:00",
+   "tickers": [],
+   "resumo": "Banco Central liquida mais três instituições e número de casos chega a 24 em 2026A lista de instituições retiradas do sistema financeiro brasileiro voltou a crescer. O Banco Central decretou nesta sexta-feira (4) a liquidação extrajudicial de mais três empresas, elevando para 24 "
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Nem toda ação de saúde está na prescrição do Santander: banco rebaixa Fleury e Dasa e escolhe três favoritas",
+   "url": "https://www.moneytimes.com.br/nem-toda-acao-de-saude-esta-na-prescricao-do-santander-banco-rebaixa-fleury-e-dasa-e-escolhe-tres-favoritas-miql/",
+   "publicado": "2026-12-04T19:27:39+00:00",
+   "tickers": [
+    "DASA3",
+    "FLRY3",
+    "HYPE3",
+    "MATD3",
+    "RDOR3"
+   ],
+   "resumo": "O Santander traçou seu mapa de preferências para o setor de saúde na bolsa em 2027. Rede D’Or (RDOR3) e Hypera (HYPE3) seguem entre suas ações favoritas do segmento. Enquanto isso, o banco elevou a recomendação da Mater Dei (MATD3) de neutra para outperform (compra) e rebaixou Fl"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Como usar o ChatGPT para analisar fundos imobiliários?",
+   "url": "https://investnews.com.br/videos/como-usar-o-chatgpt-para-analisar-fundos-imobiliarios/",
+   "publicado": "2026-12-04T19:20:40+00:00",
+   "tickers": [],
+   "resumo": "Episódio do IA para Investir ensina a transformar relatórios gerenciais em gráficos e comparar indicadores como P/VP e vacância. Assista agora."
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Empresas podem ficar livres de multas apesar de erros com IBS e CBS em 2027. Veja como proceder",
+   "url": "https://investnews.com.br/negocios/programa-conformidade-multa-ibs-e-cbs/",
+   "publicado": "2026-12-04T19:18:33+00:00",
+   "tickers": [],
+   "resumo": "Programa da Receita prevê proteção contra penalidades em caso de dúvidas sobre as novas regras de IBS e CBS"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Comerc vence leilão de baterias e prevê investimento de R$ 420 milhões",
+   "url": "https://investnews.com.br/negocios/comerc-vence-leilao-de-baterias-e-preve-investimento-de-r-420-milhoes/",
+   "publicado": "2026-12-04T18:31:23+00:00",
+   "tickers": [],
+   "resumo": "Empresa prevê investir R$ 420 milhões em dois projetos em Minas Gerais, com contratos de 15 anos"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "China apresenta “soldado robô” da Norinco e mostra como pode ser a guerra do futuro",
+   "url": "https://www.suno.com.br/noticias/china-robo-militar-humanoide-norinco-lobos-roboticos/",
+   "publicado": "2026-12-04T18:30:23+00:00",
+   "tickers": [],
+   "resumo": "China apresenta “soldado robô” da Norinco e mostra como pode ser a guerra do futuroUm soldado que rasteja, utiliza equipamentos militares e avança acompanhado por três lobos. A cena poderia ter saído de um filme de ficção científica, mas foi exibida pela China nesta semana. A dif"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "FGC afasta presidente e apura elo com Daniel Vorcaro",
+   "url": "https://investnews.com.br/negocios/fgc-afasta-presidente-e-apura-elo-com-daniel-vorcaro/",
+   "publicado": "2026-12-04T18:14:49+00:00",
+   "tickers": [],
+   "resumo": "Investigação apura suspeitas de vazamento de informações sigilosas e orientação a Daniel Vorcaro, ex-CEO do Master"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Absolute: “O mercado não vai dar crédito apenas a um nome”",
+   "url": "https://braziljournal.com/absolute-o-mercado-nao-vai-dar-credito-apenas-a-um-nome",
+   "publicado": "2026-12-04T18:11:00+00:00",
+   "tickers": [],
+   "resumo": "A indicação de Luiz Carlos Trabuco para a Fazenda reduz o risco de descontrole fiscal que o mercado precificou logo depois da eleição – mas ainda há muito ceticismo sobre o tamanho e a efetividade do ajuste que o governo está disposto a fazer, na visão da Absolute. “O mercado não"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Credibilidade pessoal pode comprar tempo, mas não substitui o ajuste fiscal, diz Rogério Xavier",
+   "url": "https://investnews.com.br/economia/credibilidade-nao-substitui-ajuste-fiscal-diz-rogerio-xavier/",
+   "publicado": "2026-12-04T17:43:09+00:00",
+   "tickers": [],
+   "resumo": "'O Brasil precisa de um ministro com vontade de fazer, capacidade de fazer e autonomia para fazer', escreve o sócio da SPX Capital"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Dólar sobe 3,5% na semana e supera R$ 5,70 com cautela fiscal e dados dos EUA",
+   "url": "https://investnews.com.br/investimentos/dolar-sobe-semana-supera-570-cautela-fiscal-eua/",
+   "publicado": "2026-12-04T17:38:04+00:00",
+   "tickers": [],
+   "resumo": "Em sessão volátil, moeda fecha na sua quinta alta seguida; Ibovespa vira para queda"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Suzano (SUZB3) anuncia R$ 1,1 bilhão em JCP; veja quanto cai na conta",
+   "url": "https://www.suno.com.br/noticias/suzano-suzb3-jcp-11-bilhao-datas/",
+   "publicado": "2026-12-04T17:01:29+00:00",
+   "tickers": [
+    "SUZB3"
+   ],
+   "resumo": "Suzano (SUZB3) anuncia R$ 1,1 bilhão em JCP; veja quanto cai na contaO ano de 2027 começará com dinheiro na conta dos acionistas da Suzano (SUZB3). A companhia aprovou a distribuição de R$ 1,1 bilhão em juros sobre capital próprio (JCP), com pagamento marcado para 12 de janeiro. "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Com planos bilionários na Indonésia, Joesley Batista prevê oportunidade rara no Sudeste Asiático",
+   "url": "https://investnews.com.br/negocios/joesley-indonesia-jbs-bilhoes/",
+   "publicado": "2026-12-04T16:24:17+00:00",
+   "tickers": [],
+   "resumo": "Com 285 milhões de habitantes, Indonésia e região estão no centro dos projetos globais da JBS para ampliar a produção de proteínas"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Presidente do FGC se afasta durante investigação interna; veja quem assume",
+   "url": "https://www.suno.com.br/noticias/fgc-daniel-lima-afastamento-investigacao/",
+   "publicado": "2026-12-04T16:23:01+00:00",
+   "tickers": [],
+   "resumo": "Presidente do FGC se afasta durante investigação interna; veja quem assumeO Fundo Garantidor de Créditos (FGC) informou que seu diretor-presidente, Daniel Lima, aceitou a recomendação do Conselho de Administração para se afastar temporariamente do cargo, até a conclusão de uma in"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Banco do Brasil (BBAS3) marca encontro anual com investidores",
+   "url": "https://www.suno.com.br/noticias/bbas3-banco-brasil-encontro-investidores/",
+   "publicado": "2026-12-04T16:00:30+00:00",
+   "tickers": [
+    "BBAS3"
+   ],
+   "resumo": "Banco do Brasil (BBAS3) marca encontro anual com investidoresO Banco do Brasil (BBAS3) informou, em comunicado ao mercado divulgado nesta sexta-feira, que realizará um encontro anual com investidores e analistas de mercado. O evento será dedicado à apresentação e ao debate sobre "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Ainda dá tempo: como transformar seu IR em renda futura com investimento em PGBL",
+   "url": "https://investnews.com.br/investimentos/pgbl-transforme-parte-ir-em-renda/",
+   "publicado": "2026-12-04T15:31:44+00:00",
+   "tickers": [],
+   "resumo": "Aporte de até 12% da renda bruta reduz a base do IR de 2027, mas o abatimento exige a declaração completa"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Mudanças no Simples Nacional: o que acontece com o fim do regime de caixa em dezembro?",
+   "url": "https://investnews.com.br/economia/mudanca-simples-nacional-fim-regime-de-caixa/",
+   "publicado": "2026-12-04T15:18:58+00:00",
+   "tickers": [],
+   "resumo": "Valores a receber, inclusive parcelas de 2027, entram na apuração de dezembro; DAS vence em 20 de janeiro"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Iguatemi muda estratégia de crescimento: até hotéis entram nos planos",
+   "url": "https://investnews.com.br/negocios/iguatemi-estrategia-hoteis-2026/",
+   "publicado": "2026-12-04T14:39:11+00:00",
+   "tickers": [],
+   "resumo": "Empresa vai priorizar os shoppings que já tem, mas também vê oportunidades em hotéis e empreendimentos imobiliários"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "HGRU11 divulga novos dividendos; veja quanto",
+   "url": "https://www.suno.com.br/noticias/dividendos-do-hgru11-valor-e-quem-recebe/",
+   "publicado": "2026-12-04T14:00:13+00:00",
+   "tickers": [
+    "HGRU11"
+   ],
+   "resumo": "HGRU11 divulga novos dividendos; veja quantoOs dividendos do HGRU11 somaram R$ 0,95 por cota referentes a novembro de 2026, com data de corte em 30 de novembro e pagamento programado para 14 de dezembro. O fundo imobiliário registrou dividend yield mensal de 0,80%, tomando como b"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Itaú Unibanco (ITUB4) emite R$ 1,9 bi em Letras Financeiras Perpétuas",
+   "url": "https://www.suno.com.br/noticias/itub4-itau-emite-letras-financeiras-perpetuas/",
+   "publicado": "2026-12-04T14:00:10+00:00",
+   "tickers": [
+    "ITUB4"
+   ],
+   "resumo": "Itaú Unibanco (ITUB4) emite R$ 1,9 bi em Letras Financeiras PerpétuasO Itaú Unibanco Holding S.A. (ITUB4) comunicou ao mercado, em 3 de dezembro de 2026, que realizou emissões de Letras Financeiras Subordinadas Perpétuas, no montante total de R$ 1,9 bilhão, em negociações com inv"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Novo pacote fiscal de Lula: entenda as medidas em discussão",
+   "url": "https://investnews.com.br/economia/novo-pacote-fiscal-de-lula-entenda-as-medidas-em-discussao/",
+   "publicado": "2026-12-04T13:53:00+00:00",
+   "tickers": [],
+   "resumo": "Pacote fiscal inclui revisão de emendas parlamentares, benefícios tributários e precatórios"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "GARE11 anuncia novos dividendos; descubra valor",
+   "url": "https://www.suno.com.br/noticias/gare11-dividendos-venda-imoveis-logisticos/",
+   "publicado": "2026-12-04T13:30:15+00:00",
+   "tickers": [
+    "GARE11"
+   ],
+   "resumo": "GARE11 anuncia novos dividendos; descubra valorO fundo imobiliário GARE11 comunicou, na segunda-feira (30), a distribuição de R$ 0,083 por cota referente a novembro de 2026, com pagamento marcado para 7 de dezembro. Paralelamente, a gestão avança em uma reorganização de portfólio"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "À espera de pacote fiscal, taxas do Tesouro Direto sobem e prefixados superam 14%",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixado-passa-de-14-04122026/",
+   "publicado": "2026-12-04T13:25:15+00:00",
+   "tickers": [],
+   "resumo": "Papéis atrelados à inflação também avançam e pagam até IPCA + 7,55%. Entenda o efeito para quem já investiu e veja a tabela completa com todos os títulos."
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Prio (PRIO3), Suzano (SUZB3), Fleury (FLRY3), Randoncorp (RAPT4) e mais: Veja os destaques das empresas",
+   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/04/prio-prio3-suzano-suzb3-fleury-flry3-randoncorp-rapt4-e-mais-veja-os-destaques-das-empresas.ghtml",
+   "publicado": "2026-12-04T11:42:36+00:00",
+   "tickers": [
+    "FLRY3",
+    "PRIO3",
+    "RAPT4",
+    "SUZB3"
+   ],
+   "resumo": "Prio\nA Prio produziu uma média de 193 mil barris de óleo equivalente por dia em novembro, o que representa uma queda de 1,7% sobre o resultado obtido no mês de outubro. \n\nSuzano\nO conselho de administração da Suzano aprovou o pagamento de juros sobre capital próprio (JCP)  no val"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Investidor aguarda ajuste fiscal e relatório de emprego dos EUA, com OpenAI no radar",
+   "url": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/04/investidor-aguarda-ajuste-fiscal-e-relatorio-de-emprego-dos-eua-com-openai-no-radar.ghtml",
+   "publicado": "2026-12-04T11:17:50+00:00",
+   "tickers": [],
+   "resumo": "Os investidores aguardam a divulgação da proposta de ajuste fiscal do governo. O presidente Luiz Inácio Lula da Silva indicou que o anúncio ocorreria nesta sexta-feira, conforme fontes ligadas à cúpula do Congresso ouvidas pelo Valor. Porém, líderes do governo afirmaram que a div"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Bitcoin e outras criptos correm para reforçar segurança contra a ameaça quântica",
+   "url": "https://investnews.com.br/investimentos/bitcoin-e-outras-criptos-correm-para-reforcar-seguranca-contra-a-ameaca-quantica/",
+   "publicado": "2026-12-04T11:04:25+00:00",
+   "tickers": [],
+   "resumo": "Os criptoativos podem atualizar seus códigos e mecanismos de segurança para lidar com a nova tecnologia"
   },
   {
    "fonte": "Brazil Journal",
@@ -37,44 +401,12 @@
    "resumo": "Com juros reais entre 5% e 6%, crescimento de 1,5% a 2,0% e carga tributária preservada no nível atual, estabilizar a dívida pública em cinco a dez anos exigirá, de alguma forma: reavaliações de gastos discricionários e subsídios, no curto prazo, revisão gradual nas regras de ind"
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Mega-Sena acumula pelo 10º sorteio seguido e prêmio sobe para R$ 130 milhões",
-   "url": "https://www.moneytimes.com.br/mega-sena-acumula-premio-sobe-130-milhoes-lotofacil-outras-loterias-resultados-rsgp/",
-   "publicado": "2026-12-04T09:37:02+00:00",
-   "tickers": [],
-   "resumo": "A &#8220;máquina de milionários&#8221; das loterias da Caixa Econômica Federal amanheceu em manutenção. Todas as modalidades sorteadas na noite de quinta-feira (3) acumularam. O destaque fica por conta da Mega-Sena, agora com prêmio em jogo estimado em R$ 130 milhões. Também fora"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta sexta-feira (4)",
-   "url": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-sexta-feira-mlem-3/",
-   "publicado": "2026-12-04T09:30:00+00:00",
-   "tickers": [],
-   "resumo": "A agenda econômica desta sexta-feira (4) tem como destaque a divulgação do payroll dos Estados Unidos, relatório que costuma influenciar diretamente as expectativas para a economia norte-americana. Além disso, o mercado monitora as vendas no varejo da zona do euro referentes a ou"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Ajuste fiscal: Governo deve apresentar novo pacote nesta sexta; veja o que pode entrar e o que ficou de fora",
-   "url": "https://www.moneytimes.com.br/governo-deve-apresentar-pacote-fiscal-nesta-sexta-veja-o-que-pode-entrar-e-o-que-ficou-de-fora-mazv/",
-   "publicado": "2026-12-04T09:30:00+00:00",
-   "tickers": [],
-   "resumo": "O governo Lula deve apresentar nesta sexta-feira (4) um novo pacote de medidas de ajuste fiscal. Segundo o Broadcast, o presidente acertou a data com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), em reunião no Palácio da A"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "CVM: 50 anos na vanguarda da contabilidade brasileira",
    "url": "https://valorinveste.globo.com/blogs/alexandre-evaristo-pinto/coluna/cvm-50-anos-na-vanguarda-da-contabilidade-brasileira.ghtml",
    "publicado": "2026-12-04T09:30:00+00:00",
    "tickers": [],
    "resumo": "O Seminário Controvérsias Jurídico-Contábeis, realizado em 1º de dezembro em parceria pela FIPECAFI e pelo Instituto Brasileiro de Direito Tributário (IBDT), oferece uma boa oportunidade para destacar uma história que merece ser mais conhecida: a contribuição da Comissão de Valor"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Bolsas da Ásia fecham em queda após derrocada das criptomoedas e temores sobre IA",
-   "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-queda-apos-derrocada-das-criptomoedas-e-temores-sobre-ia-fets/",
-   "publicado": "2026-12-04T09:25:00+00:00",
-   "tickers": [],
-   "resumo": "As bolsas asiáticas fecharam em baixa nesta sexta-feira (4), em meio à derrocada das criptomoedas, que reacendeu temores de que avanços em inteligência artificial possam comprometer a segurança dos sistemas financeiros. Uma breve alta no início dos negócios, puxada por ações de f"
   },
   {
    "fonte": "Valor Investe",
@@ -93,44 +425,12 @@
    "resumo": "Em um mercado conhecido pela busca por retornos expressivos, as apostas dos especialistas em criptoativos para dezembro recaem, em boa medida, sobre ativos do mercado financeiro tradicional. Depois de um novembro de fortes perdas no segmento, o dólar, o ouro e a tecnologia que pe"
   },
   {
-   "fonte": "Money Times",
-   "titulo": "CEO da Nvidia enfrenta críticas e reprovações de ambos os partidos devido ao escândalo envolvendo um caso extraconjugal",
-   "url": "https://www.moneytimes.com.br/ceo-da-nvidia-enfrenta-criticas-e-reprovacoes-de-ambos-os-partidos-devido-ao-escandalo-envolvendo-um-caso-extraconjugal-fets/",
-   "publicado": "2026-12-04T09:09:00+00:00",
-   "tickers": [],
-   "resumo": "Tanto republicanos quanto democratas criticaram duramente o presidente-executivo da Nvidia, Jensen Huang, nesta quinta-feira (3), por acreditar que uma mulher acusada por autoridades norte-americanas de ter ligações com a inteligência chinesa não estivesse buscando se beneficiar "
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Bolsa em 2027: onde gestores enxergam oportunidades no Brasil e no exterior",
    "url": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/04/bolsa-em-2027-onde-gestores-enxergam-oportunidades-no-brasil-e-no-exterior.ghtml",
    "publicado": "2026-12-04T09:00:01+00:00",
    "tickers": [],
    "resumo": "A perspectiva de queda da taxa básica de juros (Selic) não é o único fator a ser considerado pelo investidor que pretende ganhar dinheiro com ações brasileiras em 2027. Em meio às incertezas sobre a condução da política fiscal e à expectativa de mais um ano de volatilidade nos me"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Tempo real: Ibovespa fica à mercê de Wall Street com payroll",
-   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-4-12-26-lils-davs/",
-   "publicado": "2026-12-04T09:00:00+00:00",
-   "tickers": [],
-   "resumo": "Resumo: O Ibovespa (IBOV) fica à mercê de Wall Street, e reage ao relatório oficial de empregos, o payroll, dos Estados Unidos de novembro. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Proporção de instituições financeiras que veem risco fiscal como mais importante sobe de 34% para 37%, mostra BC",
-   "url": "https://www.moneytimes.com.br/proporcao-de-instituicoes-financeiras-que-veem-risco-fiscal-como-mais-importante-sobe-de-34-para-37-mostra-bc-fets/",
-   "publicado": "2026-12-04T08:57:00+00:00",
-   "tickers": [],
-   "resumo": "Aumentou a proporção de instituições financeiras que veem o risco fiscal como o mais importante à estabilidade do País, indica a Pesquisa de Estabilidade Financeira (PEF) do Banco Central, divulgada nesta quinta-feira (3). O volume subiu de 34% em agosto para 37% em novembro. No "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Polícia Federal, Abin e mais: saiba o que muda com a criação do Ministério da Segurança Pública",
-   "url": "https://www.moneytimes.com.br/policia-federal-abin-e-mais-saiba-o-que-muda-com-a-criacao-do-ministerio-da-seguranca-publica-fets/",
-   "publicado": "2026-12-04T08:41:45+00:00",
-   "tickers": [],
-   "resumo": "O novo Ministério da Segurança Pública, criado em Medida Provisória assinada pelo presidente Luiz Inácio Lula da Silva nesta quinta-feira (3), vai coordenar o Sistema Único de Segurança Pública (Susp) e as ações para enfrentar a criminalidade, em especial as operações contra facç"
   },
   {
    "fonte": "InvestNews",
@@ -149,44 +449,6 @@
    "resumo": "Empresa recém-criada nos EUA comprou títulos de dívida que lhe deram 82,8% da Paranapanema"
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "Ibovespa perde 7,6 mil pontos em apenas três pregões; Magalu (MGLU3) desaba",
-   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-3-dezembro-queda-fiscal-magalu/",
-   "publicado": "2026-12-03T22:13:48+00:00",
-   "tickers": [
-    "MGLU3"
-   ],
-   "resumo": "Ibovespa perde 7,6 mil pontos em apenas três pregões; Magalu (MGLU3) desabaBastaram três pregões para o mercado brasileiro devolver boa parte dos ganhos de novembro. Nesta quinta-feira (3), o Ibovespa recuou 1,11%, aos 170.703,08 pontos, acumulando perdas de mais de 7,6 mil ponto"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário atrasa amortização de R$ 9 milhões aos cotistas",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-adia-pagamento-amortizacao-cotistas/",
-   "publicado": "2026-12-03T22:06:06+00:00",
-   "tickers": [
-    "RBIR11"
-   ],
-   "resumo": "Fundo imobiliário atrasa amortização de R$ 9 milhões aos cotistasO fundo imobiliário RBIR11 (RB Capital Desenvolvimento Residencial IV) prorrogou o prazo para que os cotistas enviem seus custos médios de aquisição, etapa necessária ao pagamento de uma amortização extraordinária d"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Pão de Açúcar (PCAR3) vira o jogo contra Casino em batalha judicial",
-   "url": "https://www.suno.com.br/noticias/pao-de-acucar-pcar3-justica-casino-decisao/",
-   "publicado": "2026-12-03T21:45:19+00:00",
-   "tickers": [
-    "PCAR3"
-   ],
-   "resumo": "Pão de Açúcar (PCAR3) vira o jogo contra Casino em batalha judicialO Pão de Açúcar (PCAR3) ganhou mais um capítulo favorável em sua disputa com o antigo controlador, o grupo francês Casino. A tentativa da empresa europeia de afastar obrigações de indenização no Brasil esbarrou na"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "IFIX fecha em queda e perde patamar dos 3.600 pontos",
-   "url": "https://www.suno.com.br/noticias/ifix-cai-abaixo-dos-3600-pontos-quinta/",
-   "publicado": "2026-12-03T21:44:53+00:00",
-   "tickers": [],
-   "resumo": "IFIX fecha em queda e perde patamar dos 3.600 pontosO IFIX, índice que acompanha o desempenho dos fundos imobiliários negociados na B3, encerrou o pregão desta quinta-feira (3) aos 3.583,26 pontos, com recuo de 0,95%, equivalente a uma perda de 34,47 pontos frente ao fechamento a"
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "Novo pacote fiscal de Lula, de R$ 70 bilhões, será primeiro teste do ‘efeito Trabuco’",
    "url": "https://investnews.com.br/economia/novo-pacote-fiscal-de-lula-de-r-70-bilhoes-sera-primeiro-teste-do-efeito-trabuco/",
@@ -203,16 +465,6 @@
    "resumo": "Ele compara preços e faz compras praticamente sozinho – via Whatspp"
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "BRCR11 detalha cronograma após aprovação da reorganização imobiliária",
-   "url": "https://www.suno.com.br/noticias/brcr11-etapas-reorganizacao-ativos-cotistas/",
-   "publicado": "2026-12-03T20:03:48+00:00",
-   "tickers": [
-    "BRCR11"
-   ],
-   "resumo": "BRCR11 detalha cronograma após aprovação da reorganização imobiliáriaO BRCR11 (BTG Pactual Corporate Office Fund) informou ao mercado, nesta quarta-feira (2), que não ocorreu a condição que poderia travar a reorganização imobiliária aprovada pelos cotistas em novembro. A consulta"
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "Brasil ganha 15 bilionários em um ano; fortuna do grupo cresce 55%, diz UBS",
    "url": "https://investnews.com.br/economia/brasil-ganha-15-bilionarios-em-um-ano-fortuna-do-grupo-cresce-55-diz-ubs/",
@@ -227,16 +479,6 @@
    "publicado": "2026-12-03T19:08:11+00:00",
    "tickers": [],
    "resumo": "Proposta prevê até R$ 3 bilhões em crédito e evita que o imposto sobre o aluguel de aviões suba de 3% para 15% em 2027"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fictor: FASA (FASA3) tem ações suspensas e enfrenta pedido de falência",
-   "url": "https://www.suno.com.br/noticias/fasa-fasa3-acoes-suspensas-pedido-falencia-fictor/",
-   "publicado": "2026-12-03T18:43:16+00:00",
-   "tickers": [
-    "FASA3"
-   ],
-   "resumo": "Fictor: FASA (FASA3) tem ações suspensas e enfrenta pedido de falênciaA crise da FASA (FASA3), antiga Fictor Alimentos, ganhou um novo capítulo, e desta vez chegou diretamente à Bolsa. A B3 suspendeu por tempo indeterminado a negociação das ações da companhia a partir de quarta-f"
   },
   {
    "fonte": "InvestNews",
@@ -271,14 +513,6 @@
    "resumo": "Jensen Huang também reconheceu outro relacionamento extraconjugal com uma funcionária da fabricante de chips"
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "Ajuste fiscal entra na conta dos investidores: o que muda na renda fixa e na Bolsa?",
-   "url": "https://www.suno.com.br/noticias/ajuste-fiscal-impacto-investimentos-renda-fixa-bolsa/",
-   "publicado": "2026-12-03T17:35:12+00:00",
-   "tickers": [],
-   "resumo": "Ajuste fiscal entra na conta dos investidores: o que muda na renda fixa e na Bolsa?O governo tenta colocar as contas públicas em ordem, mas os efeitos dessa movimentação podem chegar muito além de Brasília. Da rentabilidade dos títulos públicos ao desempenho das ações, o ajuste f"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Super-ricos ainda mais ricos: fortuna dos bilionários do Brasil cresce 55% em um ano",
    "url": "https://valorinveste.globo.com/objetivo/gastar-bem/noticia/2026/12/03/super-ricos-ainda-mais-ricos-fortuna-dos-bilionarios-do-brasil-cresce-555percent-em-um-ano.ghtml",
@@ -305,42 +539,12 @@
    "resumo": "As grandes empresas brasileiras têm ampliado a distribuição de dividendos aos acionistas em ritmo bem superior ao de suas pares internacionais. No terceiro trimestre, os pagamentos no Brasil somaram US$ 7,2 bilhões, com crescimento de 26,3% na comparação com igual período do ano "
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "Magazine Luiza (MGLU3) elimina ‘pílula de veneno’ e abre caminho para novos sócios",
-   "url": "https://www.suno.com.br/noticias/magazine-luiza-mglu3-poison-pill-estatuto-opa/",
-   "publicado": "2026-12-03T16:33:38+00:00",
-   "tickers": [
-    "MGLU3"
-   ],
-   "resumo": "Magazine Luiza (MGLU3) elimina &#8216;pílula de veneno&#8217; e abre caminho para novos sóciosUma regra criada para dificultar a entrada de grandes investidores acaba de sair do caminho do Magazine Luiza (MGLU3). Os acionistas da varejista aprovaram, na quarta-feira (2), a retira"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "CMIG4: Cemig troca banco escriturador de ações para BTG Pactual",
-   "url": "https://www.suno.com.br/noticias/cmig4-cemig-troca-escriturador-acoes-btg-pactual/",
-   "publicado": "2026-12-03T16:00:11+00:00",
-   "tickers": [
-    "CMIG4"
-   ],
-   "resumo": "CMIG4: Cemig troca banco escriturador de ações para BTG PactualA Companhia Energética de Minas Gerais (CMIG4), a Cemig, comunicou aos acionistas e ao mercado que, a partir de 15 de dezembro de 2026, o BTG Pactual Serviços Financeiros S/A DTVM passará a ser a instituição responsáv"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Vale (VALE3) aprova nova versão da Política de Pessoas",
-   "url": "https://www.suno.com.br/noticias/vale3-vale-atualiza-politica-de-pessoas/",
-   "publicado": "2026-12-03T15:00:15+00:00",
-   "tickers": [
-    "VALE3"
-   ],
-   "resumo": "Vale (VALE3) aprova nova versão da Política de PessoasA Vale (VALE3) aprovou a versão 02 de sua Política de Pessoas, identificada como POL-0014-G. O documento foi emitido em 26 de novembro de 2026, por deliberação do Conselho de Administração registrada sob o código DCA-042/2026."
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "Argentina terá uma das maiores minas de cobre do mundo após investimento de US$ 8,7 bilhões",
    "url": "https://investnews.com.br/negocios/argentina-tera-uma-das-maiores-minas-de-cobre-do-mundo-apos-investimento-de-us-87-bilhoes/",
    "publicado": "2026-12-03T14:47:09+00:00",
    "tickers": [],
-   "resumo": "A BHP e a canadense Lundin Mining aprovaram um investimento de US$ 8,7 bilhões para desenvolver uma mina de cobre e ouro na Argentina. O projeto Vicuña, uma joint venture com participação de 50% para cada empresa, tem previsão de iniciar a produção no segundo semestre de 2030. A "
+   "resumo": "Projeto Vicuña deve iniciar a produção em 2030 e ampliar a oferta global de cobre e ouro a partir da próxima década"
   },
   {
    "fonte": "Valor Investe",
@@ -391,44 +595,12 @@
    "resumo": "A diferença de preços chega a quatro vezes, levando milhares de sul-coreanos à ilha japonesa em busca do medicamento da Eli Lilly"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Hershey compra fabricante de barras de proteína por US$ 2,8 bilhões",
-   "url": "https://investnews.com.br/negocios/hershey-compra-fabricante-de-barras-de-proteina-por-us-28-bilhoes/",
-   "publicado": "2026-12-03T13:06:32+00:00",
-   "tickers": [],
-   "resumo": "Compra amplia presença da fabricante de chocolates no mercado de alimentos ricos em proteína nos EUA"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Demanda por stablecoins fortalece dólar e reduz rendimentos dos Treasuries, aponta estudo",
    "url": "https://valorinveste.globo.com/produtos/investimento-no-exterior/noticia/2026/12/03/demanda-por-stablecoins-fortalece-dolar-e-reduz-rendimentos-dos-treasuries-aponta-estudo.ghtml",
    "publicado": "2026-12-03T12:55:01+00:00",
    "tickers": [],
    "resumo": "A demanda por stablecoins lastreadas em dólar proveniente de fora dos Estados Unidos está fortalecendo a moeda norte-americana e pressionando para baixo os rendimentos dos Treasuries (títulos públicos norte-americanos) de curto prazo, segundo um novo estudo do Banco de Compensaçõ"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Tesouro Direto hoje: prefixados sobem e IPCA+ recua; veja as taxas",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-03122026/",
-   "publicado": "2026-12-03T12:46:59+00:00",
-   "tickers": [],
-   "resumo": "Papéis com taxa fixa passam a pagar mais nesta quinta, e títulos atrelados à inflação ficam mais caros. Simulação mostra o efeito em R$ 10 mil. Veja a tabela."
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Warren Buffett queria investir no Bank of America. Primeiro, precisou passar pelo atendimento ao cliente",
-   "url": "https://investnews.com.br/negocios/warren-buffett-queria-investir-no-bank-of-america-primeiro-precisou-passar-pelo-atendimento-ao-cliente/",
-   "publicado": "2026-12-03T12:32:17+00:00",
-   "tickers": [],
-   "resumo": "O investimento de US$ 5 bilhões ocorreu em 2011, quando as ações do banco despencavam após a crise financeira"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "GPA obtém vitória na Justiça em disputa com Casino sobre indenização bilionária",
-   "url": "https://investnews.com.br/negocios/gpa-obtem-vitoria-na-justica-em-disputa-com-casino-sobre-indenizacao-bilionaria/",
-   "publicado": "2026-12-03T12:11:37+00:00",
-   "tickers": [],
-   "resumo": "Decisão rejeita reconhecimento no Brasil de reestruturação francesa que poderia extinguir obrigação do antigo controlador"
   },
   {
    "fonte": "Valor Investe",
@@ -454,14 +626,6 @@
    "publicado": "2026-12-03T10:55:24+00:00",
    "tickers": [],
    "resumo": "Sem indicadores econômicos relevantes na agenda doméstica e internacional desta quinta-feira (3), os mercados concentram as atenções no avanço da Proposta de Emenda à Constituição (PEC) voltada à contenção de despesas obrigatórias do governo — considerada peça-chave pelo mercado "
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Bitcoin e criptomoedas desabam após “alerta quântico” da agência de segurança nacional dos EUA",
-   "url": "https://investnews.com.br/investimentos/bitcoin-e-criptomoedas-desabam-apos-alerta-quantico-da-agencia-de-seguranca-nacional-dos-eua/",
-   "publicado": "2026-12-03T10:53:33+00:00",
-   "tickers": [],
-   "resumo": "Órgão americano pediu que operadores e fornecedores de sistemas de segurança nacional “acelerem imediatamente” a transição para a criptografia pós-quântica"
   },
   {
    "fonte": "Valor Investe",
@@ -496,28 +660,12 @@
    "resumo": "A Corient, cujas origens remontam a um modesto family office no Canadá, vem absorvendo diversas firmas tradicionais de wealth management e, em menos de seis anos, já administra mais de US$ 550 bilhões. Com sede em Miami e caixa reforçado pela entrada do Mubadala Capital como sóci"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Como o digital e os impostos mudam o setor de beleza",
-   "url": "https://investnews.com.br/videos/como-o-digital-e-os-impostos-mudam-o-setor-de-beleza/",
-   "publicado": "2026-12-03T09:50:00+00:00",
-   "tickers": [],
-   "resumo": "Em entrevista ao InvestNews, Marcelo Zimet, CEO da L’Oréal Brasil, explica como a tecnologia e a reforma tributária transformam o 3º maior mercado do mundo."
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Gradualmente e, então, de repente, 50 anos",
    "url": "https://valorinveste.globo.com/blogs/felipe-paiva/coluna/gradualmente-e-entao-de-repente-50-anos.ghtml",
    "publicado": "2026-12-03T09:40:01+00:00",
    "tickers": [],
    "resumo": "Nesse ano, completei 50 anos, quase 30 deles dedicados ao mercado de capitais brasileiro. A Comissão de Valores Mobiliários, a CVM, também completa cinco décadas de existência. Nascemos ambos em 1976: eu com registro em cartório em Minas Gerais, em 16 de outubro, e a CVM pela Lei"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "‘A gente virou a Globo’: como os maiores canais do YouTube passaram a disputar o dinheiro da TV",
-   "url": "https://investnews.com.br/negocios/a-gente-virou-a-globo-canais-youtube/",
-   "publicado": "2026-12-03T09:34:36+00:00",
-   "tickers": [],
-   "resumo": "Com programação fixa e mais funcionários, canais brasileiros atuam cada vez mais como empresas de conteúdo"
   },
   {
    "fonte": "Valor Investe",
@@ -560,14 +708,6 @@
    "resumo": "Os investidores estrangeiros, as entidades de previdência e os pequenos investidores adotam estratégias distintas na hora de aplicar recursos em títulos públicos. Enquanto os primeiros concentram seus recursos em papéis com rentabilidade prefixada, as entidades de previdência pri"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Como os chefes do tráfico transformaram a Amazônia em um corredor do crime",
-   "url": "https://investnews.com.br/the-wall-street-journal/como-os-chefes-do-trafico-transformaram-a-amazonia-em-um-corredor-do-crime/",
-   "publicado": "2026-12-03T08:07:00+00:00",
-   "tickers": [],
-   "resumo": "Da cocaína ao ouro e à madeira extraídos ilegalmente, organizações criminosas estão explorando as fronteiras sem lei da Amazônia"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "OPINIÃO. O homem que salvou o capitalismo",
    "url": "https://braziljournal.com/opiniao-o-homem-que-salvou-o-capitalismo",
@@ -576,44 +716,12 @@
    "resumo": "Numa noite de outubro de 2008, Hank Paulson, então secretário do Tesouro dos EUA, estava dormindo depois de um longo dia de reuniões, até que recebeu um telefonema de um tal de Warren. Num primeiro momento, ele achou que era o Warren que prestava vários serviços para sua mãe. Mas"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Gestora Patria conclui compra de ativos da UnitedHealth por US$ 1 bilhão",
-   "url": "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth/",
-   "publicado": "2026-12-02T22:08:03+00:00",
-   "tickers": [],
-   "resumo": "É o maior investimento em private equity da gestora brasileira, que aposta no mercado de saúde no Chile e na Colômbia"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Havan, de Luciano Hang, prevê investir R$ 1,4 bilhão para abrir lojas no Paraguai",
-   "url": "https://investnews.com.br/negocios/havan-investir-bilhao-abrir-lojas-paraguai/",
-   "publicado": "2026-12-02T22:05:05+00:00",
-   "tickers": [],
-   "resumo": "País vizinho deve ser o primeiro mercado da rede de Luciano Hang fora do Brasil, com até oito megalojas"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Magazine Luiza abre caminho para novos sócios de peso com mudança no estatuto",
-   "url": "https://investnews.com.br/negocios/magazine-luiza-opa-poison-pill-estatuto/",
-   "publicado": "2026-12-02T21:48:13+00:00",
-   "tickers": [],
-   "resumo": "Reforma do estatuto foi aprovada por 82,75% do capital presente, após maioria contrária no voto a distância"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "Bradesco investe na AmFi, que está criando uma infra para o crédito privado",
    "url": "https://braziljournal.com/bradesco-investe-na-amfi-que-esta-criando-uma-infra-para-o-credito-privado",
    "publicado": "2026-12-02T20:51:00+00:00",
    "tickers": [],
    "resumo": "A AmFi – que fornece infraestrutura para gestoras de fundos, com foco em FIDCs – atraiu o Bradesco numa rodada que vai bancar sua evolução no mercado de crédito privado, incluindo a entrada em administração fiduciária e custódia. A Série A, cujo valor e valuation não foram revela"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "3 ETFs que unem ações do exterior e os juros do Brasil na mesma cota",
-   "url": "https://investnews.com.br/investimentos/3-etfs-que-unem-acoes-do-exterior-e-os-juros-do-brasil-na-mesma-cota/",
-   "publicado": "2026-12-02T20:45:38+00:00",
-   "tickers": [],
-   "resumo": "Fundos mesclam 80% de títulos públicos brasileiros e 20% de ações globais, com cotas a partir de R$ 60; veja os prós e contras"
   },
   {
    "fonte": "Brazil Journal",
@@ -632,14 +740,6 @@
    "resumo": "A Comissão de Valores Mobiliários (CVM) divulgou nesta quarta-feira (2) a agenda regulatória de 2027, que prevê a edição de sete normas, ante nove da agenda anterior. A maioria dos temas já estava na agenda em 2026 e é a continuidade de consultas públicas realizadas em 2025. \nAlg"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Escala 5×2: duas folgas valem um dia de salário; veja o que muda no holerite",
-   "url": "https://investnews.com.br/economia/escala-5x2-folgas-salario-holerite/",
-   "publicado": "2026-12-02T20:00:11+00:00",
-   "tickers": [],
-   "resumo": "Salário não muda, mas regra do governo altera falta, hora extra e repouso; especialistas divergem"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "OPINIÃO. De Omaha para o mundo, sem nunca sair de casa",
    "url": "https://braziljournal.com/opiniao-de-omaha-para-o-mundo-sem-nunca-sair-de-casa",
@@ -656,14 +756,6 @@
    "resumo": "A Comissão de Valores Mobiliários (CVM) ainda não criou uma regulamentação para os influenciadores financeiros, como a agenda deste ano previa. Contudo, a avaliação de especialistas é que houve avanços na autorregulação e que o caminho para evoluir não é proibir esses profissiona"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Mineradora australiana fornecerá terras raras de Minas Gerais a empresa financiada pelo Pentágono",
-   "url": "https://investnews.com.br/negocios/mineradora-australiana-fornecera-terras-raras-de-minas-gerais-a-empresa-financiada-pelo-pentagono/",
-   "publicado": "2026-12-02T18:50:30+00:00",
-   "tickers": [],
-   "resumo": "Acordo prevê envio de terras raras de Araxá aos EUA; Phoenix tem crédito de US$ 500 milhões do Pentágono em análise"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Buffett previa alta das ações da Berkshire Hathaway após sua morte; veja o que aconteceu",
    "url": "https://valorinveste.globo.com/produtos/investimento-no-exterior/noticia/2026/12/02/buffett-previa-alta-das-acoes-da-berkshire-hathaway-apos-sua-morte-veja-o-que-aconteceu.ghtml",
@@ -673,30 +765,6 @@
     "COCA34"
    ],
    "resumo": "Em mais de seis décadas à frente da Berkshire Hathaway, Warren Buffett fez inúmeras apostas certeiras no mercado financeiro. Uma de suas previsões, entretanto, não se confirmou no primeiro pregão das ações do conglomerado após sua morte, aos 96 anos, anunciada na noite de terça-f"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Reforma tributária: como será avaliada a ‘boa-fé’ das empresas em 2027",
-   "url": "https://investnews.com.br/economia/reforma-tributaria-boa-fe-conformidade/",
-   "publicado": "2026-12-02T18:07:58+00:00",
-   "tickers": [],
-   "resumo": "Receita e Comitê Gestor do IBS listam condições para afastar multa por dúvida de interpretação"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "O segredo de Buffett para chegar aos 96 anos: Coca-Cola, McDonald’s e sorvete",
-   "url": "https://investnews.com.br/negocios/o-segredo-de-buffett-para-chegar-aos-96-anos-coca-cola-mcdonalds-e-sorvete/",
-   "publicado": "2026-12-02T17:50:18+00:00",
-   "tickers": [],
-   "resumo": "Buffett bebia pelo menos cinco latas por dia, incluindo Coca-Cola tradicional no trabalho e Cherry Coke em casa"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "De Coca-Cola a Amazon: as empresas em que Warren Buffett investiu (e as que evitou)",
-   "url": "https://investnews.com.br/negocios/empresas-warren-buffett-investiu/",
-   "publicado": "2026-12-02T17:11:09+00:00",
-   "tickers": [],
-   "resumo": "Warren Buffett construiu uma fortuna de US$ 158 bi com uma estratégia que privilegiava marcas fortes, negócios lucrativos e perspectivas de longo prazo"
   },
   {
    "fonte": "Valor Investe",
@@ -813,22 +881,6 @@
    "resumo": "O mercado de capitais passou a operar na velocidade da tecnologia. Os ataques cibernéticos também.\nA cibersegurança deixou de ser um assunto restrito às equipes de TI. Os ataques atingem organizações de diferentes setores e portes e ganham novas formas à medida que a própria tecn"
   },
   {
-   "fonte": "Brazil Journal",
-   "titulo": "“Quando você ajuda alguém, você ajuda o mundo”",
-   "url": "https://braziljournal.com/quando-voce-ajuda-alguem-voce-ajuda-o-mundo",
-   "publicado": "2026-12-02T02:47:00+00:00",
-   "tickers": [],
-   "resumo": "Abaixo, um trecho da última carta de Thanksgiving de Warren Buffett. One perhaps self-serving observation. I’m happy to say I feel better about the second half of my life than the first. My advice: Don’t beat yourself up over past mistakes – learn at least a little from them and "
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "MEMÓRIA. Warren Buffett, o investidor moral",
-   "url": "https://braziljournal.com/memoria-warren-buffett-o-investidor-moral",
-   "publicado": "2026-12-02T02:25:00+00:00",
-   "tickers": [],
-   "resumo": "Ao longo da história, alguns gênios mudaram a maneira como compreendemos o mundo.&nbsp; Newton e Einstein transformaram nossa compreensão da física. Darwin revolucionou a biologia. Warren Buffett transformou nossa maneira de pensar sobre investimentos, empresas e a geração de riq"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Ninguém acerta as seis dezenas da Mega-Sena 3093, e prêmio acumula em R$ 96 milhões; veja números",
    "url": "https://valorinveste.globo.com/loterias/noticia/2026/12/01/ninguem-acerta-as-seis-dezenas-da-mega-sena-3093-e-premio-acumula-em-r-96-milhoes-veja-numeros.ghtml",
@@ -853,14 +905,6 @@
    "resumo": "Warren Buffett, um dos investidores mais bem-sucedidos e mais seguidos do mundo, morreu nesta terça-feira (1º), aos 96 anos. A morte foi confirmada pela Berkshire Hathaway. \nBuffett deixou o comando executivo da empresa em dezembro de 2025 e, em 18 de setembro, passou a presidênc"
   },
   {
-   "fonte": "Brazil Journal",
-   "titulo": "Com o minério sob pressão, Vale mira o futuro no cobre",
-   "url": "https://braziljournal.com/com-o-minerio-sob-pressao-vale-mira-o-futuro-no-cobre",
-   "publicado": "2026-12-01T21:16:00+00:00",
-   "tickers": [],
-   "resumo": "NOVA YORK – A Vale decidiu mirar seu longo prazo no cobre, num momento em que as perspectivas para o minério de ferro se tornaram mais nebulosas. Em seu investor day aqui em Nova York, a mineradora admitiu a possibilidade de produzir menos minério no ano que vem, ao mesmo tempo e"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Itaú (ITUB3, ITUB4) pode ultrapassar Vale (VALE3) em peso no Ibovespa com nova composição do índice",
    "url": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/01/itau-itub3-itub4-pode-ultrapassar-vale-vale3-em-peso-no-ibovespa-com-nova-composicao-do-indice.ghtml",
@@ -875,32 +919,6 @@
     "VALE3"
    ],
    "resumo": "O Itaú Unibanco pode ultrapassar a Vale em representatividade no Ibovespa, principal índice de ações da bolsa brasileira, a partir de janeiro de 2027. A primeira prévia da nova carteira, divulgada nesta terça-feira (1º) pela B3, prevê a inclusão das ações ordinárias do banco (ITU"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "BC e CVM devem trabalhar em conjunto para fiscalizar tokenização",
-   "url": "https://valorinveste.globo.com/mercados/cripto/noticia/2026/12/01/bc-e-cvm-devem-trabalhar-em-conjunto-para-fiscalizar-tokenizacao.ghtml",
-   "publicado": "2026-12-01T19:26:04+00:00",
-   "tickers": [],
-   "resumo": "O Banco Central e a Comissão de Valores Mobiliários (CVM) estão conversando para criar um fórum de trabalho conjunto para fiscalizar o mercado de tokenização, após uma determinação do ministro do Supremo Tribunal Federal (STF) Flávio Dino no dia 19 de novembro. A análise é que ap"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Em 1ª fala, Trabuco diz que responsabilidade fiscal não é escolha de ocasião",
-   "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/noticia/2026/12/01/em-1a-fala-trabuco-almoco-febraban.ghtml",
-   "publicado": "2026-12-01T17:01:44+00:00",
-   "tickers": [],
-   "resumo": "Em sua primeira declaração pública após aceitar o convite para assumir o Ministério da Fazenda, Luiz Carlos Trabuco, ex-presidente do conselho de administração do Bradesco, afirmou nesta terça-feira (1º) que o governo tem \"base sólida e robusta\" e compromissos claros: cumprir as "
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Paulo Caffarelli e Alexandre Abreu são avaliados para presidência do BB (BBAS3), dizem fontes",
-   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/01/paulo-caffarelli-e-alexandre-abreu-sao-avaliados-para-presidencia-do-bb-bbas3-dizem-fontes.ghtml",
-   "publicado": "2026-12-01T15:24:32+00:00",
-   "tickers": [
-    "BBAS3"
-   ],
-   "resumo": "Os nomes de Paulo Caffarelli e Alexandre Abreu passaram a despontar para a presidência do Banco do Brasil, após a reunião do presidente Luiz Inácio Lula da Silva com a direção da instituição nessa segunda-feira (30). Segundo fontes do Palácio do Planalto e do banco, os executivos"
   }
  ]
 }
