@@ -3,32 +3,486 @@
  "itens": 105,
  "dados": [
   {
+   "fonte": "Valor Investe",
+   "titulo": "Estes três investimentos precisam ser os pilares da carteira em 2027, segundo a XP",
+   "url": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/08/estes-tres-investimentos-precisam-ser-os-pilares-da-carteira-em-2027-segundo-a-xp.ghtml",
+   "publicado": "2026-12-08T20:54:30+00:00",
+   "tickers": [],
+   "resumo": "O ano de 2027 continuará exigindo cautela e disciplina dos investidores, em um ambiente de bastante incerteza e volatilidade. O cenário será composto por um contexto externo menos favorável ao Brasil, dúvidas sobre a política econômica e o ajuste fiscal, inflação pressionada e cr"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Sua empresa vai entrar no Simples em 2027? A Receita quer saber seu faturamento até o dia 20",
+   "url": "https://investnews.com.br/negocios/simples-nacional-receita-anterior/",
+   "publicado": "2026-12-08T20:44:55+00:00",
+   "tickers": [],
+   "resumo": "Obrigação vale para quem estava em regimes como Lucro Presumido ou MEI e decidiu migrar para o Simples Nacional"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Nubank (ROXO34) vê oportunidade global de mais de US$ 1 trilhão e aposta em expansão internacional, diz David Vélez",
+   "url": "https://www.moneytimes.com.br/nubank-roxo34-ve-oportunidade-global-de-mais-de-us-1-trilhao-e-aposta-em-expansao-internacional-diz-david-velez-rnda/",
+   "publicado": "2026-12-08T20:42:11+00:00",
+   "tickers": [
+    "ROXO34"
+   ],
+   "resumo": "O CEO e fundador do Nubank (ROXO34), David Vélez, afirmou nesta terça-feira (8), durante o Dia do Investidor da companhia, que os problemas que deram origem à fintech no Brasil continuam presentes em diversos mercados ao redor do mundo e representam uma oportunidade de mais de US"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "PRIO (PRIO3) pode distribuir US$ 500 milhões em dividendos, estimam analistas",
+   "url": "https://www.suno.com.br/noticias/prio-prio3-dividendos-500-milhoes-analistas/",
+   "publicado": "2026-12-08T20:40:06+00:00",
+   "tickers": [
+    "PRIO3"
+   ],
+   "resumo": "PRIO (PRIO3) pode distribuir US$ 500 milhões em dividendos, estimam analistasA espera dos acionistas da PRIO (PRIO3) por dividendos pode estar mais perto do fim, e com uma cifra de peso. Após o Investor Day da petroleira, realizado na segunda-feira (7), analistas da XP Investimen"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
+   "url": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-058-a-r-57246-com-novo-pacote-fiscal-davs/",
+   "publicado": "2026-12-08T20:32:52+00:00",
+   "tickers": [],
+   "resumo": "O dólar encerrou o pregão desta terça-feira (8) em alta com os investidores reagindo negativamente às medidas para o ajuste fiscal do governo federal. A moeda encerrou o dia cotada a R$ 5,7246, com ganho de 0,58% no mercado à vista. O movimento local acompanhou o desempenho do dó"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Microsoft pede limites para os usos de IA que envolvem riscos mais elevados",
+   "url": "https://investnews.com.br/negocios/microsoft-pede-limites-para-os-usos-mais-perigosos-da-inteligencia-artificial/",
+   "publicado": "2026-12-08T20:02:30+00:00",
+   "tickers": [],
+   "resumo": "Presidente da Microsoft afirma que governos precisam impor regras mais rígidas para conter riscos da tecnologia"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "A rádio dos Batista — e a estratégia do seu family office",
+   "url": "https://braziljournal.com/a-radio-dos-batista-e-a-estrategia-do-seu-family-office",
+   "publicado": "2026-12-08T20:01:00+00:00",
+   "tickers": [],
+   "resumo": "Os irmãos Joesley e Wesley Batista se tornaram sócios do empresário João Camargo na TMC, a rede de rádios criada a partir da antiga Transamérica. A transação foi revelada ontem por nossos colegas do InvestNews, mas a sociedade já existe há dez meses."
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic",
+   "url": "https://www.moneytimes.com.br/pib-negativo-inflacao-acima-do-teto-e-emprego-os-dados-que-o-bc-tem-em-maos-para-decidir-a-selic-jcav/",
+   "publicado": "2026-12-08T20:00:00+00:00",
+   "tickers": [],
+   "resumo": "O Comitê de Política Monetária (Copom) do Banco Central (BC) deu início nesta terça-feira (8) a última reunião de 2026 com novos sinais de que o aperto monetário está fazendo efeito sobre a economia brasileira. A inflação, no entanto, segue longe de dar o alívio necessário para a"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Governo propõe taxar em 5% receitas de big techs",
+   "url": "https://www.moneytimes.com.br/governo-propoe-taxar-em-5-receitas-de-big-techs-2/",
+   "publicado": "2026-12-08T19:50:34+00:00",
+   "tickers": [],
+   "resumo": "O governo do presidente Luiz Inácio Lula da Silva propôs taxar em 5% a receita bruta das big techs que prestam serviços digitais no país, como parte do pacote fiscal anunciado na segunda-feira. A previsão é que a iniciativa gere uma receita de R$ 7 bilhões em 2027. Projeto aprese"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Cade aprova sem restrições venda da CSN Cimentos para chinesa Huaxin",
+   "url": "https://www.moneytimes.com.br/cade-aprova-sem-restricoes-venda-da-csn-cimentos-para-chinesa-huaxin/",
+   "publicado": "2026-12-08T19:42:49+00:00",
+   "tickers": [],
+   "resumo": "O Conselho Administrativo de Defesa Econômica (Cade) aprovou sem restrições a venda da CSN Cimentos para o grupo chinês Huaxin Building Materials Group, um negócio anunciado há um mês pelas companhias ao mercado. A CSN vendeu a segunda maior produtora de cimentos do Brasil para a"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Megafusão de Musk vai por água abaixo: Tesla (TSLA34) e SpaceX (SPCX34) desistem do negócio",
+   "url": "https://www.suno.com.br/noticias/tesla-tsla34-spacex-spcx34-desistem-fusao/",
+   "publicado": "2026-12-08T19:40:08+00:00",
+   "tickers": [
+    "SPCX34",
+    "TSLA34"
+   ],
+   "resumo": "Megafusão de Musk vai por água abaixo: Tesla (TSLA34) e SpaceX (SPCX34) desistem do negócioO plano de Elon Musk de reunir duas de suas maiores empresas em um único império bilionário encontrou um obstáculo difícil de superar: o preço. A Tesla (TSLA34) e a SpaceX (SPCX34) anunciar"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Tesouro Prefixado dispara em novembro, mas título atrelado à inflação lidera ganhos em 2026",
+   "url": "https://valorinveste.globo.com/produtos/renda-fixa/tesouro-direto/noticia/2026/12/08/tesouro-prefixado-dispara-em-novembro-mas-titulo-atrelado-a-inflacao-lidera-ganhos-em-2026.ghtml",
+   "publicado": "2026-12-08T19:29:31+00:00",
+   "tickers": [],
+   "resumo": "Os títulos prefixados de longo prazo tiveram a maior valorização da renda fixa em novembro, mas ainda não superaram o desempenho dos papéis atrelados à inflação no acumulado de 2026. Segundo dados da Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais (Anbim"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Ouro fecha em alta com decisão sobre juros dos EUA no radar",
+   "url": "https://www.moneytimes.com.br/ouro-fecha-em-alta-com-decisao-do-fed-sobre-juros-dos-eua-no-radar-davs/",
+   "publicado": "2026-12-08T19:19:25+00:00",
+   "tickers": [],
+   "resumo": "O metal foi beneficiado pela busca por ativos considerados seguros"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Projeto de ajuste fiscal pode ser votado na Câmara na quarta-feira (9), diz Motta",
+   "url": "https://www.moneytimes.com.br/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta-mazv/",
+   "publicado": "2026-12-08T19:15:02+00:00",
+   "tickers": [],
+   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o projeto de lei do ajuste fiscal elaborado pelo governo do presidente Luiz Inácio Lula da Silva pode ser votado já na quarta-feira (9) na Casa. &#8220;Nós iremos agora à reunião d"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Banco do Brasil (BBSA3): possível sucessor de Tarciana, Rossano Maranhão é visto como nome para ‘arrumar a casa’",
+   "url": "https://www.moneytimes.com.br/bb-bbsa3-possivel-sucessor-de-tarciana-maranhao-e-visto-como-nome-para-arrumar-a-casa-ombro-a-ombro-com-pares-privados/",
+   "publicado": "2026-12-08T19:14:26+00:00",
+   "tickers": [
+    "BBSA3"
+   ],
+   "resumo": "O Banco do Brasil (BBSA3) poderá ter um novo CEO até o fim da semana, com a entrada de Rossano Maranhão no páreo. Tanto o colunista Lauro Jardim, do O Globo, quanto o Broadcast cravaram o nome. Há pouco, a atual CEO, Tarciana Medeiros, cancelou a viagem que faria para Nova York s"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Mottu vira novo unicórnio brasileiro com aporte de US$ 125 milhões liderado pela Uber",
+   "url": "https://investnews.com.br/negocios/mottu-vira-novo-unicornio-brasileiro-com-aporte-de-us-125-milhoes-liderado-pela-uber/",
+   "publicado": "2026-12-08T19:11:03+00:00",
+   "tickers": [],
+   "resumo": "Startup de aluguel de motos foi avaliada em US$ 1,2 bilhão em rodada liderada pela Uber"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "CPHG11 conclui estreia na bolsa com captação de R$ 50 milhões",
+   "url": "https://www.suno.com.br/noticias/cphg11-primeira-emissao-cotas-50-milhoes/",
+   "publicado": "2026-12-08T19:08:08+00:00",
+   "tickers": [
+    "CPHG11"
+   ],
+   "resumo": "CPHG11 conclui estreia na bolsa com captação de R$ 50 milhõesO fundo imobiliário CPHG11, da Capitânia Crédito High Grade, encerrou em 7 de dezembro sua primeira emissão de cotas, captando R$ 50 milhões junto a 23 investidores. A oferta, registrada na CVM em 30 de setembro de 2026"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Bolsa descontada, juros nas alturas: BB-BI vê Ibovespa abaixo dos 200 mil pontos em 2027",
+   "url": "https://www.moneytimes.com.br/bolsa-descontada-juros-nas-alturas-bb-bi-ve-ibovespa-abaixo-dos-200-mil-pontos-em-2027-lils/",
+   "publicado": "2026-12-08T19:02:57+00:00",
+   "tickers": [],
+   "resumo": "A Bolsa não está cara, são os juros que estão &#8220;fora do lugar&#8221;. Pelo menos essa é a avaliação do BB Investimentos, que projeta uma valorização de 17% do Ibovespa (IBOV) nos próximos 12 meses frente ao níveis atuais – mas sem novos recordes. Para a equipe de analistas l"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Fundos perdem quase R$ 100 bilhões em um mês; quais escaparam da onda de resgates?",
+   "url": "https://valorinveste.globo.com/produtos/fundos/noticia/2026/12/08/fundos-perdem-quase-r-100-bilhoes-em-um-mes-quais-escaparam-da-onda-de-resgates.ghtml",
+   "publicado": "2026-12-08T18:59:05+00:00",
+   "tickers": [],
+   "resumo": "A indústria de fundos de investimento brasileira chega à reta final de 2026 com uma intensificação das retiradas de recursos pelos investidores. Em novembro, os resgates líquidos (saques descontados os aportes) somaram R$ 99,6 bilhões, o maior volume mensal deste ano e mais que o"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Meta informa ao TSE que não conseguiu preservar dados de contas em ação de Flávio contra Lula",
+   "url": "https://www.moneytimes.com.br/meta-informa-ao-tse-que-nao-conseguiu-preservar-dados-de-contas-em-acao-de-flavio-contra-lula/",
+   "publicado": "2026-12-08T18:56:27+00:00",
+   "tickers": [],
+   "resumo": "A Meta, empresa dona de Facebook, WhatsApp e Instagram informou ao Tribunal Superior Eleitoral (TSE) que não conseguiu preservar parte de dados de contas que foram solicitados pela Corte em ação do senador e ex-candidato à Presidência da República, Flávio Bolsonaro (PL-RJ) contra"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Camil (CAML3) anuncia recompra milionária e cancela ações; veja o que muda",
+   "url": "https://www.suno.com.br/noticias/camil-caml3-recompra-milionaria-cancelamento-acoes/",
+   "publicado": "2026-12-08T18:40:07+00:00",
+   "tickers": [
+    "CAML3"
+   ],
+   "resumo": "Camil (CAML3) anuncia recompra milionária e cancela ações; veja o que mudaA Camil (CAML3) decidiu reduzir o número de ações de seu capital social e, ao mesmo tempo, abriu espaço para novas compras de papéis na bolsa. A companhia aprovou o cancelamento de 8,9 milhões de ações mant"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Para o Nubank, reinvenção de serviços bancários abre caminho para chegar a mais de 100 países",
+   "url": "https://investnews.com.br/negocios/nu-migracao-clientes-a-bancos-digitais/",
+   "publicado": "2026-12-08T18:34:43+00:00",
+   "tickers": [],
+   "resumo": "Fundador David Vélez escreve carta a investidores por ocasião do aniversário de cinco anos do IPO em Nova York"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Nasce um unicórnio: Mottu vale US$ 1,2 bilhão em rodada que inclui o Uber",
+   "url": "https://braziljournal.com/mottu-vale-us-1-2-bilhao-em-rodada-que-inclui-o-uber",
+   "publicado": "2026-12-08T18:31:00+00:00",
+   "tickers": [],
+   "resumo": "A Mottu – que aluga motos para motoboys e para o uso cotidiano – acaba de ser avaliada em US$ 1,2 bilhão numa rodada liderada pelo Uber, criando um novo unicórnio brasileiro num momento de aquecimento do mercado de venture capital. A captação também teve a participação da Valor C"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "De crédito a combate a fraudes: BC mapeia uso de IA no sistema financeiro e alerta sobre riscos",
+   "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/noticia/2026/12/08/de-credito-a-combate-a-fraudes-bc-mapeia-uso-de-ia-no-sistema-financeiro-e-alerta-sobre-riscos.ghtml",
+   "publicado": "2026-12-08T18:05:55+00:00",
+   "tickers": [],
+   "resumo": "Da automação de tarefas à avaliação do risco de crédito dos clientes, a inteligência artificial (IA) vem ganhando espaço nas operações das instituições do Sistema Financeiro Nacional (SFN). A velocidade de adoção da tecnologia, no entanto, não tem sido acompanhada, na mesma propo"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Banco do Brasil (BBAS3) leva Tarciana ao Investor Day em meio a rumores de troca no comando",
+   "url": "https://www.suno.com.br/noticias/banco-do-brasil-bbas3-investor-day/",
+   "publicado": "2026-12-08T17:53:03+00:00",
+   "tickers": [
+    "BBAS3"
+   ],
+   "resumo": "Banco do Brasil (BBAS3) leva Tarciana ao Investor Day em meio a rumores de troca no comandoCom os resultados pressionados e especulações sobre uma possível mudança na presidência, o Banco do Brasil (BBAS3) tem um encontro importante com o mercado nesta quarta-feira (9). A institu"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Raízen sepulta expansão do etanol de segunda geração e põe em xeque projeto financiado pelo BNDES",
+   "url": "https://investnews.com.br/negocios/raizen-e2g-estrategia-bndes/",
+   "publicado": "2026-12-08T17:35:03+00:00",
+   "tickers": [],
+   "resumo": "Usina em Andradina (SP) recebeu R$ 360 milhões, sendo metade do Fundo Clima; Raízen diz que vai terminar a obras e cumprir contrato com o banco de fomento"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "US$ 1.000 de graça para crianças: por que milhões de pais nos EUA não solicitaram o dinheiro?",
+   "url": "https://investnews.com.br/the-wall-street-journal/us-1-000-de-graca-para-criancas-por-que-milhoes-de-pais-nos-eua-nao-solicitaram-o-dinheiro/",
+   "publicado": "2026-12-08T17:06:04+00:00",
+   "tickers": [],
+   "resumo": "Bebês nascidos entre 2025 e 2028 têm direito ao dinheiro, e crianças mais velhas também podem se qualificar para receber recursos"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Buena Vista faz em Brasília o primeiro Ring the Bell de ETFs fora de São Paulo",
+   "url": "https://www.suno.com.br/noticias/buena-vista-faz-ring-the-bell-basilia/",
+   "publicado": "2026-12-08T17:05:55+00:00",
+   "tickers": [],
+   "resumo": "Buena Vista faz em Brasília o primeiro Ring the Bell de ETFs fora de São PauloA Buena Vista Capital e a B3 realizaram nesta segunda-feira (7), no Teatro Nacional Claudio Santoro, em Brasília, a primeira cerimônia oficial de toque do sino da bolsa fora de São Paulo. O Ring the Bel"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Aura (AURA33) esclarece valores do pagamento de dividendos",
+   "url": "https://www.suno.com.br/noticias/aura33-pagamento-dividendos-bdrs/",
+   "publicado": "2026-12-08T17:00:10+00:00",
+   "tickers": [
+    "AURA33"
+   ],
+   "resumo": "Aura (AURA33) esclarece valores do pagamento de dividendosA Aura Minerals Inc. (B3: AURA33, NASDAQ: AUGO) divulgou nesta segunda-feira, 7 de dezembro de 2026, comunicado ao mercado com esclarecimentos sobre o processo de pagamento de dividendos anunciado no Fato Relevante de 5 de"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Dívida global chega a recorde de US$ 372 trilhões, diz Instituto de Finanças Internacionais",
+   "url": "https://investnews.com.br/economia/divida-global-recorde-us-372-trilhoes-iif/",
+   "publicado": "2026-12-08T16:40:14+00:00",
+   "tickers": [],
+   "resumo": "Envelhecimento da população e investimentos em IA vão acirrar a disputa por capital no mundo, aponta relatório"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "BTLG11: fundo lucra R$ 0,12 por cota com venda de imóvel",
+   "url": "https://www.suno.com.br/noticias/btlg11-venda-ativo-logistico-lucro-cota/",
+   "publicado": "2026-12-08T16:39:45+00:00",
+   "tickers": [
+    "BTLG11"
+   ],
+   "resumo": "BTLG11: fundo lucra R$ 0,12 por cota com venda de imóvelO fundo imobiliário BTLG11 (BTG Pactual Logística) recebeu nesta terça-feira (8) R$ 35,9 milhões referentes à primeira parcela da venda de 49% de participação no empreendimento BTLG Embu, operação que gerou lucro de R$ 0,12 "
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Bradesco (BBDC4) ainda não convence: analistas apontam riscos que podem frear recuperação",
+   "url": "https://www.suno.com.br/noticias/bradesco-bbdc4-analistas-xp-recuperacao-riscos/",
+   "publicado": "2026-12-08T16:30:08+00:00",
+   "tickers": [
+    "BBDC4"
+   ],
+   "resumo": "Bradesco (BBDC4) ainda não convence: analistas apontam riscos que podem frear recuperaçãoA recuperação do Bradesco (BBDC4) está em andamento, mas ainda não foi suficiente para convencer os analistas da XP Investimentos. Apesar dos avanços operacionais, a instituição mantém uma vi"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Quem é o magnata por trás do acordo de petróleo dos EUA na Venezuela",
+   "url": "https://investnews.com.br/negocios/magnata-acordo-petroleo-eua-venezuela/",
+   "publicado": "2026-12-08T16:21:10+00:00",
+   "tickers": [],
+   "resumo": "Alejandro Betancourt diz ter atuado na queda de Maduro; Casa Branca nega papel dele no plano"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Banco do Brasil (BBAS3): Rossano Maranhão deve assumir presidência e ações sobem",
+   "url": "https://www.suno.com.br/noticias/banco-do-brasil-bbas3-rossano-maranhao-presidente/",
+   "publicado": "2026-12-08T16:11:33+00:00",
+   "tickers": [
+    "BBAS3"
+   ],
+   "resumo": "Banco do Brasil (BBAS3): Rossano Maranhão deve assumir presidência e ações sobemAs ações do Banco do Brasil (BBAS3) operam em forte alta nesta terça-feira (8), em meio à notícia de que o presidente Luiz Inácio Lula da Silva escolheu o economista Rossano Maranhão para comandar a i"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Prefeito de NY propõe US$ 8 bilhões em impostos sobre ricos e Wall Street",
+   "url": "https://investnews.com.br/economia/prefeito-ny-8-bilhoes-impostos-sobre-ricos/",
+   "publicado": "2026-12-08T16:00:59+00:00",
+   "tickers": [],
+   "resumo": "Aumento proposto por Zohran Mamdani precisa passar pelo Legislativo estadual e pela governadora"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Aumento da CSLL e dividendos: quem perde mais entre Itaú, Bradesco, BB e Santander?",
+   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/08/aumento-da-csll-e-dividendos-quem-perde-mais-entre-itau-bradesco-bb-e-santander.ghtml",
+   "publicado": "2026-12-08T15:34:29+00:00",
+   "tickers": [],
+   "resumo": "A proposta do governo de elevar a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos de 20% para 25% acendeu um sinal de alerta para quem investe nas ações do setor. Com a mudança, a soma da alíquota padrão de imposto de renda e da CSLL sobre o lucro tributáv"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Simples híbrido ou normal: como fica a conta para prestadores de serviço",
+   "url": "https://investnews.com.br/economia/simples-hibrido-normal-servicos/",
+   "publicado": "2026-12-08T15:21:00+00:00",
+   "tickers": [],
+   "resumo": "Crédito do cliente e poder de preço definem se vale tirar o IBS e a CBS do DAS em 2027"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Dólar sobe e vai a R$ 5,72 depois de ajuste que ‘não convence’ e antes de decisões sobre juros",
+   "url": "https://investnews.com.br/investimentos/dolar-salta-17-e-vai-a-r-579-apos-ajuste/",
+   "publicado": "2026-12-08T14:51:18+00:00",
+   "tickers": [],
+   "resumo": "Moeda tem sexta alta em sete sessões, com mercado cético sobre efeitos do novo pacote fiscal; Ibovespa cai"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Pacote fiscal de Lula é insuficiente para conter dívida pública, avaliam analistas",
+   "url": "https://investnews.com.br/economia/pacote-fiscal-de-lula-e-insuficiente-para-conter-divida-publica-avaliam-analistas/",
+   "publicado": "2026-12-08T14:13:43+00:00",
+   "tickers": [],
+   "resumo": "Pacote fiscal de Lula é insuficiente para conter dívida pública, avaliam investidores"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "CLT ou PJ: quanto é preciso faturar para compensar salário, férias, 13º e FGTS?",
+   "url": "https://investnews.com.br/financas/clt-pj-quanto-faturar-salario-liquido/",
+   "publicado": "2026-12-08T13:20:34+00:00",
+   "tickers": [],
+   "resumo": "Comparação entre CLT, PJ e MEI deve considerar impostos, despesas profissionais e direitos trabalhistas"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Como usar o Google Vids para criar vídeos com IA do zero",
+   "url": "https://investnews.com.br/videos/como-usar-o-google-vids-para-criar-videos-com-ia-do-zero/",
+   "publicado": "2026-12-08T12:47:59+00:00",
+   "tickers": [],
+   "resumo": "Pedro Burgos mostra na prática como gerar clipes, criar avatares e automatizar sua produção audiovisual com inteligência artificial. Assista agora."
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Tesouro Direto: taxas sobem após novo pacote fiscal, e prefixados passam de 14%",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-14-08122026/",
+   "publicado": "2026-12-08T12:47:22+00:00",
+   "tickers": [],
+   "resumo": "Juros sobem em toda a curva; Educa+ curtos avançam mais de 0,10 ponto. Veja quanto perde quem vendesse antes do prazo e confira a tabela completa de taxas."
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Imposto sobre LCI pode elevar juros do financiamento imobiliário",
+   "url": "https://investnews.com.br/financas/imposto-sobre-lci-pode-elevar-juros-do-financiamento-imobiliario/",
+   "publicado": "2026-12-08T11:50:58+00:00",
+   "tickers": [],
+   "resumo": "Bancos podem elevar a remuneração dos títulos, aumentando o custo do crédito para compradores de imóveis"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Brasil fará primeira emissão de ‘panda bonds’ e prevê captar R$ 4,2 bilhões na China",
+   "url": "https://investnews.com.br/financas/brasil-fara-primeira-emissao-de-panda-bonds-e-preve-captar-r-42-bilhoes-na-china/",
+   "publicado": "2026-12-08T11:24:58+00:00",
+   "tickers": [],
+   "resumo": "Operação marca entrada inédita do país no mercado chinês de dívida"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Bitcoin derrete 62% desde a máxima histórica. É hora de encomendar o caixão?",
+   "url": "https://investnews.com.br/investimentos/bitcoin-derrete-62-desde-a-maxima-historica-e-hora-de-encomendar-o-caixao/",
+   "publicado": "2026-12-08T11:21:38+00:00",
+   "tickers": [],
+   "resumo": "A maior criptomoeda do mercado já enfrentou sete quedas de 50% ou mais em relação às suas máximas históricas"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Queridinha dos analistas, HYPE ganha segundo ETF na bolsa brasileira",
+   "url": "https://valorinveste.globo.com/mercados/cripto/noticia/2026/12/08/queridinha-dos-analistas-hype-ganha-segundo-etf-na-bolsa-brasileira.ghtml",
+   "publicado": "2026-12-08T11:00:00+00:00",
+   "tickers": [
+    "HYPH11",
+    "HYPL11"
+   ],
+   "resumo": "Menos de um mês depois de ganhar seu primeiro fundo de índice (ETF) no Brasil, o Hyperliquid (HYPE), um dos criptoativos que conquistaram espaço nas recomendações dos analistas do segmento neste ano, ganha mais um produto dedicado a ele na bolsa brasileira.\nA Galapagos Capital, e"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Nos leilões de baterias, deságio chocante e ofertas ‘misteriosas’",
+   "url": "https://braziljournal.com/nos-leiloes-de-baterias-desagio-chocante-e-ofertas-misteriosas",
+   "publicado": "2026-12-08T09:50:00+00:00",
+   "tickers": [],
+   "resumo": "Os primeiros leilões do Governo para a contratação de sistemas de armazenamento de energia, realizados na última semana, surpreenderam o mercado de diversas maneiras. A expectativa já era de uma competição acirrada, mas ainda assim o nível de disputa causou assombro, com os resul"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "O PSOL quer seduzir os jovens. A vítima vai ser o estagiário",
+   "url": "https://braziljournal.com/o-psol-quer-seduzir-os-jovens-a-vitima-vai-ser-o-estagiario",
+   "publicado": "2026-12-08T09:50:00+00:00",
+   "tickers": [],
+   "resumo": "Estagiário também é trabalhador, diz a nova campanha do PSOL. O PL 1714/2026, apresentado pela deputada federal Sâmia Bomfim (PSOL-SP), propõe substituir a Lei do Estágio de 2008 e alterar a legislação de 1990 que regulamentou o FGTS para ampliar os direitos trabalhistas dos esta"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "OPINIÃO. Jorge Gerdau e uma elite em extinção",
+   "url": "https://braziljournal.com/opiniao-jorge-gerdau-e-uma-elite-em-extincao",
+   "publicado": "2026-12-08T09:50:00+00:00",
+   "tickers": [],
+   "resumo": "Vinte de dois anos atrás, ao tentar lançar um veículo de comunicação dedicado à análise dos riscos políticos e econômicos do Brasil, ouvi de praticamente todas as lideranças empresariais que o nome escolhido jamais daria certo. VOTO era, na visão de muitos, um nome demasiadamente"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Opinião - O consumidor brasileiro mudou. E o varejo?",
+   "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/coluna/opiniao-o-consumidor-brasileiro-mudou-e-o-varejo.ghtml",
+   "publicado": "2026-12-08T09:40:00+00:00",
+   "tickers": [],
+   "resumo": "Boa parte das discussões sobre política econômica no Brasil parte dos interesses de quem produz, comercializa e arrecada. Pouco se discute o poder de quem consome. O debate sobre a chamada “taxa das blusinhas” foi emblemático nesse sentido: discutiu-se amplamente a competitividad"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Desamparo aprendido",
+   "url": "https://valorinveste.globo.com/blogs/ana-leoni/coluna/desamparo-aprendido.ghtml",
+   "publicado": "2026-12-08T09:30:01+00:00",
+   "tickers": [],
+   "resumo": "Aprender é um processo. Para algumas coisas, leva mais tempo; para outras, aprendemos na hora. Dizem que os erros servem para nos trazer lições importantes – e, por vezes, instantâneas –, mas nem sempre aprendemos com os nossos erros. Ou não aprendemos aquilo que deveríamos apren"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "A sorte de um amor tranquilo",
+   "url": "https://valorinveste.globo.com/blogs/eduardo-amuri/coluna/a-sorte-de-um-amor-tranquilo.ghtml",
+   "publicado": "2026-12-08T09:20:01+00:00",
+   "tickers": [],
+   "resumo": "Um amigo querido me mostrou um vídeo em que uma moça surfa ondas de 25 metros de altura no litoral português. É realmente a coisa mais linda, uma imensidão de água, um edifício líquido sendo rasgado por alguém ridiculamente atlético em cima de uma tábua de fibra de carbono. \nDepo"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Investidores que votam on-line em assembleias de empresas e fundos aumentam 8%",
+   "url": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/08/investidores-que-votam-on-line-em-assembleias-de-empresas-e-fundos-aumentam-8percent.ghtml",
+   "publicado": "2026-12-08T09:10:00+00:00",
+   "tickers": [],
+   "resumo": "A fatia de investidores que votaram em assembleias de companhias abertas e fundos imobiliários pela Área do Investidor no site e no aplicativo da B3  aumentou 8% de janeiro a outubro deste ano em comparação ao mesmo período de 2025, apontam dados divulgados pela bolsa brasileira."
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "LCI, LCA e debêntures incentivadas na mira do IOF: o que pode mudar para o investidor",
+   "url": "https://valorinveste.globo.com/credito-privado/noticia/2026/12/08/lci-lca-e-debentures-incentivadas-na-mira-do-iof-o-que-pode-mudar-para-o-investidor.ghtml",
+   "publicado": "2026-12-08T09:00:01+00:00",
+   "tickers": [],
+   "resumo": "Entre as medidas do novo pacote fiscal, anunciado nesta segunda-feira (7) pelo governo federal, está a cobrança de Imposto sobre Operações Financeiras (IOF) sobre títulos incentivados, investimentos em renda fixa que têm como um de seus principais atrativos a isenção de Imposto d"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Como o Brasil busca atrair data centers na contramão da resistência nos EUA e na Europa",
+   "url": "https://investnews.com.br/the-wall-street-journal/america-latina-atrai-data-centers-em-meio-a-resistencia-nos-eua-e-na-europa/",
+   "publicado": "2026-12-08T08:07:00+00:00",
+   "tickers": [],
+   "resumo": "América Latina abre as portas para data centers e prioriza investimentos em detrimento de temor com impacto ambiental"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Pacote fiscal: um tiro de festim",
+   "url": "https://braziljournal.com/pacote-fiscal-um-tiro-de-festim",
+   "publicado": "2026-12-07T23:33:00+00:00",
+   "tickers": [],
+   "resumo": "Com o futuro ministro Luiz Carlos Trabuco de coadjuvante, a ‘velha’ equipe econômica anunciou hoje a chamada segunda etapa do ajuste fiscal – mas não foi desta vez que o Governo convenceu o mercado. O dólar, que havia caído para R$ 5,64 pela manhã, inverteu a trajetória durante a"
+  },
+  {
    "fonte": "Brazil Journal",
    "titulo": "Howard Marks: Risco e retorno na era da AI",
    "url": "https://braziljournal.com/howard-marks-risco-e-retorno-na-era-da-ai",
    "publicado": "2026-12-07T22:15:00+00:00",
    "tickers": [],
    "resumo": "Howard Marks disse hoje que sempre se incomodou com a maneira como economistas e muitos investidores encaram a relação entre risco e retorno.&nbsp; “Aprendi ao longo dos anos que o que me ensinaram na Universidade de Chicago não faz sentido. Se risco e retorno são dependentes, se"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "C&A (CEAB3) adota escala 5×2 em todas as suas lojas no Brasil",
-   "url": "https://www.moneytimes.com.br/ca-ceab3-adota-escala-5x2-em-todas-as-suas-lojas-no-brasil-pads/",
-   "publicado": "2026-12-07T22:04:50+00:00",
-   "tickers": [
-    "CEAB3"
-   ],
-   "resumo": "A C&#38;A (CEAB3) passou a adotar nesta segunda-feira, 7, a escala de trabalho 5&#215;2 em todas as suas 345 lojas no Brasil. A obrigatoriedade do modelo está prevista para 16 de dezembro, quando a jornada semanal máxima será reduzida de 44 para 42 horas. A decisão foi tomada apó"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "IFIX fecha em queda nesta segunda-feira; CACR11 cai 5,87%",
-   "url": "https://www.suno.com.br/noticias/ifix-fecha-em-baixa-cacr11-lidera-quedas/",
-   "publicado": "2026-12-07T21:53:25+00:00",
-   "tickers": [
-    "CACR11"
-   ],
-   "resumo": "IFIX fecha em queda nesta segunda-feira; CACR11 cai 5,87%O IFIX fechou a segunda-feira (7) em 3.584,52 pontos, queda de 0,19%, equivalente a 6,78 pontos abaixo do pregão anterior. Entre os fundos imobiliários, o CACR11 (Cartesia Recebíveis Imobiliários) teve a maior perda do dia,"
   },
   {
    "fonte": "Brazil Journal",
@@ -39,92 +493,6 @@
    "resumo": "João Carlos Saad, o presidente do Grupo Bandeirantes, quer os empresários unidos e combativos para enfrentar o “ano difícil pela frente”. Num discurso corajoso durante o evento anual do Grupo Voto, no mês passado, quando foi homenageado por sua liderança e legado na comunicação b"
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "Ibovespa perde 9,5 mil pontos em cinco pregões e Magalu (MGLU3) despenca 12,8%",
-   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-7-dezembro-pacote-fiscal-magalu/",
-   "publicado": "2026-12-07T21:45:14+00:00",
-   "tickers": [
-    "MGLU3"
-   ],
-   "resumo": "Ibovespa perde 9,5 mil pontos em cinco pregões e Magalu (MGLU3) despenca 12,8%O mercado financeiro não deu nem uma semana de trégua a dezembro. Nesta segunda-feira (7), o Ibovespa recuou 0,84%, aos 168.862 pontos, registrando sua quinta queda consecutiva. Desde o último pregão de"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Fertilizantes Tocantins reduz fatia na AgroGalaxy (AGXY3) após conversão de dívida em ações",
-   "url": "https://www.moneytimes.com.br/fertilizantes-tocantins-reduz-fatia-na-agrogalaxy-agxy3-apos-conversao-de-divida-em-acoes-pads/",
-   "publicado": "2026-12-07T21:43:10+00:00",
-   "tickers": [
-    "AGXY3"
-   ],
-   "resumo": "A Fertilizantes Tocantins (FTO) reduziu sua participação acionária na AgroGalaxy (AGXY3) após receber ações da companhia por meio da conversão de debêntures prevista no plano de recuperação judicial da empresa. Segundo comunicado divulgado pela AgroGalaxy nesta segunda-feira (7),"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário da União: Caixa planeja lançamento em 2026",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-uniao-caixa-2026/",
-   "publicado": "2026-12-07T21:37:41+00:00",
-   "tickers": [],
-   "resumo": "Fundo imobiliário da União: Caixa planeja lançamento em 2026O governo federal, em parceria com a Caixa Econômica Federal, planeja lançar até o fim de 2026 um fundo imobiliário com patrimônio inicial de cerca de R$ 1,5 bilhão. O veículo reunirá 55 imóveis da União localizados em B"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Ibovespa completa 5º pregão negativo com tombo de bancos após novo pacote fiscal; dólar cai a R$ 5,69",
-   "url": "https://www.moneytimes.com.br/ibovespa-7-12-26-lils/",
-   "publicado": "2026-12-07T21:35:18+00:00",
-   "tickers": [],
-   "resumo": "Nesta segunda-feira (7), os investidores locais aumentaram o prêmio de risco com o anúncio do segundo pacote de medidas fiscais e o Ibovespa (IBOV) completou a quinta sessão consecutiva de perdas. O principal índice da bolsa brasileira terminou as negociações com queda de 0,83%, "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%",
-   "url": "https://www.moneytimes.com.br/petrobras-petr4-bofa-corta-preco-alvo-mas-projeta-dividendos-de-14-ccgg/",
-   "publicado": "2026-12-07T21:33:14+00:00",
-   "tickers": [
-    "PETR4"
-   ],
-   "resumo": "Depois da XP, foi a vez do Bank of America (BofA) revisar a visão sobre a Petrobras (PETR4). O banco reduziu o preço-alvo das ações preferenciais de R$ 72 para R$ 65. Para os ADRs (American Depositary Receipt ou Recibo de Depósito Americano), o alvo passou de US$ 24,8 para US$ 23"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Canadá está interessado em acordo comercial com Brasil ou com Mercosul, diz Carney",
-   "url": "https://www.moneytimes.com.br/canada-esta-interessado-em-acordo-comercial-com-brasil-ou-com-mercosul-diz-carney-pads/",
-   "publicado": "2026-12-07T21:21:30+00:00",
-   "tickers": [],
-   "resumo": "O Canadá está interessado tanto em um acordo comercial bilateral com o Brasil quanto em um acordo com o bloco sul-americano Mercosul, afirmou o primeiro-ministro canadense, Mark Carney, nesta segunda-feira. No início deste mês, a Reuters noticiou que o Brasil e o Canadá buscariam"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Dólar ensaia tombo, mas pacote fiscal de R$ 100 bilhões freia queda; veja fechamento",
-   "url": "https://www.suno.com.br/noticias/dolar-hoje-fechamento-2026-pacote-fiscal/",
-   "publicado": "2026-12-07T21:20:52+00:00",
-   "tickers": [],
-   "resumo": "Dólar ensaia tombo, mas pacote fiscal de R$ 100 bilhões freia queda; veja fechamentoO dólar chegou a ameaçar um tombo daqueles nesta segunda-feira (7), mas Brasília mudou o roteiro antes do fim do pregão. Depois de recuar mais de 1% pela manhã, a moeda americana perdeu parte do m"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Stuhlberger aumenta posição em ações brasileiras com Trabuco na Fazenda: ‘perspectivas menos negativas’",
-   "url": "https://www.moneytimes.com.br/luis-stuhlberger-aumenta-posicao-em-acoes-brasileiras-com-trabuco-na-fazenda-mlim/",
-   "publicado": "2026-12-07T21:17:07+00:00",
-   "tickers": [],
-   "resumo": "Para Luis Stuhlberger, CEO e CIO da Verde Asset, e gestor do Fundo Verde, o presidente Lula surpreendeu a todos com a indicação de Luiz Carlos Trabuco à Fazenda e conseguiu melhorar significativamente a visão dos agentes financeiros sobre os próximos quatro anos do governo petist"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Grupo do Habib’s pede prorrogação de proteção contra credores por mais 180 dias",
-   "url": "https://www.moneytimes.com.br/grupo-do-habibs-pede-prorrogacao-de-protecao-contra-credores-por-mais-180-dias-pads/",
-   "publicado": "2026-12-07T21:09:30+00:00",
-   "tickers": [],
-   "resumo": "O grupo Gennius, controlador das redes Habib&#8217;s, Ragazzo e Tendall Grill, pediu mais 180 dias de proteção contra execuções e cobranças dos credores abrangidos pelo processo de recuperação judicial que enfrenta desde agosto. A petição foi enviada à Justiça de São Paulo na sex"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Nvidia e Tesla despencam e deixam Wall Street no vermelho",
-   "url": "https://www.moneytimes.com.br/wall-street-7-12-26-lils/",
-   "publicado": "2026-12-07T21:08:26+00:00",
-   "tickers": [],
-   "resumo": "Wall Street encerrou o pregão desta segunda-feira (7) em forte queda com a pressão vendedora sobre o seto de tecnologia. Confira o fechamento dos índices: O que mexe com Wall Street hoje? A liquidação das ações do setor de tecnologia manteve Wall Street sob pressão. Desta vez, o "
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Verde, de Stuhlberger, vê luz no fim do túnel com Trabuco na Fazenda e amplia fatia em bolsa",
    "url": "https://valorinveste.globo.com/produtos/fundos/multimercados/noticia/2026/12/07/verde-ve-luz-no-fim-do-tunel-fiscal-com-trabuco-na-fazenda-e-reduz-protecoes-contra-o-real.ghtml",
@@ -133,66 +501,12 @@
    "resumo": "A escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda provocou uma mudança no cenário de risco desenhado pela Verde Asset. Na carta de gestão referente a novembro, a renomada gestora liderada por Luis Stuhlberger avalia que a nomeação do chairman do Bradesco, con"
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "Fiagros: entenda como a safra agrícola impacta os dividendos",
-   "url": "https://www.suno.com.br/noticias/fiagros-safra-agricola-dividendos-cotistas/",
-   "publicado": "2026-12-07T20:56:57+00:00",
-   "tickers": [],
-   "resumo": "Fiagros: entenda como a safra agrícola impacta os dividendosA Conab estima a safra brasileira de grãos 2026/27 em 366,1 milhões de toneladas, número que interessa também a quem investe em Fiagros. O ciclo de plantio, colheita e comercialização agrícola afeta o fluxo de caixa dos "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Ciclo do gado vira e frigoríficos devem sentir pressão sobre margens em 2027, diz BofA",
-   "url": "https://www.moneytimes.com.br/ciclo-do-gado-vira-e-frigorificos-devem-sentir-pressao-sobre-margens-em-2027-diz-bofa-pads/",
-   "publicado": "2026-12-07T20:48:07+00:00",
-   "tickers": [],
-   "resumo": "Depois de anos marcados pela liquidação de matrizes, o ciclo pecuário brasileiro começa a dar sinais de virada. A expectativa é que o aumento da retenção de fêmeas para recomposição dos rebanhos reduza a oferta de gado para abate em 2027, sustentando preços elevados do boi gordo "
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Axia Energia (AXIA3) fecha negócio de até R$ 504 milhões e mira mercado de data centers",
-   "url": "https://www.suno.com.br/noticias/axia-energia-axia3-acordo-data-centers/",
-   "publicado": "2026-12-07T20:40:17+00:00",
-   "tickers": [
-    "AXIA3"
-   ],
-   "resumo": "Axia Energia (AXIA3) fecha negócio de até R$ 504 milhões e mira mercado de data centersA Axia Energia (AXIA3), antiga Eletrobras, encontrou uma nova maneira de ganhar dinheiro com o avanço da inteligência artificial e da infraestrutura digital no Brasil. A companhia anunciou nest"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Petróleo cai quase 2% com sinais de negociações entre EUA-Irã",
-   "url": "https://www.moneytimes.com.br/petroleo-7-12-26-lils/",
-   "publicado": "2026-12-07T20:38:49+00:00",
-   "tickers": [],
-   "resumo": "As perspectivas positivas se sobrepuseram às preocupações com os ataques no Oriente Médio"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "BTHF11 paga dividendo mensal com yield de 1,27%",
-   "url": "https://www.suno.com.br/noticias/bthf11-dividendo-mensal-yield-127/",
-   "publicado": "2026-12-07T20:30:54+00:00",
-   "tickers": [
-    "BTHF11"
-   ],
-   "resumo": "BTHF11 paga dividendo mensal com yield de 1,27%O fundo imobiliário BTG Pactual Real Estate Hedge Fund (BTHF11) anunciou nesta segunda-feira (7) o pagamento de R$ 0,101 por cota em dividendos referentes a novembro, com depósito previsto para 14 de dezembro aos cotistas que mantinh"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Governo anuncia novo pacote fiscal de R$ 100 bilhões; entenda o que está em jogo para juros, dólar e bolsa",
    "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/noticia/2026/12/07/governo-anuncia-novo-pacote-fiscal-de-r-100-bilhoes-entenda-o-que-esta-em-jogo-para-juros-dolar-e-bolsa.ghtml",
    "publicado": "2026-12-07T19:50:24+00:00",
    "tickers": [],
    "resumo": "O governo federal anunciou nesta segunda-feira (7) uma nova etapa do pacote de ajuste fiscal, com medidas que devem gerar um impacto de R$ 100,4 bilhões nas contas públicas em 2027. A iniciativa busca conter o avanço da dívida pública e melhorar a percepção de risco dos investido"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Quando Taesa (TAEE11) paga dividendos? Confira o calendário",
-   "url": "https://www.suno.com.br/noticias/taesa-taee11-jpc-dividendos-11226/",
-   "publicado": "2026-12-07T19:49:43+00:00",
-   "tickers": [
-    "TAEE11"
-   ],
-   "resumo": "Quando Taesa (TAEE11) paga dividendos? Confira o calendárioQuem investe na Taesa (TAEE11) já sabe que a companhia não segue um calendário fixo, mensal ou trimestral, para pagar proventos. As distribuições acontecem de acordo com as deliberações da administração e a divulgação dos"
   },
   {
    "fonte": "InvestNews",
@@ -209,26 +523,6 @@
    "publicado": "2026-12-07T19:26:35+00:00",
    "tickers": [],
    "resumo": "Tributo terá impacto equivalente a uma alíquota de 5% de Imposto de Renda; governo Lula já havia tentado anteriormente a taxação"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "RECR11 eleva dividendos em 24% e paga yield mensal de 1,34%",
-   "url": "https://www.suno.com.br/noticias/recr11-dividendos-sobem-24-yield-mensal/",
-   "publicado": "2026-12-07T19:25:38+00:00",
-   "tickers": [
-    "RECR11"
-   ],
-   "resumo": "RECR11 eleva dividendos em 24% e paga yield mensal de 1,34%O fundo imobiliário REC Recebíveis Imobiliários (RECR11) anunciou, nesta segunda-feira (7), novos dividendos de R$ 0,9432 por cota referentes a novembro de 2026, com pagamento marcado para 14 de dezembro aos cotistas que "
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário MGRI11 fecha emissão com apenas dois cotistas",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-fecha-emissao-dois-fundos-institucionais/",
-   "publicado": "2026-12-07T19:13:52+00:00",
-   "tickers": [
-    "MGRI11"
-   ],
-   "resumo": "Fundo imobiliário MGRI11 fecha emissão com apenas dois cotistasO fundo imobiliário MGRI11, da Pátria Hospital da Bahia, encerrou em 12 de novembro sua terceira emissão de cotas, captando cerca de R$ 102,95 milhões junto a apenas dois fundos de investimento, sem participação de pe"
   },
   {
    "fonte": "InvestNews",
@@ -319,76 +613,12 @@
    "resumo": "Por meio de seu family office, irmãos Batista ficaram com 49% da rede em São Paulo, Rio de Janeiro e Minas"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Tesouro Direto hoje: taxas dos prefixados sobem à espera do pacote fiscal",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-pacote-fiscal-07122026/",
-   "publicado": "2026-12-07T13:01:01+00:00",
-   "tickers": [],
-   "resumo": "Juros pagos pelos papéis públicos avançam em todos os prazos; veja quanto R$ 10 mil perderam em um dia, por que os longos sofrem mais e confira a tabela."
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Casas Bahia pede autorização para financiamento de até R$ 1 bilhão com Banco do Brasil",
-   "url": "https://investnews.com.br/negocios/casas-bahia-pede-autorizacao-para-financiamento-de-ate-r-1-bilhao-com-banco-do-brasil/",
-   "publicado": "2026-12-07T12:52:13+00:00",
-   "tickers": [],
-   "resumo": "Varejista já utilizou R$ 100 milhões do crédito, destinado a reforçar o caixa durante a recuperação judicial"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Ataque hacker paralisa fábricas da LG Energy no mundo; produção começa a ser retomada",
-   "url": "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/",
-   "publicado": "2026-12-07T12:38:45+00:00",
-   "tickers": [],
-   "resumo": "Sete das 15 fábricas já retomaram as atividades; empresa ainda investiga a extensão dos danos causados pela invasão"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Tesla e SpaceX encerram negociações para fusão",
-   "url": "https://investnews.com.br/negocios/tesla-e-spacex-encerram-negociacoes-para-fusao/",
-   "publicado": "2026-12-07T12:26:01+00:00",
-   "tickers": [],
-   "resumo": "Comitês das duas empresas não chegaram a um consenso sobre os termos da operação, que reuniria negócios de Musk"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "Mubadala eleva oferta pela Kepler Weber em 7%",
    "url": "https://braziljournal.com/mubadala-eleva-oferta-pela-kepler-weber-em-7",
    "publicado": "2026-12-07T12:20:00+00:00",
    "tickers": [],
    "resumo": "O Mubadala Capital acaba de elevar de R$ 7,50 para R$ 8 por ação o preço de sua oferta pública pela Kepler Weber, a maior fabricante de equipamentos para armazenagem de grãos da América Latina. Com o aumento de 6,7% no valor da oferta, a gestora de ativos alternativos do fundo so"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Mubadala eleva oferta pela Kepler Weber e chega a R$ 490 milhões",
-   "url": "https://investnews.com.br/negocios/mubadala-eleva-preco-kepler-weber/",
-   "publicado": "2026-12-07T12:17:52+00:00",
-   "tickers": [],
-   "resumo": "Proposta original era de R$ 7,50 por ação; Mubadala agora oferece R$ 8 aos acionistas da companhia"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Accenture demite CEO das Américas após relacionamento com funcionária",
-   "url": "https://investnews.com.br/negocios/accenture-demite-ceo-das-americas-apos-relacionamento-com-funcionaria/",
-   "publicado": "2026-12-07T12:01:48+00:00",
-   "tickers": [],
-   "resumo": "Investigação independente apontou violação das regras internas; Manish Sharma foi reconduzido ao comando da região"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Café: safra recorde no Brasil não será suficiente para recuperar estoques nas bolsas",
-   "url": "https://investnews.com.br/economia/cafe-safra-recorde-no-brasil-nao-sera-suficiente-para-recuperar-estoques-nas-bolsas/",
-   "publicado": "2026-12-07T11:52:35+00:00",
-   "tickers": [],
-   "resumo": "A qualidade dos grãos limita a recomposição dos estoques certificados, mesmo com o aumento da produção brasileira"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Criptomoeda com tecnologia pós-quântica nada contra a maré e dispara 50%",
-   "url": "https://investnews.com.br/investimentos/criptomoeda-com-tecnologia-pos-quantica-nada-contra-a-mare-e-dispara-50/",
-   "publicado": "2026-12-07T11:04:29+00:00",
-   "tickers": [],
-   "resumo": "A algorand (ALGO) foi idealizada em 2017 por Silvio Micali, professor do MIT e vencedor do Prêmio Turing"
   },
   {
    "fonte": "Brazil Journal",
@@ -455,14 +685,6 @@
    "resumo": "A B3 está estudando estender o horário de negociação dos contratos preditivos. Atualmente, os negócios ocorrem das 10 às 18 horas, juntamente com todos os outros ativos presentes na B3, e a ideia, num primeiro momento, é ampliar para o intervalo das 7 da manhã às 21 horas, disse "
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Como um executivo do Walmart mudou as taxas dos cartões em todo o mercado",
-   "url": "https://investnews.com.br/the-wall-street-journal/ele-mudou-taxas-cartoes/",
-   "publicado": "2026-12-07T08:07:00+00:00",
-   "tickers": [],
-   "resumo": "Mike Cook enfrentou Visa e Mastercard para reduzir as tarifas que os lojistas pagam nas transações com cartões de débito e crédito"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "No fim do túnel — by Pedro Vinicio",
    "url": "https://braziljournal.com/no-fim-do-tunel-by-pedro-vinicio",
@@ -471,36 +693,12 @@
    "resumo": "Ver o último."
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Dos silos aos portos, o avanço de fundos árabes como o Mubadala sobre o agro brasileiro",
-   "url": "https://investnews.com.br/negocios/silos-a-portos-avanco-mubadala-no-agro/",
-   "publicado": "2026-12-06T22:13:27+00:00",
-   "tickers": [],
-   "resumo": "A oferta para chegar a 45% da Kepler Weber se soma a uma série de investimentos de governos árabes no agro brasileiro"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "Como o Véio da Havan trucou o MP do Maranhão – e venceu",
    "url": "https://braziljournal.com/como-o-veio-da-havan-trucou-o-mp-do-maranhao-e-venceu",
    "publicado": "2026-12-06T22:01:00+00:00",
    "tickers": [],
    "resumo": "Oito meses atrás, o Ministério Público do Maranhão resolveu ir à Justiça contra as lojas Havan, questionando a Estátua da Liberdade que fica na frente da sua loja de São Luís – a marca registrada da empresa. Acolhendo a denúncia do movimento #AquiNão, o MP argumentou que a estátu"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Alta do dólar testa apetite de investidor global por emergentes. E o Brasil corre mais riscos",
-   "url": "https://investnews.com.br/economia/alta-dolar-testa-apetite-de-investidor/",
-   "publicado": "2026-12-06T18:36:06+00:00",
-   "tickers": [],
-   "resumo": "Gestores globais apontam apetite maior a ativos de emergentes apesar de valorização do dólar"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Quando é paga a PLR 2026? Veja quem tem direito e como calcular o valor",
-   "url": "https://investnews.com.br/financas/plr-2026-quem-tem-direito-valor/",
-   "publicado": "2026-12-06T17:48:01+00:00",
-   "tickers": [],
-   "resumo": "A PLR segue calendário negociado entre empresas e trabalhadores e possui tabela própria de Imposto de Renda"
   },
   {
    "fonte": "Valor Investe",
@@ -527,30 +725,6 @@
    "resumo": "O valor médio gasto por presente de casamento entre os brasilerios entre janeiro e setembro deste ano foi de R$ 341,42, valor equivalente a 21,6% do salário mínimo atual, de R$ 1.621, segundo um levantamento do Casar.com, plataforma de sites e listas de presentes de casamento do "
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "O Brasil começou a se mover para armazenar energia em baterias. Mas o excesso de geração persiste",
-   "url": "https://investnews.com.br/economia/baterias-energia-nao-resolvem-excesso/",
-   "publicado": "2026-12-06T14:19:33+00:00",
-   "tickers": [],
-   "resumo": "Leilões realizados nesta semana atendem só uma fração da energia desperdiçada pela geração solar e eólica"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "CNPJ técnico: quem precisa fazer o cadastro e o que muda em 2027",
-   "url": "https://investnews.com.br/economia/cnpj-tecnico-quem-e-obrigado/",
-   "publicado": "2026-12-06T09:15:00+00:00",
-   "tickers": [],
-   "resumo": "Cadastro da Receita já está aberto; profissão regulamentada não escapa nem com faturamento baixo"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Nem magia resolve: filhos de fãs de Harry Potter não gostam da saga",
-   "url": "https://investnews.com.br/the-wall-street-journal/nem-magia-resolve-filhos-de-fas-de-harry-potter-nao-gostam-da-saga/",
-   "publicado": "2026-12-06T07:34:00+00:00",
-   "tickers": [],
-   "resumo": "As leituras em família e as maratonas de filmes com que esses pais sonhavam - 'um programa de antigamente' - não estão acontecendo"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "Himundo e sua inesgotável vontade de servir ao País",
    "url": "https://braziljournal.com/himundo-e-sua-inesgotavel-vontade-de-servir-ao-pais",
@@ -559,92 +733,12 @@
    "resumo": "Himundo era um político de carreira. Deputado por dois mandatos pelo longínquo estado do Arabá, senador por outros três, havia construído sua trajetória em um daqueles grotões onde a política ainda era uma atividade essencialmente artesanal."
   },
   {
-   "fonte": "Brazil Journal",
-   "titulo": "A educação brasileira tem solução?",
-   "url": "https://braziljournal.com/a-educacao-brasileira-tem-solucao",
-   "publicado": "2026-12-06T03:10:00+00:00",
-   "tickers": [],
-   "resumo": "Participei de um debate político antes das eleições. Lá pelas tantas, um dos candidatos a deputado federal descreveu a educação brasileira como terra arrasada, defendendo que era preciso uma revolução no setor, começar tudo de novo. Alguns empresários presentes, concordando, apla"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "Freud explica. Darín complica. Não perca ‘A Terapia Certa’",
-   "url": "https://braziljournal.com/freud-explica-darin-complica-nao-perca-a-terapia-certa",
-   "publicado": "2026-12-06T03:10:00+00:00",
-   "tickers": [],
-   "resumo": "Em Buenos Aires, a higiene mental adquiriu o status de hábito social. A psicanálise ocupa um lugar tão confortável no cotidiano portenho que questionar sua eficácia talvez seja uma das formas mais sofisticadas de irreverência argentina. É nesse terreno que Ricardo Darín transita "
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "OPINIÃO. Não se finja de morto: repense sua empresa. O que vi no Vale",
-   "url": "https://braziljournal.com/opiniao-nao-se-finja-de-morto-repense-sua-empresa-o-que-vi-no-vale",
-   "publicado": "2026-12-06T03:10:00+00:00",
-   "tickers": [],
-   "resumo": "Estou voltando a São Paulo depois de uma semana de imersão no Vale do Silício. Saio do futuro e volto para o presente. A cabeça está acelerada, e o sentimento é um misto de angústia, medo e excitação."
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "Kahneman e os vieses da vida",
-   "url": "https://braziljournal.com/kahneman-e-os-vieses-da-vida",
-   "publicado": "2026-12-06T03:10:00+00:00",
-   "tickers": [],
-   "resumo": "Em 2002, o psicólogo israelense Daniel Kahneman recebeu o Nobel de Economia junto com Vernon Smith por um conjunto de pesquisas que desafiava uma das premissas mais fundamentais da teoria econômica: a racionalidade humana. Ao lado de Amos Tversky, seu parceiro intelectual durante"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Fim da jornada de 35 horas: na Mercedes, sindicatos concordam com 2,5 horas a mais para salvar empregos",
-   "url": "https://investnews.com.br/economia/fim-da-jornada-de-35-horas-na-mercedes/",
-   "publicado": "2026-12-05T18:32:25+00:00",
-   "tickers": [],
-   "resumo": "Sindicato aceita mudança na Alemanha sem aumento de pagamento, em acordo que prevê investimento em fábricas"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Se fraude bancária acontece com o Muse, agente de IA da Meta, de quem é a culpa? Debate ganha força",
-   "url": "https://investnews.com.br/negocios/muse-agente-ia-de-quem-e-culpa-fraude/",
-   "publicado": "2026-12-05T17:34:45+00:00",
-   "tickers": [],
-   "resumo": "No Reino Unido, bancos dizem que não vão assumir ônus de ressarcir clientes em casos de perdas ou fraudes com agentes de IA"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Depois da Petrobras, argentina Pampa Energia investe em fertilizantes de olho em demanda no Brasil",
-   "url": "https://investnews.com.br/negocios/argentina-pampa-fertilizantes-olho-brasil/",
-   "publicado": "2026-12-05T13:08:51+00:00",
-   "tickers": [],
-   "resumo": "Empresa está perto de levantar US$ 1,8 bilhão para nova fábrica de fertilizantes à base de ureia"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "A maior parte da fortuna de Buffett poderá ficar nas mãos deste filantropo pouco conhecido",
-   "url": "https://investnews.com.br/negocios/a-maior-parte-da-fortuna-de-buffett-podera-ficar-nas-maos-deste-filantropo-pouco-conhecido/",
-   "publicado": "2026-12-05T12:01:11+00:00",
-   "tickers": [],
-   "resumo": "Ex-genro de Buffett comanda fundação que deverá receber a maior parte dos recursos"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "CVM, Fazenda e B3 avançam na estruturação do mercado de carbono no Brasil",
    "url": "https://valorinveste.globo.com/mercados/noticia/2026/12/04/cvm-fazenda-e-b3-avancam-na-estruturacao-do-mercado-de-carbono-no-brasil.ghtml",
    "publicado": "2026-12-04T22:02:07+00:00",
    "tickers": [],
    "resumo": "A Comissão de Valores Mobiliários (CVM), o Ministério da Fazenda e a B3 avançaram nesta sexta-feira (4) na preparação do mercado regulado de carbono brasileiro. As instituições formalizaram parcerias para desenvolver as regras e a infraestrutura necessárias à negociação de ativos"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "A brecha na Anvisa que criou um mercado ilegal de bilhões",
-   "url": "https://braziljournal.com/a-brecha-na-anvisa-que-criou-um-mercado-ilegal-de-bilhoes",
-   "publicado": "2026-12-04T20:01:00+00:00",
-   "tickers": [],
-   "resumo": "Uma brecha regulatória na Anvisa está criando um mercado bilionário paralelo e ilegal na corrida das canetas emagrecedoras.&nbsp; A regulamentação brasileira permite que farmácias de manipulação importem princípios ativos para preparar medicamentos sob medida, conforme as exigênc"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "Absolute: “O mercado não vai dar crédito apenas a um nome”",
-   "url": "https://braziljournal.com/absolute-o-mercado-nao-vai-dar-credito-apenas-a-um-nome",
-   "publicado": "2026-12-04T18:11:00+00:00",
-   "tickers": [],
-   "resumo": "A indicação de Luiz Carlos Trabuco para a Fazenda reduz o risco de descontrole fiscal que o mercado precificou logo depois da eleição – mas ainda há muito ceticismo sobre o tamanho e a efetividade do ajuste que o governo está disposto a fazer, na visão da Absolute. “O mercado não"
   },
   {
    "fonte": "Valor Investe",
@@ -789,97 +883,6 @@
    "publicado": "2026-12-03T09:30:00+00:00",
    "tickers": [],
    "resumo": "Toda vez que alguém me pergunta o que é DeFi, a tentação é responder com uma lista de nomes: Uniswap, Aave, Hyperliquid, Chainlink. Só que essa lista muda a cada ciclo, e quem acompanha DeFi pelas marcas pode deixar de ver a floresta. Muitos desses protocolos são, sim, importante"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Warren Buffett, um bilionário diferente dos outros",
-   "url": "https://valorinveste.globo.com/blogs/fernando-torres/post/2026/12/warren-buffett-um-bilionario-diferente-dos-outros.ghtml",
-   "publicado": "2026-12-03T09:20:00+00:00",
-   "tickers": [],
-   "resumo": "Alista de lições deixada por Warren Buffett, que morreu na terça-feira, aos 96 anos, não é pequena. Entre as principais estão a ideia de encarar a compra de ações como a aquisição de um pedaço de um negócio, e não como um joguinho de trade, e a importância do longo prazo e da con"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Entrada pesa mais que juros na compra do primeiro imóvel ou veículo",
-   "url": "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/12/03/entrada-pesa-mais-que-juros-na-compra-do-primeiro-imovel-ou-veiculo.ghtml",
-   "publicado": "2026-12-03T09:15:01+00:00",
-   "tickers": [],
-   "resumo": "A falta de dinheiro para a entrada é o principal entrave citado por 46,1% dos entrevistados que buscam comprar imóvel ou veículo, segundo levantamento da Mycon, fintech especializada em consórcios. O percentual exigido costuma ser de 20% a 30% do valor do bem. Para ter ideia do p"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Da máquina de pelúcia ao streaming: os vícios que corroem o bolso além das bets",
-   "url": "https://valorinveste.globo.com/objetivo/organize-as-contas/noticia/2026/12/03/da-maquina-de-pelucia-ao-streaming-os-vicios-que-corroem-o-bolso-alem-das-bets.ghtml",
-   "publicado": "2026-12-03T09:10:00+00:00",
-   "tickers": [],
-   "resumo": "Em um dia comum do fim dos anos 1990, João* viu uma máquina de vídeo poker no Paraguai despejar à sua frente uma sacola cheia de dinheiro em notas locais. Enquanto muitos recolheriam o prêmio e voltariam de viagem para casa, no Brasil, assim que o primeiro grande ganho fosse feit"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos",
-   "url": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/03/prefixados-ipca-ou-selic-veja-como-grandes-investidores-aplicam-em-titulos-publicos.ghtml",
-   "publicado": "2026-12-03T09:00:00+00:00",
-   "tickers": [],
-   "resumo": "Os investidores estrangeiros, as entidades de previdência e os pequenos investidores adotam estratégias distintas na hora de aplicar recursos em títulos públicos. Enquanto os primeiros concentram seus recursos em papéis com rentabilidade prefixada, as entidades de previdência pri"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "CVM divulga agenda regulatória de 2027",
-   "url": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/02/cvm-divulga-agenda-regulatoria-de-2027.ghtml",
-   "publicado": "2026-12-02T20:31:53+00:00",
-   "tickers": [],
-   "resumo": "A Comissão de Valores Mobiliários (CVM) divulgou nesta quarta-feira (2) a agenda regulatória de 2027, que prevê a edição de sete normas, ante nove da agenda anterior. A maioria dos temas já estava na agenda em 2026 e é a continuidade de consultas públicas realizadas em 2025. \nAlg"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Influenciadores financeiros devem ser capacitados e monitorados, segundo especialistas",
-   "url": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/02/influenciadores-financeiros-devem-ser-capacitados-e-monitorados-segundo-especialistas.ghtml",
-   "publicado": "2026-12-02T19:16:04+00:00",
-   "tickers": [],
-   "resumo": "A Comissão de Valores Mobiliários (CVM) ainda não criou uma regulamentação para os influenciadores financeiros, como a agenda deste ano previa. Contudo, a avaliação de especialistas é que houve avanços na autorregulação e que o caminho para evoluir não é proibir esses profissiona"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Buffett previa alta das ações da Berkshire Hathaway após sua morte; veja o que aconteceu",
-   "url": "https://valorinveste.globo.com/produtos/investimento-no-exterior/noticia/2026/12/02/buffett-previa-alta-das-acoes-da-berkshire-hathaway-apos-sua-morte-veja-o-que-aconteceu.ghtml",
-   "publicado": "2026-12-02T18:39:34+00:00",
-   "tickers": [
-    "BERK34",
-    "COCA34"
-   ],
-   "resumo": "Em mais de seis décadas à frente da Berkshire Hathaway, Warren Buffett fez inúmeras apostas certeiras no mercado financeiro. Uma de suas previsões, entretanto, não se confirmou no primeiro pregão das ações do conglomerado após sua morte, aos 96 anos, anunciada na noite de terça-f"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Warren Buffett: o que o maior investidor do mundo ensinou a gerações sobre dinheiro",
-   "url": "https://valorinveste.globo.com/produtos/investimento-no-exterior/noticia/2026/12/02/warren-buffett-ensinamentos-dinheiro-investimentos.ghtml",
-   "publicado": "2026-12-02T16:30:01+00:00",
-   "tickers": [],
-   "resumo": "Não é preciso dominar modelos financeiros sofisticados, acompanhar diariamente as oscilações das bolsas de valores ou ter acesso a informações privilegiadas para construir patrimônio. Paciência, disciplina, bom senso e a capacidade de identificar bons negócios estão entre os prin"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Durigan diz que governo finaliza pacote fiscal para enviar ao Congresso",
-   "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/noticia/2026/12/02/durigan-diz-que-governo-finaliza-pacote-fiscal-para-enviar-ao-congresso.ghtml",
-   "publicado": "2026-12-02T15:41:26+00:00",
-   "tickers": [],
-   "resumo": "O ministro da Fazenda, Dario Durigan, afirmou nesta quarta-feira (2) que seu sucessor, Luiz Carlos Trabuco, irá a Brasília para dar início formal aos trabalhos de transição no comando da equipe econômica. Entre os temas a serem discutidos pelos dois estão as medidas de ajuste fis"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "PicPay lança cartão de crédito para jovens de 16 e 17 anos",
-   "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/12/02/picpay-lanca-cartao-de-credito-para-jovens-de-16-e-17-anos.ghtml",
-   "publicado": "2026-12-02T14:06:54+00:00",
-   "tickers": [],
-   "resumo": "O PicPay lançou uma modalidade de cartão de crédito voltada a clientes a partir de 16 anos, com limite de até R$ 5 mil atrelado ao valor guardado em um cofrinho. Embora a conta digital do banco atenda menores de qualquer idade, o novo recurso exige a faixa etária entre 16 e 17 an"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "PIB do 3º trimestre cai: o que muda para juros, crédito e bolso",
-   "url": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/02/pib-do-3o-trimestre-cai-o-que-muda-para-juros-credito-e-bolso.ghtml",
-   "publicado": "2026-12-02T12:54:15+00:00",
-   "tickers": [],
-   "resumo": "O Produto Interno Bruto (PIB) do Brasil caiu 0,40% no terceiro trimestre de 2026 em relação ao segundo trimestre, segundo dados divulgados nesta quarta-feira pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado interrompe a sequência de expansão da economia e "
   }
  ]
 }
