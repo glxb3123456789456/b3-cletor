@@ -3,22 +3,192 @@
  "itens": 105,
  "dados": [
   {
+   "fonte": "Suno Noticias",
+   "titulo": "Fundo imobiliário URPR11 retoma venda de lotes após fim de obras",
+   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-urpr11-retoma-vendas-lotes-paraiba/",
+   "publicado": "2026-12-12T18:34:08+00:00",
+   "tickers": [
+    "URPR11"
+   ],
+   "resumo": "Fundo imobiliário URPR11 retoma venda de lotes após fim de obrasO fundo imobiliário Urca Prime Renda (URPR11) informou, em fato relevante divulgado na sexta-feira (11), a conclusão das obras de infraestrutura do loteamento Nova Sousa, em Sousa, na Paraíba. A administradora Vórtx "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Saem os camundongos, entram os chips. O futuro dos testes de medicamentos já chegou",
+   "url": "https://investnews.com.br/negocios/novos-testes-sem-animais/",
+   "publicado": "2026-12-12T18:17:00+00:00",
+   "tickers": [],
+   "resumo": "Agência que regula medicamentos nos EUA quer tornar os testes em animais exceção até o fim da década, mas a indústria ainda resiste"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Em meio ao ajuste fiscal, Lula diz que enviará ao Congresso projeto contra supersalários",
+   "url": "https://investnews.com.br/economia/lula-projeto-supersalarios-ajuste/",
+   "publicado": "2026-12-12T16:40:06+00:00",
+   "tickers": [],
+   "resumo": "Presidente promete encaminhar proposta na segunda-feira (14) e admite dificuldade para acabar com pagamentos acima do teto de R$ 46,4 mil"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "O mercado esperava ministros, recebeu Zeca Pagodinho e torcida pelo Palmeiras: o que Lula sinalizou na live",
+   "url": "https://www.moneytimes.com.br/o-mercado-esperava-ministros-recebeu-zeca-pagodinho-e-torcida-pelo-palmeiras-o-que-lula-sinalizou-na-live-jcav/",
+   "publicado": "2026-12-12T16:24:34+00:00",
+   "tickers": [],
+   "resumo": "A imprensa brasileira passou parte do sábado (12) de olho na transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones. A expectativa, mencionada inclusive pelo próprio presidente, era pelo anúncio dos ministros que integrarão o próximo"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Lula termina live sem anúncios de ministros; definição fica para a próxima semana",
+   "url": "https://www.moneytimes.com.br/lula-termina-live-sem-anuncios-de-ministros-definicao-fica-para-a-proxima-semana-jcav/",
+   "publicado": "2026-12-12T16:10:51+00:00",
+   "tickers": [],
+   "resumo": "Quem acompanhou a transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones neste sábado (12) à espera do anúncio de novos ministros terá de esperar mais alguns dias. Desde o início da live, a expectativa em torno da divulgação dos nome"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "‘Vamos parar de falar bobagem’: Lula rebate críticas de empresários ao fim da escala 6×1 e rejeita adiamento",
+   "url": "https://www.moneytimes.com.br/vamos-parar-de-falar-bobagem-lula-rebate-criticas-de-empresarios-ao-fim-da-escala-6x1-e-rejeita-adiamento-jcav/",
+   "publicado": "2026-12-12T15:28:35+00:00",
+   "tickers": [],
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) rebateu, neste sábado (12), as críticas de empresários ao fim da escala de trabalho 6&#215;1 e descartou a necessidade de adiar a entrada em vigor das novas regras. Durante uma transmissão ao vivo com o deputado federal André Janones, L"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Lula diz que ajuste fiscal é para ter ‘mais dinheiro sobrando’ e descarta mexer na Previdência",
+   "url": "https://www.moneytimes.com.br/lula-diz-que-ajuste-fiscal-e-para-ter-mais-dinheiro-sobrando-e-descarta-mexer-nos-beneficios-da-previdencia-jcav/",
+   "publicado": "2026-12-12T15:20:39+00:00",
+   "tickers": [],
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) defendeu, neste sábado (12), o pacote de ajuste fiscal e afirmou que as medidas têm como objetivo abrir espaço no Orçamento da União para ampliar os investimentos públicos. O petista, no entanto, voltou a descartar mudanças que comprome"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "China convoca GM e outras montadoras por projeto que barra carros chineses nos EUA",
+   "url": "https://investnews.com.br/economia/china-convoca-gm-crise-eua/",
+   "publicado": "2026-12-12T15:08:32+00:00",
+   "tickers": [],
+   "resumo": "Associação de GM, Ford e Stellantis apoia a proposta. A China respondeu por 26% das vendas globais da GM até setembro"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Eli Lilly quer colocar o Brasil no top 5 e aposta no Mounjaro",
+   "url": "https://www.moneytimes.com.br/a-elly-lilly-ve-brasil-como-estrategico-e-quer-pais-em-seu-top-5-jcav/",
+   "publicado": "2026-12-12T14:43:52+00:00",
+   "tickers": [],
+   "resumo": "O que começou como uma revolução nos consultórios médicos rapidamente se transformou em um fenômeno de negócios trilionário, redesenhando o mapa da indústria farmacêutica global. No centro dessa transformação está a americana Eli Lilly, que surfou essa onda como ninguém e agora f"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "ZAGH11 fecha venda de salas comerciais em Barueri por R$ 9,12 milhões",
+   "url": "https://www.suno.com.br/noticias/zagh11-venda-salas-comerciais-barueri/",
+   "publicado": "2026-12-12T14:20:10+00:00",
+   "tickers": [
+    "ZAGH11"
+   ],
+   "resumo": "ZAGH11 fecha venda de salas comerciais em Barueri por R$ 9,12 milhõesO fundo imobiliário Zagros Multiestratégia (ZAGH11) assinou nesta sexta-feira (11) um compromisso de compra e venda de dois conjuntos comerciais no edifício iTower, em Barueri (SP), por R$ 9,12 milhões, com lucr"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação",
+   "url": "https://www.moneytimes.com.br/comida-mais-barata-contas-mais-caras-o-efeito-colateral-da-reforma-tributaria-em-2027-na-inflacao-jcav/",
+   "publicado": "2026-12-12T14:13:35+00:00",
+   "tickers": [],
+   "resumo": "A reforma tributária pode se tornar mais um fator de pressão sobre a inflação brasileira em 2027. Em relatório divulgado recentemente, o Itaú BBA estima que a substituição do PIS/Cofins pela Contribuição sobre Bens e Serviços (CBS) deve acrescentar 0,55 ponto percentual ao Índice"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "O que é o Brasil fora da Faria Lima?",
+   "url": "https://www.moneytimes.com.br/o-que-e-o-brasil-fora-da-faria-lima/",
+   "publicado": "2026-12-12T14:00:00+00:00",
+   "tickers": [],
+   "resumo": "Eu não sei de que forma você interpreta a pergunta que eu faço no título da coluna de hoje, mas entenda: ela não é pejorativa nem tem uma resposta curta e direta. Mas ela, enquanto pergunta, é essencial que seja feita continuamente para quem investe, trabalha no mercado ou tem in"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Teste da vida real: On desenvolve sua primeira chuteira nos pés de Mbappé em jogos pra valer",
+   "url": "https://investnews.com.br/negocios/chuteira-testada-em-campo-on-mbappe/",
+   "publicado": "2026-12-12T14:00:00+00:00",
+   "tickers": [],
+   "resumo": "Sócio da marca suíça, o atacante do Real Madrid testa protótipos em jogos oficiais antes do lançamento em 2027"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Senado dos EUA aprova projeto para evitar paralisação do governo e envia texto à Trump",
+   "url": "https://www.moneytimes.com.br/senado-dos-eua-aprova-projeto-para-evitar-paralisacao-do-governo-e-envia-texto-a-trump-jcav/",
+   "publicado": "2026-12-12T13:35:18+00:00",
+   "tickers": [],
+   "resumo": "O Senado dos Estados Unidos aprovou um projeto de lei para manter o governo em funcionamento e evitar a paralisação de serviços públicos poucas horas antes do fim do prazo, à meia-noite desta sábado, 12. A proposta foi aprovada por 82 votos a 14 e agora segue para sanção do presi"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Inadimplência cresce mais que carteiras dos FIDCs e impõe desafio à expansão do crédito",
+   "url": "https://www.moneytimes.com.br/inadimplencia-cresce-mais-que-carteiras-dos-fidcs-e-impoe-desafio-a-expansao-do-credito-jcav/",
+   "publicado": "2026-12-12T13:30:28+00:00",
+   "tickers": [],
+   "resumo": "O estoque de direitos creditórios com mais de 90 dias de atraso nos Fundos de Investimento em Direitos Creditórios (FIDCs) cresceu 32,8% em outubro ante o mesmo mês do ano passado. No período, as carteiras de crédito dos fundos avançaram 18,7%. O aumento da inadimplência, portant"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Flávio Bolsonaro está isolado e família perde influência, diz Financial Times",
+   "url": "https://www.moneytimes.com.br/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-jcav/",
+   "publicado": "2026-12-12T13:24:30+00:00",
+   "tickers": [],
+   "resumo": "O senador Flávio Bolsonaro enfrenta dificuldades para manter a influência da família sobre a direita brasileira enquanto permanece nos Estados Unidos, segundo análise publicada pelo jornal britânico Financial Times neste sábado, 12. Em artigo intitulado &#8220;A insuportável soli"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Tribunal de Contas de MG suspende licenças de projetos de terras raras que somam R$ 5 bilhões",
+   "url": "https://investnews.com.br/negocios/tce-mg-suspende-licena-terras-raras/",
+   "publicado": "2026-12-12T13:18:22+00:00",
+   "tickers": [],
+   "resumo": "TCE-MG aponta falhas nos estudos sobre o risco de as obras espalharem resíduos radioativos de uma antiga mina de urânio"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Sucessão patrimonial: Como lidar com  grandes fortunas?",
+   "url": "https://www.suno.com.br/noticias/grandes-fortunas-holding-sucessao-patrimonial-71226/",
+   "publicado": "2026-12-12T13:00:15+00:00",
+   "tickers": [],
+   "resumo": "Sucessão patrimonial: Como lidar com grandes fortunas?Lidar com grandes fortunas é uma questão que, se não bem feita, pode gerar muita dor de cabeça para os herdeiros. Para isso, a sucessão patrimonial funciona por meio de um planejamento sucessório estruturado em vida, combinand"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "O que esperar para o Ibovespa em 2027? Veja projeções",
+   "url": "https://www.suno.com.br/noticias/ibovespa-bolsa-indice-2027-21226/",
+   "publicado": "2026-12-12T13:00:13+00:00",
+   "tickers": [],
+   "resumo": "O que esperar para o Ibovespa em 2027? Veja projeçõesCom 2026 ainda em andamento, as principais instituições do mercado já começaram a desenhar suas apostas para a bolsa brasileira no ano que vem. O consenso é de um cenário-base moderadamente positivo, com o Ibovespa terminando 2"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Outback vai ao mercado buscar R$ 1,05 bilhão para refinanciar dívida",
+   "url": "https://investnews.com.br/negocios/outback-busca-1-bilhao-divida/",
+   "publicado": "2026-12-12T10:54:07+00:00",
+   "tickers": [],
+   "resumo": "Rede pode ganhar dois anos para começar a pagar o principal da dívida que financiou a compra de seu controle pela gestora Vinci"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "O segredo de Estado mais bem guardado de Kim Jong-un: um possível herdeiro homem",
+   "url": "https://investnews.com.br/the-wall-street-journal/o-segredo-de-estado-mais-bem-guardado-de-kim-jong-un-um-possivel-herdeiro-homem/",
+   "publicado": "2026-12-12T09:02:00+00:00",
+   "tickers": [],
+   "resumo": "Kim Jong-un pode ter um filho mais velho que seria seu sucessor na Coreia do Norte, país de cultura patriarcal"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Mega-Sena sorteia prêmio estimado em R$ 12 milhões no domingo; veja até que horas pode apostar",
+   "url": "https://valorinveste.globo.com/loterias/noticia/2026/12/12/mega-sena-3098-sorteio-domingo-veja-ate-que-horas-pode-apostar.ghtml",
+   "publicado": "2026-12-12T03:00:00+00:00",
+   "tickers": [],
+   "resumo": "A Mega-Sena 3098 vai sortear um prêmio estimado em R$ 12 milhões no domingo (13), a partir das 11h (horário de Brasília), em São Paulo.\nVEJA TAMBÉM: \n- Os números mais sorteados na história Mega-Sena\n- Prêmio da Mega da Virada 2026 pode passar de R$ 1 bilhão\nAs apostas podem ser "
+  },
+  {
    "fonte": "InvestNews",
    "titulo": "Raízen terá cerca de R$ 40 bilhões em nova dívida segundo plano de recuperação extrajudicial",
    "url": "https://investnews.com.br/negocios/raizen-vai-emitir-r-16-bilhoes-divida/",
    "publicado": "2026-12-11T23:27:12+00:00",
    "tickers": [],
    "resumo": "Empresa e subsidiária Raízen Energia terão R$ 13,7 bilhões em dívida em moeda brasileira e US$ 4,7 bilhões na americana"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Em recuperação extrajudicial, GPA (PCAR3) vai emitir R$ 2,63 bilhões em debêntures",
-   "url": "https://www.moneytimes.com.br/em-recuperacao-extrajudicial-gpa-pcar3-vai-emitir-r-263-bilhoes-em-debentures/",
-   "publicado": "2026-12-11T23:05:54+00:00",
-   "tickers": [
-    "PCAR3"
-   ],
-   "resumo": "Em recuperação extramusical, o GPA (PCAR3) protocolou nesta sexta-feira pedido de registro de oferta pública de até R$ 2,63 bilhões em debêntures. A emissão faz parte do plano da companhia, homologado judicialmente em outubro de 2026, que prevê a conversão de crédito por dívidas."
   },
   {
    "fonte": "Suno Noticias",
@@ -39,32 +209,6 @@
    "resumo": "IFIX acumula 2,36% de perda em duas semanas de dezembroO IFIX, índice de fundos imobiliários da B3, fechou nesta sexta-feira (11) em queda de 0,23%, aos 3.506,56 pontos, consolidando a segunda semana seguida de perdas em dezembro. O resultado reflete a volatilidade do mercado de "
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Em novo governo, Cemig (CMIG4) acelera investimentos para 2027 e quer R$ 40 bi até 2031",
-   "url": "https://www.moneytimes.com.br/em-novo-governo-cemig-cmig4-acelera-investimentos-para-2027-e-quer-r-40-bi-ate-2031/",
-   "publicado": "2026-12-11T22:10:00+00:00",
-   "tickers": [
-    "CMIG4"
-   ],
-   "resumo": "A Cemig (CMIG4) quer investir R$ 7,4 bilhões em 2027, primeiro ano do governador Cleitinho Azevedo (Republicanos), aumento de 10% em relação aos R$ 6,4 bi previstos para esse ano. Segundo o fato relevante, o plano é investir R$ 40,5 bi entre 2027 e 2031. De acordo com o comunicad"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Dow Jones cai, enquanto S&P 500 e Nasdaq sobem; entenda o que mexeu com a bolsa de NY hoje",
-   "url": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/",
-   "publicado": "2026-12-11T22:03:14+00:00",
-   "tickers": [],
-   "resumo": "As bolsas de Nova York fecharam sem sinal único nesta sexta-feira (11), em uma tentativa de recuperar as perdas da véspera. No entanto, a forte queda nos preços do petróleo pressionou o índice Dow Jones, que fechou em queda de 0,31%, aos 48.993,88 pontos. Já o S&#38;P 500 avançou"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "China faz maior compra de sorgo dos EUA em 11 meses, diz USDA",
-   "url": "https://www.moneytimes.com.br/china-faz-maior-compra-de-sorgo-dos-eua-em-11-meses-diz-usda/",
-   "publicado": "2026-12-11T22:01:38+00:00",
-   "tickers": [],
-   "resumo": "O Departamento de Agricultura dos Estados Unidos (USDA) confirmou nesta sexta-feira a venda privada de 351.000 toneladas métricas de sorgo norte-americano para a China, a maior venda para o maior importador mundial desse cereal em pelo menos 11 meses, segundo dados do USDA. O aco"
-  },
-  {
    "fonte": "Suno Noticias",
    "titulo": "Ibovespa perde 13 mil pontos em dezembro e Petrobras (PETR4) despenca 4%",
    "url": "https://www.suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras/",
@@ -73,24 +217,6 @@
     "PETR4"
    ],
    "resumo": "Ibovespa perde 13 mil pontos em dezembro e Petrobras (PETR4) despenca 4%Dezembro tem sido mais um mês de fazer contas do que de celebrar ganhos na Bolsa brasileira. Nesta sexta-feira (11), o Ibovespa perdeu força na reta final das negociações e encerrou o pregão em queda de 0,24%"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Kepler Weber (KEPL3): conselho recomenda rejeitar oferta de até R$ 490 milhões do Mubadala",
-   "url": "https://www.moneytimes.com.br/kepler-weber-kepl3-conselho-recomenda-rejeitar-oferta-de-ate-r-490-milhoes-do-mubadala/",
-   "publicado": "2026-12-11T21:55:46+00:00",
-   "tickers": [
-    "KEPL3"
-   ],
-   "resumo": "O Conselho de Administração da Kepler Weber (KEPL3) recomendou aos acionistas que não aceitem a oferta pública de aquisição de ações (OPA) apresentada pelo Brazil Galáxia, fundo gerido pela Mubadala Capital. A decisão foi comunicada ao mercado nesta sexta-feira (11), por meio de "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Ibovespa cai 0,24% com aprovação do pacote fiscal na Câmara e queda da Petrobras; perda é maior na semana",
-   "url": "https://www.moneytimes.com.br/ibovespa-cai-x-com-aprovacao-do-pacote-fiscal-na-camara-e-queda-da-petrobras-davs/",
-   "publicado": "2026-12-11T21:46:06+00:00",
-   "tickers": [],
-   "resumo": "O Ibovespa (IBOV) até tentou voltar para o campo positivo na sessão desta sexta-feira (11), mas finalizou o dia no vermelho. O principal índice da bolsa brasileira terminou as negociações com queda de 0,24%, aos 165.174,38 pontos, pressionado pela aprovação do pacote de ajuste fi"
   },
   {
    "fonte": "InvestNews",
@@ -119,78 +245,12 @@
    "resumo": "Por que a maioria dos segmentos de FIIs ainda perde em 2026Um levantamento da Quantum mostra que, mesmo com a recuperação de novembro, oito das nove categorias de fundos imobiliários (FIIs) seguem com retorno negativo em 2026. O estudo, divulgado nesta semana, analisou 94 fundos "
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Porto (PSSA3) pagará R$ 339,9 milhões em JCP; veja quem tem direito",
-   "url": "https://www.moneytimes.com.br/porto-pssa3-pagara-r-3399-milhoes-em-jcp-veja-quem-tem-direito/",
-   "publicado": "2026-12-11T21:14:29+00:00",
-   "tickers": [
-    "PSSA3"
-   ],
-   "resumo": "A Porto (PSSA3) anunciou nesta sexta-feira (11) a distribuição de R$ 339,9 milhões em juros sobre capital próprio, referentes ao quarto trimestre de 2026. Segundo comunicado enviado ao mercado, o valor corresponde a R$ 0,530832 por ação, antes da retenção de 17,5% de Imposto de R"
-  },
-  {
    "fonte": "Suno Noticias",
    "titulo": "Câmara aprova taxação de 5% para fundos imobiliários e Fiagros",
    "url": "https://www.suno.com.br/noticias/fundos-imobiliarios-taxacao-5-aplicacoes-camara/",
    "publicado": "2026-12-11T21:01:27+00:00",
    "tickers": [],
    "resumo": "Câmara aprova taxação de 5% para fundos imobiliários e FiagrosA Câmara dos Deputados concluiu a votação do projeto de lei de ajuste fiscal que institui a cobrança de 5% de Imposto de Renda sobre rendimentos de aplicações de fundos imobiliários e Fiagros em títulos de renda fixa h"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Petróleo cai 6% com novo governo em Israel e alívio das tensões no Oriente Médio",
-   "url": "https://www.moneytimes.com.br/petroleo-cai-6-com-novo-governo-de-israel-e-alivio-das-tensoes-no-oriente-medio-davs/",
-   "publicado": "2026-12-11T20:43:39+00:00",
-   "tickers": [],
-   "resumo": "Os preços do petróleo fecharam em forte queda nesta sexta-feira (11), após desdobramentos políticos nos Estados Unidos e a chegada de um novo primeiro-ministro em Israel elevarem as expectativas pelo fim do conflito com o Irã. Negociado na New York Mercantile Exchange (Nymex), o "
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "AIEC11 fecha negociação para vender imóveis por R$ 367 milhões",
-   "url": "https://www.suno.com.br/noticias/aiec11-vende-imoveis-367-milhoes-dinheiro/",
-   "publicado": "2026-12-11T20:41:26+00:00",
-   "tickers": [
-    "AIEC11"
-   ],
-   "resumo": "AIEC11 fecha negociação para vender imóveis por R$ 367 milhõesO AIEC11 (Arch Edifícios Corporativos) atualizou, em seu relatório gerencial de novembro, as condições das propostas para vender os dois imóveis que compõem seu portfólio. As operações, somadas em R$ 367,4 milhões, ago"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "UBS BB rebaixa Usiminas (USIM5), corta preço-alvo pela metade e indica a favorita do setor",
-   "url": "https://www.moneytimes.com.br/ubs-bb-rebaixa-usiminas-usim5-e-corta-preco-alvo-pela-metade-com-importacoes-e-montadoras-pressionadas-mazv/",
-   "publicado": "2026-12-11T20:36:13+00:00",
-   "tickers": [
-    "USIM5"
-   ],
-   "resumo": "O UBS BB rebaixou a recomendação da Usiminas (USIM5) de compra para neutra. O banco também cortou o preço-alvo de R$ 12 para R$ 5,25 no fim de 2027. A tese de que o mercado brasileiro de aço ficaria mais apertado — com menos aço importado —não se confirmou, segundo os analistas, "
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Raízen (RAIZ55) coloca negócio de até R$ 51 bilhões à venda em meio à crise financeira",
-   "url": "https://www.suno.com.br/noticias/raizen-raiz55-venda-distribuicao-combustiveis-51-bilhoes/",
-   "publicado": "2026-12-11T20:30:06+00:00",
-   "tickers": [
-    "RAIZ55"
-   ],
-   "resumo": "Raízen (RAIZ55) coloca negócio de até R$ 51 bilhões à venda em meio à crise financeiraA Raízen (RAIZ55) pode estar prestes a se desfazer de uma de suas operações mais valiosas para enfrentar a crise financeira. A companhia iniciou um processo de venda de seu negócio de distribuiç"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Governo confirma novo salário mínimo de 2027; confira valor",
-   "url": "https://www.moneytimes.com.br/governo-confirma-novo-salario-minimo-de-2027-confira-valor-lils/",
-   "publicado": "2026-12-11T20:28:03+00:00",
-   "tickers": [],
-   "resumo": "O Ministério do Planejamento e Orçamento (MPO) confirmou que o salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027. O novo piso nacional foi definido após a divulgação do Índice Nacional de Preços ao Consumidor (INPC) de novembro pelo Instituto Brasileiro de Geograf"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário aprova conversão de cotas e nova emissão",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-aprova-emissao-cotas-subordinadas/",
-   "publicado": "2026-12-11T20:25:23+00:00",
-   "tickers": [
-    "PMRL11"
-   ],
-   "resumo": "Fundo imobiliário aprova conversão de cotas e nova emissãoO fundo imobiliário PMRL11 (Permuta Residencial) aprovou, em assembleia extraordinária realizada em 7 de dezembro, a conversão de 1,4 milhão de cotas em títulos seniores e uma nova emissão de cotas subordinadas no valor de"
   },
   {
    "fonte": "InvestNews",
@@ -207,14 +267,6 @@
    "publicado": "2026-12-11T19:58:09+00:00",
    "tickers": [],
    "resumo": "Rede suspendeu novos atendimentos após atrasos nos pagamentos; contrato envolve pacientes da Unimed Ferj no Rio e dívida passa dos R$ 90 milhões"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "B3 (B3SA3) surpreende com plano de devolver até 110% do lucro aos acionistas em 2027",
-   "url": "https://www.suno.com.br/noticias/b3-b3sa3-retorno-acionistas-lucro-2027/",
-   "publicado": "2026-12-11T19:41:53+00:00",
-   "tickers": [],
-   "resumo": "B3 (B3SA3) surpreende com plano de devolver até 110% do lucro aos acionistas em 2027A B3 (B3SA3) quer começar 2027 com uma promessa que chama a atenção dos investidores: devolver aos acionistas até 110% do lucro líquido, mesmo diante de uma previsão de aumento de despesas e inves"
   },
   {
    "fonte": "Valor Investe",
@@ -545,62 +597,6 @@
    "resumo": "A companhia combinada terá uma carteira de contratos de US$ 4 bilhões"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Rival chinesa da Starlink deve adiar estreia no Brasil",
-   "url": "https://investnews.com.br/negocios/rival-chinesa-da-starlink-deve-adiar-estreia-no-brasil/",
-   "publicado": "2026-12-10T15:36:34+00:00",
-   "tickers": [],
-   "resumo": "Acordo com a Telebras prevê entrada da empresa chinesa no país, mas início das operações enfrenta dificuldades"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Ibovespa cai 1,5% e dólar vai a R$ 5,78 em meio a mudanças no pacote fiscal no Congresso",
-   "url": "https://investnews.com.br/investimentos/ibovespa-cai-15-e-dolar-sobe-1-com-pacote-fiscal-e-juros-no-radar/",
-   "publicado": "2026-12-10T15:34:39+00:00",
-   "tickers": [],
-   "resumo": "Juros mais altos nos EUA, mudanças no pacote fiscal do governo e inflação pressionaram os ativos brasileiros"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Caso encerrado: Panco assina contrato para comprar a Nutrella da Bimbo",
-   "url": "https://investnews.com.br/negocios/panco-assina-compra-nutrella-bimbo/",
-   "publicado": "2026-12-10T15:12:28+00:00",
-   "tickers": [],
-   "resumo": "A venda foi exigida pelo ainda Cade em 2025 para aprovar a aquisição da Wickbold pela Bimbo"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Panda bonds: Tesouro capta 4,5 bilhões de yuans em primeira emissão de títulos na China",
-   "url": "https://investnews.com.br/investimentos/tesouro-capta-45-bilhoes-de-yuans/",
-   "publicado": "2026-12-10T13:24:15+00:00",
-   "tickers": [],
-   "resumo": "Emissão é a primeira de um governo latino-americano no mercado chinês"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Tesouro Direto: taxas dos prefixados sobem e títulos IPCA+ recuam após decisão do Copom",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-copom-10122026/",
-   "publicado": "2026-12-10T13:12:26+00:00",
-   "tickers": [],
-   "resumo": "Prefixados chegam a 14,53% ao ano, enquanto taxas dos títulos atrelados à inflação recuam"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Nestlé confirma ataque hacker e acesso a dados de funcionários e consumidores",
-   "url": "https://investnews.com.br/negocios/nestle-confirma-ataque-hacker-e-acesso-a-dados-de-funcionarios-e-consumidores/",
-   "publicado": "2026-12-10T12:58:19+00:00",
-   "tickers": [],
-   "resumo": "Companhia suíça, dona de marcas como KitKat e Nescafé, afirma que operações não foram afetadas"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Raízen converte R$ 28,7 bilhões de dívidas em ações e terá Cosan com 3,2% do capital",
-   "url": "https://investnews.com.br/negocios/raizen-aumento-capital-de-rs-32-bilhoes/",
-   "publicado": "2026-12-10T12:12:41+00:00",
-   "tickers": [],
-   "resumo": "Operação de aumento de capital inclui aporte de R$ 3,5 bilhões da Shell, que ficará com 13,3% da companhia, segundo dados preliminares"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Informação, manipulação e a ilusão do mercado 100% automatizado",
    "url": "https://valorinveste.globo.com/blogs/luiz-calabro/coluna/informacao-manipulacao-e-a-ilusao-do-mercado-100percent-automatizado.ghtml",
@@ -883,14 +879,6 @@
    "publicado": "2026-12-08T09:00:01+00:00",
    "tickers": [],
    "resumo": "Entre as medidas do novo pacote fiscal, anunciado nesta segunda-feira (7) pelo governo federal, está a cobrança de Imposto sobre Operações Financeiras (IOF) sobre títulos incentivados, investimentos em renda fixa que têm como um de seus principais atrativos a isenção de Imposto d"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Verde, de Stuhlberger, vê luz no fim do túnel com Trabuco na Fazenda e amplia fatia em bolsa",
-   "url": "https://valorinveste.globo.com/produtos/fundos/multimercados/noticia/2026/12/07/verde-ve-luz-no-fim-do-tunel-fiscal-com-trabuco-na-fazenda-e-reduz-protecoes-contra-o-real.ghtml",
-   "publicado": "2026-12-07T21:06:11+00:00",
-   "tickers": [],
-   "resumo": "A escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda provocou uma mudança no cenário de risco desenhado pela Verde Asset. Na carta de gestão referente a novembro, a renomada gestora liderada por Luis Stuhlberger avalia que a nomeação do chairman do Bradesco, con"
   }
  ]
 }

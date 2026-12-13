@@ -1,6 +1,6 @@
 {
  "fonte": "fii_pvp",
- "itens": 1448,
+ "itens": 1456,
  "dados": [
   {
    "cnpj": "00.332.266/0001-31",
@@ -47,9 +47,9 @@
   {
    "cnpj": "01.356.517/0001-80",
    "fundo": "LAGRA FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "patrimonio_liquido": 202119901.78,
+   "patrimonio_liquido": 210725180.71,
    "num_cotas": 56701.0,
-   "vp_cota": 3564.662
+   "vp_cota": 3716.4279
   },
   {
    "cnpj": "01.497.954/0001-14",
@@ -61,9 +61,9 @@
   {
    "cnpj": "01.601.918/0001-59",
    "fundo": "FORTALEZA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESP LTDA",
-   "patrimonio_liquido": 47819971.22,
+   "patrimonio_liquido": 47992341.75,
    "num_cotas": 500000.0,
-   "vp_cota": 95.6399
+   "vp_cota": 95.9847
   },
   {
    "cnpj": "01.633.741/0001-72",
@@ -89,23 +89,23 @@
   {
    "cnpj": "01.964.775/0001-40",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO GEO GUARARAPES",
-   "patrimonio_liquido": 1598446.33,
+   "patrimonio_liquido": 1611019.3,
    "num_cotas": 12583000.0,
-   "vp_cota": 0.127
+   "vp_cota": 0.128
   },
   {
    "cnpj": "02.508.235/0001-14",
    "fundo": "LOGINVEST FII INDUSTRIAL DE RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 262610769.22,
+   "patrimonio_liquido": 262646957.74,
    "num_cotas": 17100.0,
-   "vp_cota": 15357.3549
+   "vp_cota": 15359.4712
   },
   {
    "cnpj": "03.251.720/0001-18",
    "fundo": "FII PROJ AGUA BRANCA",
-   "patrimonio_liquido": 265819335.26,
+   "patrimonio_liquido": 268841354.89,
    "num_cotas": 750000.0,
-   "vp_cota": 354.4258
+   "vp_cota": 358.4551
   },
   {
    "cnpj": "03.507.519/0001-59",
@@ -124,37 +124,37 @@
   {
    "cnpj": "03.855.441/0001-63",
    "fundo": "RB LOGISTICA FII DE RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 147651709.3,
+   "patrimonio_liquido": 151946897.7,
    "num_cotas": 144210661.0,
-   "vp_cota": 1.0239
+   "vp_cota": 1.0536
   },
   {
    "cnpj": "04.066.582/0001-60",
    "fundo": "HOSPITAL CRIANCA FII",
-   "patrimonio_liquido": 65210970.89,
+   "patrimonio_liquido": 65740670.66,
    "num_cotas": 200000.0,
-   "vp_cota": 326.0549
+   "vp_cota": 328.7034
   },
   {
    "cnpj": "04.141.645/0001-03",
    "fundo": "FII CONTINENTAL SQUARE FARIA LIMA - RESP. LIMITADA",
-   "patrimonio_liquido": 346650964.85,
+   "patrimonio_liquido": 347058581.76,
    "num_cotas": 1380670.0,
-   "vp_cota": 251.0745
+   "vp_cota": 251.3697
   },
   {
    "cnpj": "04.644.612/0001-78",
    "fundo": "STARK FUNDO DE INVESTIMENTO IMOBILIÁRIO-FII",
-   "patrimonio_liquido": 28402720.83,
+   "patrimonio_liquido": 28369736.4,
    "num_cotas": 2081002.66324455,
-   "vp_cota": 13.6486
+   "vp_cota": 13.6327
   },
   {
    "cnpj": "04.722.883/0001-02",
    "fundo": "TORRE NORTE FII",
-   "patrimonio_liquido": 669049966.59,
+   "patrimonio_liquido": 765228422.29,
    "num_cotas": 3935562.0,
-   "vp_cota": 170.0011
+   "vp_cota": 194.4394
   },
   {
    "cnpj": "05.437.916/0001-27",
@@ -187,9 +187,9 @@
   {
    "cnpj": "07.122.725/0001-00",
    "fundo": "TORRE ALMIRANTE FII",
-   "patrimonio_liquido": 225457906.81,
+   "patrimonio_liquido": 228408243.64,
    "num_cotas": 111177.0,
-   "vp_cota": 2027.9186
+   "vp_cota": 2054.4559
   },
   {
    "cnpj": "07.224.019/0001-60",
@@ -201,9 +201,9 @@
   {
    "cnpj": "07.583.627/0001-61",
    "fundo": "PENINSULA FII RL",
-   "patrimonio_liquido": 5030793812.34,
+   "patrimonio_liquido": 5063856207.56,
    "num_cotas": 223627.0,
-   "vp_cota": 22496.3614
+   "vp_cota": 22644.2076
   },
   {
    "cnpj": "07.789.135/0001-27",
@@ -215,23 +215,23 @@
   {
    "cnpj": "08.014.513/0001-63",
    "fundo": "HNS LOURDES FII",
-   "patrimonio_liquido": 323096431.08,
+   "patrimonio_liquido": 325210866.72,
    "num_cotas": 1293286.0,
-   "vp_cota": 249.826
+   "vp_cota": 251.4609
   },
   {
    "cnpj": "08.098.114/0001-28",
    "fundo": "BTG RENDA URB FII",
-   "patrimonio_liquido": 754818230.39,
+   "patrimonio_liquido": 752924985.45,
    "num_cotas": 8898724.0,
-   "vp_cota": 84.8232
+   "vp_cota": 84.6104
   },
   {
    "cnpj": "08.417.532/0001-30",
    "fundo": "FCM FII DE RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 192950657.3,
+   "patrimonio_liquido": 197765678.19,
    "num_cotas": 46971.0,
-   "vp_cota": 4107.8678
+   "vp_cota": 4210.3783
   },
   {
    "cnpj": "08.431.747/0001-06",
@@ -249,17 +249,17 @@
   },
   {
    "cnpj": "08.696.175/0001-97",
-   "fundo": "RB CAPITAL RENDA I FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-   "patrimonio_liquido": 185899358.46,
+   "fundo": "RB ASSET RENDA I FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
+   "patrimonio_liquido": 185774503.64,
    "num_cotas": 927162.0,
-   "vp_cota": 200.5036
+   "vp_cota": 200.369
   },
   {
    "cnpj": "08.706.065/0001-69",
    "fundo": "HOTEL MAXINVEST FII",
-   "patrimonio_liquido": 422506956.21,
+   "patrimonio_liquido": 416132196.74,
    "num_cotas": 2888094.0,
-   "vp_cota": 146.2927
+   "vp_cota": 144.0854
   },
   {
    "cnpj": "08.924.783/0001-01",
@@ -292,16 +292,16 @@
   {
    "cnpj": "09.150.967/0001-24",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO PATRIMONIAL IV",
-   "patrimonio_liquido": 4035435.64,
+   "patrimonio_liquido": 4104575.7,
    "num_cotas": 73305.0,
-   "vp_cota": 55.0499
+   "vp_cota": 55.9931
   },
   {
    "cnpj": "09.276.964/0001-31",
-   "fundo": "CARTEIRA: FII PLANNER 0418 - PROPERTY INVEST FII",
-   "patrimonio_liquido": 447238477.16,
+   "fundo": "FII PROPERTY INVEST",
+   "patrimonio_liquido": 447288863.93,
    "num_cotas": 1206868.34768813,
-   "vp_cota": 370.5777
+   "vp_cota": 370.6194
   },
   {
    "cnpj": "09.326.861/0001-39",
@@ -320,9 +320,9 @@
   {
    "cnpj": "09.552.812/0001-14",
    "fundo": "BTG CRÉDITO IMOB FII",
-   "patrimonio_liquido": 986066863.57,
+   "patrimonio_liquido": 995967889.54,
    "num_cotas": 99521172.0,
-   "vp_cota": 9.9081
+   "vp_cota": 10.0076
   },
   {
    "cnpj": "10.347.985/0001-80",
@@ -341,9 +341,9 @@
   {
    "cnpj": "10.427.246/0001-06",
    "fundo": "PRIME P FII",
-   "patrimonio_liquido": 199011344.44,
-   "num_cotas": 12361101.0,
-   "vp_cota": 16.0998
+   "patrimonio_liquido": 202381487.42,
+   "num_cotas": 12500096.0,
+   "vp_cota": 16.1904
   },
   {
    "cnpj": "10.456.799/0001-89",
@@ -369,16 +369,23 @@
   {
    "cnpj": "10.991.914/0001-15",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIARIO CAIXA CEDAE",
-   "patrimonio_liquido": 108317812.43,
+   "patrimonio_liquido": 108325178.39,
    "num_cotas": 1712950.0,
-   "vp_cota": 63.2347
+   "vp_cota": 63.239
   },
   {
    "cnpj": "11.044.355/0001-07",
    "fundo": "STARX FII RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 248082867.76,
+   "patrimonio_liquido": 247970156.32,
    "num_cotas": 1613559.0,
-   "vp_cota": 153.7489
+   "vp_cota": 153.679
+  },
+  {
+   "cnpj": "11.065.890/0001-36",
+   "fundo": "UV RE I FII",
+   "patrimonio_liquido": 101568374.57,
+   "num_cotas": 119139.0,
+   "vp_cota": 852.52
   },
   {
    "cnpj": "11.160.521/0001-22",
@@ -390,9 +397,9 @@
   {
    "cnpj": "11.179.118/0001-45",
    "fundo": "ANHANGUERA FII",
-   "patrimonio_liquido": 153637574.08,
+   "patrimonio_liquido": 154905347.97,
    "num_cotas": 692377.0,
-   "vp_cota": 221.8987
+   "vp_cota": 223.7298
   },
   {
    "cnpj": "11.233.841/0001-65",
@@ -411,16 +418,16 @@
   {
    "cnpj": "11.268.335/0001-01",
    "fundo": "JPP FII",
-   "patrimonio_liquido": 161601414.67,
+   "patrimonio_liquido": 162397546.32,
    "num_cotas": 220.4949061,
-   "vp_cota": 732903.1656
+   "vp_cota": 736513.8233
   },
   {
    "cnpj": "11.274.415/0001-70",
    "fundo": "MAX RETAIL FII",
-   "patrimonio_liquido": 101375145.27,
+   "patrimonio_liquido": 104771653.56,
    "num_cotas": 1125655.0,
-   "vp_cota": 90.0588
+   "vp_cota": 93.0762
   },
   {
    "cnpj": "11.281.322/0001-72",
@@ -439,9 +446,9 @@
   {
    "cnpj": "11.602.654/0001-01",
    "fundo": "CAMPUS FARIA LIM FII",
-   "patrimonio_liquido": 431369642.72,
+   "patrimonio_liquido": 434629418.84,
    "num_cotas": 3474010.0,
-   "vp_cota": 124.1705
+   "vp_cota": 125.1089
   },
   {
    "cnpj": "11.664.201/0001-00",
@@ -459,17 +466,17 @@
   },
   {
    "cnpj": "11.769.604/0001-13",
-   "fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII RESPONSABILIDADE LI",
-   "patrimonio_liquido": 1345375230.02,
+   "fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII",
+   "patrimonio_liquido": 1337375787.41,
    "num_cotas": 105215431.0,
-   "vp_cota": 12.7869
+   "vp_cota": 12.7108
   },
   {
    "cnpj": "11.827.568/0001-05",
    "fundo": "INCENTIVO FUNDO DE INVESTIMENTO IMOBILIÁRIO-FII",
-   "patrimonio_liquido": 52963225.59,
+   "patrimonio_liquido": 53225180.08,
    "num_cotas": 37122134.4905246,
-   "vp_cota": 1.4267
+   "vp_cota": 1.4338
   },
   {
    "cnpj": "11.839.593/0001-09",
@@ -502,9 +509,9 @@
   {
    "cnpj": "12.401.858/0001-47",
    "fundo": "ATRIUM FII",
-   "patrimonio_liquido": 298709109.25,
+   "patrimonio_liquido": 278587456.59,
    "num_cotas": 2626000.0,
-   "vp_cota": 113.7506
+   "vp_cota": 106.0881
   },
   {
    "cnpj": "12.516.185/0001-70",
@@ -516,16 +523,16 @@
   {
    "cnpj": "12.681.340/0001-04",
    "fundo": "BB RENDA CORPORATIVA FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-   "patrimonio_liquido": 165059854.83,
+   "patrimonio_liquido": 165021198.54,
    "num_cotas": 1590000.0,
-   "vp_cota": 103.8112
+   "vp_cota": 103.7869
   },
   {
    "cnpj": "12.804.013/0001-00",
    "fundo": "FII SC 401 - RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 188908835.65,
+   "patrimonio_liquido": 188990116.63,
    "num_cotas": 1699996.0,
-   "vp_cota": 111.1231
+   "vp_cota": 111.1709
   },
   {
    "cnpj": "12.809.972/0001-00",
@@ -536,10 +543,10 @@
   },
   {
    "cnpj": "12.811.222/0001-73",
-   "fundo": "CARTEIRA: FII PLANNER 2481 - FII OAR",
-   "patrimonio_liquido": 17504368.92,
+   "fundo": "OAR - FII",
+   "patrimonio_liquido": 11221533.55,
    "num_cotas": 130657.83128704,
-   "vp_cota": 133.9711
+   "vp_cota": 85.8849
   },
   {
    "cnpj": "12.887.506/0001-43",
@@ -571,10 +578,10 @@
   },
   {
    "cnpj": "13.000.836/0001-38",
-   "fundo": "OSASCO PROPERTIES FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-   "patrimonio_liquido": 21148980.71,
+   "fundo": "OSASCO PROPERTIES FII - FII",
+   "patrimonio_liquido": 21286596.11,
    "num_cotas": 24.39523411,
-   "vp_cota": 866930.8364
+   "vp_cota": 872571.9136
   },
   {
    "cnpj": "13.020.465/0001-56",
@@ -593,16 +600,16 @@
   {
    "cnpj": "13.125.823/0001-95",
    "fundo": "PSG FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 10080674.11,
+   "patrimonio_liquido": 11015476.92,
    "num_cotas": 1546.2948,
-   "vp_cota": 6519.2447
+   "vp_cota": 7123.7884
   },
   {
    "cnpj": "13.320.290/0001-00",
    "fundo": "FII TERRA RL",
-   "patrimonio_liquido": 328915469.47,
+   "patrimonio_liquido": 330821330.97,
    "num_cotas": 165834.0,
-   "vp_cota": 1983.4019
+   "vp_cota": 1994.8945
   },
   {
    "cnpj": "13.371.132/0001-71",
@@ -628,23 +635,23 @@
   {
    "cnpj": "13.551.286/0001-45",
    "fundo": "CENESP FII",
-   "patrimonio_liquido": 218186499.35,
+   "patrimonio_liquido": 217719012.86,
    "num_cotas": 34134825.0,
-   "vp_cota": 6.3919
+   "vp_cota": 6.3782
   },
   {
    "cnpj": "13.555.918/0001-49",
    "fundo": "AQUILLA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 111216082.51,
+   "patrimonio_liquido": 111011116.51,
    "num_cotas": 145817.99700065,
-   "vp_cota": 762.7048
+   "vp_cota": 761.2991
   },
   {
    "cnpj": "13.584.584/0001-31",
    "fundo": "BRAZILIAN GRAVEYARD AND DEATH CARE SERVICES FUNDO DE INV.",
-   "patrimonio_liquido": 247158437.69,
-   "num_cotas": 7201226.48,
-   "vp_cota": 34.3217
+   "patrimonio_liquido": 248432884.01,
+   "num_cotas": 7197362.34335251,
+   "vp_cota": 34.5172
   },
   {
    "cnpj": "13.598.226/0001-88",
@@ -669,17 +676,17 @@
   },
   {
    "cnpj": "13.842.683/0001-76",
-   "fundo": "VECTOR QUELUZ LAJES CORPORATIVAS FUNDO DE INVESTIMENTO IMOB",
-   "patrimonio_liquido": 15236101.57,
+   "fundo": "VECTOR QUELUZ LAJES CORPORATIVAS FUNDO DE INVESTIMENTO IMOBI",
+   "patrimonio_liquido": 15510120.37,
    "num_cotas": 26068.6439189,
-   "vp_cota": 584.4608
+   "vp_cota": 594.9723
   },
   {
    "cnpj": "13.920.018/0001-53",
-   "fundo": "CARTEIRA: FII PLANNER 2478 - CICA JUNDIAI FII",
-   "patrimonio_liquido": 83559867.01,
+   "fundo": "CICA JUNDIAI - FUNDO DE INVESTIMENTO IMOBILIARIO",
+   "patrimonio_liquido": 83302695.62,
    "num_cotas": 40501.13111128,
-   "vp_cota": 2063.149
+   "vp_cota": 2056.7992
   },
   {
    "cnpj": "13.974.819/0001-00",
@@ -711,10 +718,10 @@
   },
   {
    "cnpj": "14.088.246/0001-71",
-   "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO RAILWAY MALL I - FII",
-   "patrimonio_liquido": 94693469.22,
+   "fundo": "FII RAILWAY MALL I - FII",
+   "patrimonio_liquido": 94719303.14,
    "num_cotas": 230.69976,
-   "vp_cota": 410461.9321
+   "vp_cota": 410573.9128
   },
   {
    "cnpj": "14.149.745/0001-21",
@@ -733,16 +740,16 @@
   {
    "cnpj": "14.376.247/0001-11",
    "fundo": "BM BRASCAN LAJES FII",
-   "patrimonio_liquido": 109192948.69,
+   "patrimonio_liquido": 109830478.32,
    "num_cotas": 998405.0,
-   "vp_cota": 109.3674
+   "vp_cota": 110.0059
   },
   {
    "cnpj": "14.410.722/0001-29",
    "fundo": "TIVIO RENDA IMOBILIÁRIA",
-   "patrimonio_liquido": 1595025062.03,
+   "patrimonio_liquido": 1616400825.84,
    "num_cotas": 15919690.0,
-   "vp_cota": 100.192
+   "vp_cota": 101.5347
   },
   {
    "cnpj": "14.413.342/0001-48",
@@ -768,9 +775,9 @@
   {
    "cnpj": "14.631.148/0001-39",
    "fundo": "HAZ FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "patrimonio_liquido": 68957206.98,
+   "patrimonio_liquido": 69054747.27,
    "num_cotas": 928908.19633869,
-   "vp_cota": 74.2347
+   "vp_cota": 74.3397
   },
   {
    "cnpj": "14.721.889/0001-00",
@@ -782,9 +789,9 @@
   {
    "cnpj": "14.788.492/0001-36",
    "fundo": "PATEO BANDEIRANT FII",
-   "patrimonio_liquido": 947843657.31,
+   "patrimonio_liquido": 954456987.22,
    "num_cotas": 4264498.0,
-   "vp_cota": 222.2638
+   "vp_cota": 223.8146
   },
   {
    "cnpj": "14.793.782/0001-78",
@@ -796,9 +803,9 @@
   {
    "cnpj": "15.006.267/0001-63",
    "fundo": "V2 ED CORP FII RL",
-   "patrimonio_liquido": 133678256.3,
+   "patrimonio_liquido": 119857479.71,
    "num_cotas": 9900000.0,
-   "vp_cota": 13.5029
+   "vp_cota": 12.1068
   },
   {
    "cnpj": "15.006.286/0001-90",
@@ -810,23 +817,23 @@
   {
    "cnpj": "15.098.422/0001-19",
    "fundo": "PLUS FII",
-   "patrimonio_liquido": 166999779.18,
+   "patrimonio_liquido": 167252829.81,
    "num_cotas": 1386242.0,
-   "vp_cota": 120.4694
+   "vp_cota": 120.652
   },
   {
    "cnpj": "15.333.306/0001-37",
    "fundo": "GALERIA FII",
-   "patrimonio_liquido": 160570218.19,
+   "patrimonio_liquido": 159992531.21,
    "num_cotas": 3812055.0,
-   "vp_cota": 42.1217
+   "vp_cota": 41.9702
   },
   {
    "cnpj": "15.348.117/0001-38",
-   "fundo": "ARTEIRA: FII PLANNER 2472 - SUCESS FII",
-   "patrimonio_liquido": 106274856.57,
+   "fundo": "SUCCESS FII",
+   "patrimonio_liquido": 108605802.53,
    "num_cotas": 1000.5181519,
-   "vp_cota": 106219.8186
+   "vp_cota": 108549.5574
   },
   {
    "cnpj": "15.447.108/0001-02",
@@ -845,9 +852,9 @@
   {
    "cnpj": "15.461.076/0001-91",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO BR HOTÉIS",
-   "patrimonio_liquido": 107510105.6,
+   "patrimonio_liquido": 107418930.24,
    "num_cotas": 1841677.0,
-   "vp_cota": 58.3762
+   "vp_cota": 58.3267
   },
   {
    "cnpj": "15.463.207/0001-70",
@@ -894,16 +901,16 @@
   {
    "cnpj": "15.799.397/0001-09",
    "fundo": "CEO CYRELA FII",
-   "patrimonio_liquido": 124424509.68,
+   "patrimonio_liquido": 125409908.32,
    "num_cotas": 1815696.0,
-   "vp_cota": 68.5272
+   "vp_cota": 69.0699
   },
   {
    "cnpj": "16.543.270/0001-89",
    "fundo": "SÃO DOMINGOS FUNDO DE INVESTIMENTO IMOBILIARIO- FII",
-   "patrimonio_liquido": 15593138.96,
+   "patrimonio_liquido": 15447865.79,
    "num_cotas": 1072588.3504721,
-   "vp_cota": 14.5379
+   "vp_cota": 14.4024
   },
   {
    "cnpj": "16.671.412/0001-93",
@@ -929,16 +936,16 @@
   {
    "cnpj": "16.802.320/0001-03",
    "fundo": "XP CORPORATE MACAÉ FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 58497236.94,
+   "patrimonio_liquido": 58712097.9,
    "num_cotas": 3678793.0012,
-   "vp_cota": 15.9012
+   "vp_cota": 15.9596
   },
   {
    "cnpj": "16.802.360/0001-47",
-   "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO SOFI",
-   "patrimonio_liquido": 1711200.76,
+   "fundo": "FII SOFI",
+   "patrimonio_liquido": 1704354.29,
    "num_cotas": 12639.29917225,
-   "vp_cota": 135.3873
+   "vp_cota": 134.8456
   },
   {
    "cnpj": "16.841.067/0001-99",
@@ -971,9 +978,9 @@
   {
    "cnpj": "17.007.443/0001-07",
    "fundo": "TRANSINC FII RL",
-   "patrimonio_liquido": 73206927.34,
+   "patrimonio_liquido": 73263230.64,
    "num_cotas": 1086780.0,
-   "vp_cota": 67.3613
+   "vp_cota": 67.4131
   },
   {
    "cnpj": "17.025.970/0001-44",
@@ -1013,9 +1020,9 @@
   {
    "cnpj": "17.282.011/0001-04",
    "fundo": "GOLDEN FII RL",
-   "patrimonio_liquido": 680338266.9,
+   "patrimonio_liquido": 679388159.85,
    "num_cotas": 719785.0,
-   "vp_cota": 945.1965
+   "vp_cota": 943.8765
   },
   {
    "cnpj": "17.308.805/0001-08",
@@ -1027,9 +1034,9 @@
   {
    "cnpj": "17.311.079/0001-74",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII SIA CORPORATE",
-   "patrimonio_liquido": 56055781.72,
+   "patrimonio_liquido": 55842350.91,
    "num_cotas": 1429740.0,
-   "vp_cota": 39.207
+   "vp_cota": 39.0577
   },
   {
    "cnpj": "17.329.029/0001-14",
@@ -1040,10 +1047,10 @@
   },
   {
    "cnpj": "17.374.696/0001-19",
-   "fundo": "CARTEIRA: FII PLANNER 2553 - LABINA MULTI ATIVOS FII RL",
-   "patrimonio_liquido": 567088125.52,
+   "fundo": "LABINA MULTI ATIVOS IMOBILIÁRIOS - FII",
+   "patrimonio_liquido": 579741803.64,
    "num_cotas": 5280066.24543441,
-   "vp_cota": 107.4017
+   "vp_cota": 109.7982
   },
   {
    "cnpj": "17.554.274/0001-25",
@@ -1069,23 +1076,23 @@
   {
    "cnpj": "17.655.102/0001-48",
    "fundo": "PESCARA FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-   "patrimonio_liquido": 416320805.35,
-   "num_cotas": 169.0871,
-   "vp_cota": 2462167.7547
+   "patrimonio_liquido": 419734680.75,
+   "num_cotas": 170.7119,
+   "vp_cota": 2458731.2352
   },
   {
    "cnpj": "17.655.115/0001-17",
    "fundo": "SAFIRA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 653079112.18,
+   "patrimonio_liquido": 657401697.91,
    "num_cotas": 282888.60734723,
-   "vp_cota": 2308.6087
+   "vp_cota": 2323.8889
   },
   {
    "cnpj": "17.786.606/0001-05",
    "fundo": "NF CAPITAL II FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": -3640934.59,
+   "patrimonio_liquido": -3734988.09,
    "num_cotas": 18848.02189804,
-   "vp_cota": -193.1733
+   "vp_cota": -198.1634
   },
   {
    "cnpj": "17.854.016/0001-64",
@@ -1097,37 +1104,37 @@
   {
    "cnpj": "17.870.926/0001-30",
    "fundo": "TIVIO SECURITIES FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 72862611.82,
+   "patrimonio_liquido": 72736802.74,
    "num_cotas": 827913.0,
-   "vp_cota": 88.0076
+   "vp_cota": 87.8556
   },
   {
    "cnpj": "18.085.673/0001-57",
    "fundo": "FYTO RECEB FII",
-   "patrimonio_liquido": 153385848.47,
+   "patrimonio_liquido": 155137436.51,
    "num_cotas": 15281388.0,
-   "vp_cota": 10.0374
+   "vp_cota": 10.1521
   },
   {
    "cnpj": "18.259.637/0001-62",
    "fundo": "ETR PROP FII RL",
-   "patrimonio_liquido": 30828967.99,
+   "patrimonio_liquido": 30931232.19,
    "num_cotas": 185.0,
-   "vp_cota": 166643.0702
+   "vp_cota": 167195.8497
   },
   {
    "cnpj": "18.265.829/0001-81",
    "fundo": "YAGO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": -39843608.17,
+   "patrimonio_liquido": -39856849.24,
    "num_cotas": 1030.7418,
-   "vp_cota": -38655.2754
+   "vp_cota": -38668.1216
   },
   {
    "cnpj": "18.289.950/0001-43",
    "fundo": "BIRD FII - FII",
-   "patrimonio_liquido": 101254854.36,
+   "patrimonio_liquido": 101892507.88,
    "num_cotas": 62623089.9565228,
-   "vp_cota": 1.6169
+   "vp_cota": 1.6271
   },
   {
    "cnpj": "18.307.582/0001-19",
@@ -1139,9 +1146,9 @@
   {
    "cnpj": "18.308.516/0001-63",
    "fundo": "BTG HOTEIS FII",
-   "patrimonio_liquido": 596169847.84,
+   "patrimonio_liquido": 595978062.6,
    "num_cotas": 9218512.0,
-   "vp_cota": 64.6709
+   "vp_cota": 64.6501
   },
   {
    "cnpj": "18.311.024/0001-27",
@@ -1153,16 +1160,16 @@
   {
    "cnpj": "18.312.285/0001-61",
    "fundo": "PRIME OFFICES I FII",
-   "patrimonio_liquido": 379442154.44,
-   "num_cotas": 280231088.0,
-   "vp_cota": 1.354
+   "patrimonio_liquido": 379598122.52,
+   "num_cotas": 283812650.0,
+   "vp_cota": 1.3375
   },
   {
    "cnpj": "18.330.535/0001-96",
    "fundo": "FII PETROS",
-   "patrimonio_liquido": 278908285.93,
+   "patrimonio_liquido": 281153545.23,
    "num_cotas": 538999.0,
-   "vp_cota": 517.456
+   "vp_cota": 521.6216
   },
   {
    "cnpj": "18.369.510/0001-04",
@@ -1194,10 +1201,10 @@
   },
   {
    "cnpj": "18.874.954/0001-99",
-   "fundo": "CARTEIRA: 53425 - TARANTO - FUNDO DE INVESTIMENTO IMOBILIARI",
-   "patrimonio_liquido": -30970.89,
+   "fundo": "TARANTO - FII",
+   "patrimonio_liquido": -45970.89,
    "num_cotas": 352.186046,
-   "vp_cota": -87.939
+   "vp_cota": -130.5301
   },
   {
    "cnpj": "18.874.965/0001-79",
@@ -1209,9 +1216,9 @@
   {
    "cnpj": "18.929.353/0001-36",
    "fundo": "BRL EDIFÍCIOS COMERCIAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 43385370.93,
+   "patrimonio_liquido": 43488463.17,
    "num_cotas": 45248.7866,
-   "vp_cota": 958.8184
+   "vp_cota": 961.0968
   },
   {
    "cnpj": "18.950.957/0001-64",
@@ -1223,16 +1230,16 @@
   {
    "cnpj": "18.979.895/0001-13",
    "fundo": "CAPITANIA SEC II FII",
-   "patrimonio_liquido": 3062918242.47,
+   "patrimonio_liquido": 3007367768.29,
    "num_cotas": 363503147.0,
-   "vp_cota": 8.4261
+   "vp_cota": 8.2733
   },
   {
    "cnpj": "19.026.454/0001-60",
    "fundo": "BRL LAJES CORPORATIVA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 178291700.8,
+   "patrimonio_liquido": 179593750.67,
    "num_cotas": 103619.7165,
-   "vp_cota": 1720.6349
+   "vp_cota": 1733.2006
   },
   {
    "cnpj": "19.107.604/0001-60",
@@ -1250,10 +1257,10 @@
   },
   {
    "cnpj": "19.213.231/0001-01",
-   "fundo": "CARTEIRA: 40786 - AB CAPITAL FII",
-   "patrimonio_liquido": 463526.01,
-   "num_cotas": 213253.23771549,
-   "vp_cota": 2.1736
+   "fundo": "AB CAPITAL FII",
+   "patrimonio_liquido": 4913368.53,
+   "num_cotas": 213949.94897654,
+   "vp_cota": 22.965
   },
   {
    "cnpj": "19.239.245/0001-02",
@@ -1279,9 +1286,9 @@
   {
    "cnpj": "19.267.845/0001-76",
    "fundo": "VGS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-   "patrimonio_liquido": 102500897.35,
+   "patrimonio_liquido": 102111924.25,
    "num_cotas": 28542.6119,
-   "vp_cota": 3591.1534
+   "vp_cota": 3577.5256
   },
   {
    "cnpj": "19.419.994/0001-03",
@@ -1321,23 +1328,23 @@
   {
    "cnpj": "20.019.120/0001-48",
    "fundo": "FII 4KIDS RL",
-   "patrimonio_liquido": 528425481.35,
+   "patrimonio_liquido": 528381887.6,
    "num_cotas": 1648957.0,
-   "vp_cota": 320.4604
+   "vp_cota": 320.434
   },
   {
    "cnpj": "20.118.470/0001-61",
    "fundo": "FII CASPER",
-   "patrimonio_liquido": 911617324.67,
+   "patrimonio_liquido": 922295504.36,
    "num_cotas": 6105.0639,
-   "vp_cota": 149321.5042
+   "vp_cota": 151070.5735
   },
   {
    "cnpj": "20.118.492/0001-21",
    "fundo": "PLATINUM FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 10266735.83,
-   "num_cotas": 60000.0,
-   "vp_cota": 171.1123
+   "patrimonio_liquido": 875989735.25,
+   "num_cotas": 4000000.0,
+   "vp_cota": 218.9974
   },
   {
    "cnpj": "20.118.507/0001-51",
@@ -1356,9 +1363,9 @@
   {
    "cnpj": "20.216.935/0001-17",
    "fundo": "BRADESCO CARTEIRA IMOBILIÁRIA ATIVA FII",
-   "patrimonio_liquido": 343555018.48,
+   "patrimonio_liquido": 350081348.83,
    "num_cotas": 3719038.0,
-   "vp_cota": 92.3774
+   "vp_cota": 94.1322
   },
   {
    "cnpj": "20.265.467/0001-70",
@@ -1397,10 +1404,10 @@
   },
   {
    "cnpj": "20.990.694/0001-69",
-   "fundo": "FGRP FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": -9239978.35,
+   "fundo": "FGRP FII",
+   "patrimonio_liquido": -9266820.46,
    "num_cotas": 184225.83003927,
-   "vp_cota": -50.1557
+   "vp_cota": -50.3014
   },
   {
    "cnpj": "21.044.600/0001-21",
@@ -1461,9 +1468,9 @@
   {
    "cnpj": "21.500.514/0001-86",
    "fundo": "PARKING PARTNERS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-   "patrimonio_liquido": 39471877.56,
+   "patrimonio_liquido": 39496301.09,
    "num_cotas": 1780984.0,
-   "vp_cota": 22.163
+   "vp_cota": 22.1767
   },
   {
    "cnpj": "21.826.249/0001-20",
@@ -1502,10 +1509,10 @@
   },
   {
    "cnpj": "22.081.808/0001-83",
-   "fundo": "BRAZIL PROPERTIES FII",
-   "patrimonio_liquido": 68894588.38,
-   "num_cotas": 1635.7703,
-   "vp_cota": 42117.52
+   "fundo": "BRAZIL PROPERTIES INVEST FII RESPONSABILIDADE LIMITADA",
+   "patrimonio_liquido": 68457775.97,
+   "num_cotas": 1635.7703109,
+   "vp_cota": 41850.482
   },
   {
    "cnpj": "22.169.671/0001-13",
@@ -1551,10 +1558,10 @@
   },
   {
    "cnpj": "22.503.991/0001-68",
-   "fundo": "CARTEIRA: FII PLANNER 2397 - OPORTUNIDADE I FII",
-   "patrimonio_liquido": 7728698.74,
+   "fundo": "OPORTUNIDADE I FUNDO DE INVESTIMENTO IMOBILIARIO",
+   "patrimonio_liquido": 7689026.15,
    "num_cotas": 431877.89833141,
-   "vp_cota": 17.8956
+   "vp_cota": 17.8037
   },
   {
    "cnpj": "22.646.161/0001-90",
@@ -1580,9 +1587,9 @@
   {
    "cnpj": "23.120.027/0001-13",
    "fundo": "V2 RECEBÍVEIS FII RL",
-   "patrimonio_liquido": 186705228.39,
+   "patrimonio_liquido": 188610026.81,
    "num_cotas": 18278958.0,
-   "vp_cota": 10.2142
+   "vp_cota": 10.3184
   },
   {
    "cnpj": "23.179.381/0001-13",
@@ -1615,9 +1622,9 @@
   {
    "cnpj": "23.537.203/0001-17",
    "fundo": "FII MV9",
-   "patrimonio_liquido": 106747794.99,
+   "patrimonio_liquido": 107290677.67,
    "num_cotas": 89458790.0,
-   "vp_cota": 1.1933
+   "vp_cota": 1.1993
   },
   {
    "cnpj": "23.538.112/0001-04",
@@ -1629,30 +1636,30 @@
   {
    "cnpj": "23.570.871/0001-46",
    "fundo": "TM FII RL",
-   "patrimonio_liquido": 504725903.7,
+   "patrimonio_liquido": 504742290.9,
    "num_cotas": 1557498563.0,
    "vp_cota": 0.3241
   },
   {
    "cnpj": "23.648.935/0001-84",
    "fundo": "MAUA CAP RE FII RL",
-   "patrimonio_liquido": 1579503873.2,
+   "patrimonio_liquido": 1607031149.03,
    "num_cotas": 16960024.0,
-   "vp_cota": 93.131
+   "vp_cota": 94.7541
   },
   {
    "cnpj": "23.740.527/0001-58",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO GREEN TOWERS",
-   "patrimonio_liquido": 1205413859.02,
+   "patrimonio_liquido": 1216820876.26,
    "num_cotas": 12000000.0,
-   "vp_cota": 100.4512
+   "vp_cota": 101.4017
   },
   {
    "cnpj": "23.740.595/0001-17",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO VOTORANTIM SHOPPING",
-   "patrimonio_liquido": 252928392.5,
+   "patrimonio_liquido": 252675325.8,
    "num_cotas": 2098800.0,
-   "vp_cota": 120.511
+   "vp_cota": 120.3904
   },
   {
    "cnpj": "23.768.027/0001-24",
@@ -1670,10 +1677,10 @@
   },
   {
    "cnpj": "23.876.086/0001-16",
-   "fundo": "JT PREV FUNDO DE INVESTIMENTO IMOBILIÁRIO D. HAB",
-   "patrimonio_liquido": 6585028.42,
+   "fundo": "JT PREV FII D. HAB",
+   "patrimonio_liquido": 6576704.93,
    "num_cotas": 214674.89786655,
-   "vp_cota": 30.6744
+   "vp_cota": 30.6356
   },
   {
    "cnpj": "23.964.843/0001-03",
@@ -1691,24 +1698,24 @@
   },
   {
    "cnpj": "24.514.406/0001-50",
-   "fundo": "CARTEIRA: 40422 - FII PRAIA DO CASTELO",
-   "patrimonio_liquido": 260815076.35,
+   "fundo": "PRAIA DO CASTELO FII",
+   "patrimonio_liquido": 254717061.04,
    "num_cotas": 70000.0,
-   "vp_cota": 3725.9297
+   "vp_cota": 3638.8152
   },
   {
    "cnpj": "24.774.904/0001-32",
    "fundo": "NF CAPITAL FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": -5406583.5,
+   "patrimonio_liquido": -5458327.16,
    "num_cotas": 37834.90731346,
-   "vp_cota": -142.8993
+   "vp_cota": -144.267
   },
   {
    "cnpj": "24.796.967/0001-90",
    "fundo": "LOFT II FII RL",
-   "patrimonio_liquido": 13896262.99,
-   "num_cotas": 665000.0,
-   "vp_cota": 20.8966
+   "patrimonio_liquido": 11887953.36,
+   "num_cotas": 573454.0,
+   "vp_cota": 20.7304
   },
   {
    "cnpj": "24.853.044/0001-22",
@@ -1733,10 +1740,10 @@
   },
   {
    "cnpj": "24.976.492/0001-13",
-   "fundo": "CARTEIRA: FII PLANNER 3731 - IRON CAPITAL REAL ESTATE I FII",
-   "patrimonio_liquido": 481349652.39,
+   "fundo": "IRON CAPITAL REAL ESTATE I - FII DE",
+   "patrimonio_liquido": 481059146.54,
    "num_cotas": 11084.44757127,
-   "vp_cota": 43425.6781
+   "vp_cota": 43399.4697
   },
   {
    "cnpj": "25.032.881/0001-53",
@@ -1769,16 +1776,16 @@
   {
    "cnpj": "26.452.053/0001-37",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO ANTILHAS",
-   "patrimonio_liquido": 631046099.38,
-   "num_cotas": 318234.81700686,
-   "vp_cota": 1982.9574
+   "patrimonio_liquido": 651799306.05,
+   "num_cotas": 325733.06150837,
+   "vp_cota": 2001.0229
   },
   {
    "cnpj": "26.452.179/0001-01",
-   "fundo": "CARTEIRA: FII PLANNER 2593 - VIRACONDO FII",
-   "patrimonio_liquido": 39763159.41,
+   "fundo": "VIRACONDO FII",
+   "patrimonio_liquido": 74323017.49,
    "num_cotas": 28762400.930483,
-   "vp_cota": 1.3825
+   "vp_cota": 2.584
   },
   {
    "cnpj": "26.499.833/0001-32",
@@ -1804,9 +1811,9 @@
   {
    "cnpj": "26.545.627/0001-11",
    "fundo": "BRL VI FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 221654171.57,
+   "patrimonio_liquido": 219594911.46,
    "num_cotas": 752.0326,
-   "vp_cota": 294740.1104
+   "vp_cota": 292001.8513
   },
   {
    "cnpj": "26.614.291/0001-00",
@@ -1832,9 +1839,9 @@
   {
    "cnpj": "26.681.370/0001-25",
    "fundo": "FII TELLUS PROP",
-   "patrimonio_liquido": 493252329.04,
+   "patrimonio_liquido": 494827352.47,
    "num_cotas": 53763691.0,
-   "vp_cota": 9.1745
+   "vp_cota": 9.2037
   },
   {
    "cnpj": "26.813.118/0001-22",
@@ -1873,10 +1880,10 @@
   },
   {
    "cnpj": "27.368.863/0001-72",
-   "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO COLATERAL",
-   "patrimonio_liquido": 9596727.94,
-   "num_cotas": 84585.82,
-   "vp_cota": 113.4555
+   "fundo": "FII COLATERAL",
+   "patrimonio_liquido": 9582475.23,
+   "num_cotas": 84585.82028747,
+   "vp_cota": 113.287
   },
   {
    "cnpj": "27.445.482/0001-40",
@@ -1908,10 +1915,10 @@
   },
   {
    "cnpj": "27.539.651/0001-00",
-   "fundo": "CARTEIRA: FII PLANNER 2410 - TRADE INVEST CARE II FII",
-   "patrimonio_liquido": 149834598.19,
+   "fundo": "TRADE INVEST CARE II FII",
+   "patrimonio_liquido": 146927056.01,
    "num_cotas": 30733.64353903,
-   "vp_cota": 4875.2631
+   "vp_cota": 4780.6586
   },
   {
    "cnpj": "27.590.950/0001-70",
@@ -1930,9 +1937,9 @@
   {
    "cnpj": "27.771.586/0001-44",
    "fundo": "GRUPO RCFA FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "patrimonio_liquido": 10409587.57,
+   "patrimonio_liquido": 10364362.76,
    "num_cotas": 583926.07550609,
-   "vp_cota": 17.8269
+   "vp_cota": 17.7494
   },
   {
    "cnpj": "27.773.327/0001-52",
@@ -1944,16 +1951,16 @@
   {
    "cnpj": "27.882.134/0001-30",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO APOLO",
-   "patrimonio_liquido": 19109377.49,
+   "patrimonio_liquido": 19088159.47,
    "num_cotas": 4390.65,
-   "vp_cota": 4352.289
+   "vp_cota": 4347.4564
   },
   {
    "cnpj": "27.882.272/0001-19",
-   "fundo": "CARTEIRA: FII PLANNER 3572 - NPP FII RL",
-   "patrimonio_liquido": 10415524.68,
+   "fundo": "NPP FII",
+   "patrimonio_liquido": 10402641.95,
    "num_cotas": 10550.0,
-   "vp_cota": 987.2535
+   "vp_cota": 986.0324
   },
   {
    "cnpj": "28.108.193/0001-18",
@@ -1978,10 +1985,10 @@
   },
   {
    "cnpj": "28.267.530/0001-10",
-   "fundo": "CARTEIRA: FII PLANNER 2405 - SABUGAL FII",
-   "patrimonio_liquido": 6404898.97,
+   "fundo": "SABUGAL FUNDO DE INVESTIMENTO IMOBILIARIO",
+   "patrimonio_liquido": 6383971.62,
    "num_cotas": 3563.71907325,
-   "vp_cota": 1797.2514
+   "vp_cota": 1791.379
   },
   {
    "cnpj": "28.267.555/0001-13",
@@ -1993,9 +2000,9 @@
   {
    "cnpj": "28.267.696/0001-36",
    "fundo": "RIZA ARCTIUM FII RL",
-   "patrimonio_liquido": 426755052.44,
+   "patrimonio_liquido": 431190551.76,
    "num_cotas": 4235042.0,
-   "vp_cota": 100.7676
+   "vp_cota": 101.8149
   },
   {
    "cnpj": "28.516.301/0001-91",
@@ -2035,9 +2042,9 @@
   {
    "cnpj": "28.737.771/0001-85",
    "fundo": "ALIANZA TRUST FII RL",
-   "patrimonio_liquido": 1764741253.13,
-   "num_cotas": 164260942.0,
-   "vp_cota": 10.7435
+   "patrimonio_liquido": 1730814141.48,
+   "num_cotas": 164209488.0,
+   "vp_cota": 10.5403
   },
   {
    "cnpj": "28.757.546/0001-00",
@@ -2049,9 +2056,9 @@
   {
    "cnpj": "28.851.767/0001-43",
    "fundo": "FII HOSPITAL UNIMED SUL CAPIXABA",
-   "patrimonio_liquido": 127871766.39,
+   "patrimonio_liquido": 126754479.88,
    "num_cotas": 850821.0,
-   "vp_cota": 150.2922
+   "vp_cota": 148.979
   },
   {
    "cnpj": "28.893.734/0001-66",
@@ -2091,9 +2098,9 @@
   {
    "cnpj": "29.467.977/0001-03",
    "fundo": "PATRIA HIGH G FII",
-   "patrimonio_liquido": 1515816614.16,
+   "patrimonio_liquido": 1148249753.64,
    "num_cotas": 16300275.0,
-   "vp_cota": 92.9933
+   "vp_cota": 70.4436
   },
   {
    "cnpj": "29.641.226/0001-53",
@@ -2105,9 +2112,9 @@
   {
    "cnpj": "29.852.732/0001-91",
    "fundo": "VALORA CRI CDI FII",
-   "patrimonio_liquido": 1386107420.4,
+   "patrimonio_liquido": 1424753448.94,
    "num_cotas": 146101287.0,
-   "vp_cota": 9.4873
+   "vp_cota": 9.7518
   },
   {
    "cnpj": "30.017.492/0001-99",
@@ -2147,9 +2154,9 @@
   {
    "cnpj": "30.166.700/0001-11",
    "fundo": "PATRIA CREDITO FII",
-   "patrimonio_liquido": 1270105837.93,
+   "patrimonio_liquido": 1269713346.35,
    "num_cotas": 12769512.0,
-   "vp_cota": 99.4639
+   "vp_cota": 99.4332
   },
   {
    "cnpj": "30.178.506/0001-56",
@@ -2238,9 +2245,9 @@
   {
    "cnpj": "30.629.603/0001-18",
    "fundo": "VBI LOGISTICO FII RL",
-   "patrimonio_liquido": 1935551694.43,
+   "patrimonio_liquido": 1968109213.98,
    "num_cotas": 16118565.0,
-   "vp_cota": 120.0821
+   "vp_cota": 122.102
   },
   {
    "cnpj": "30.642.032/0001-51",
@@ -2294,9 +2301,9 @@
   {
    "cnpj": "30.871.716/0001-25",
    "fundo": "GREEN FII ROCK",
-   "patrimonio_liquido": 162714231.56,
+   "patrimonio_liquido": 164208050.83,
    "num_cotas": 135650.0,
-   "vp_cota": 1199.5152
+   "vp_cota": 1210.5275
   },
   {
    "cnpj": "30.982.880/0001-00",
@@ -2371,23 +2378,23 @@
   {
    "cnpj": "31.524.769/0001-32",
    "fundo": "ELEV BRÁS FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "patrimonio_liquido": 237698617.08,
+   "patrimonio_liquido": 237666123.2,
    "num_cotas": 144413.37589999,
-   "vp_cota": 1645.9598
+   "vp_cota": 1645.7348
   },
   {
    "cnpj": "31.524.789/0001-03",
    "fundo": "PORTO PREMIUM FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "patrimonio_liquido": 471670218.09,
+   "patrimonio_liquido": 472352349.68,
    "num_cotas": 40.73481058,
-   "vp_cota": 11579045.3269
+   "vp_cota": 11595790.9943
   },
   {
    "cnpj": "31.544.493/0001-54",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO ECOPARQUE",
-   "patrimonio_liquido": 590469771.42,
-   "num_cotas": 256077.62641437,
-   "vp_cota": 2305.8234
+   "patrimonio_liquido": 596116511.21,
+   "num_cotas": 257021.83055753,
+   "vp_cota": 2319.3225
   },
   {
    "cnpj": "31.544.514/0001-31",
@@ -2399,16 +2406,16 @@
   {
    "cnpj": "31.547.782/0001-07",
    "fundo": "AGRI8 - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 272641535.73,
+   "patrimonio_liquido": 273556288.45,
    "num_cotas": 78750.436,
-   "vp_cota": 3462.0956
+   "vp_cota": 3473.7114
   },
   {
    "cnpj": "31.547.989/0001-81",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO AMÉRICA LOGÍSTICA",
-   "patrimonio_liquido": 147542918.81,
+   "patrimonio_liquido": 147580133.26,
    "num_cotas": 78114.87789461,
-   "vp_cota": 1888.7941
+   "vp_cota": 1889.2705
   },
   {
    "cnpj": "31.713.934/0001-02",
@@ -2483,9 +2490,9 @@
   {
    "cnpj": "32.177.294/0001-18",
    "fundo": "FII MB BI RESPONS LIMITADA",
-   "patrimonio_liquido": 42328257.91,
+   "patrimonio_liquido": 42228279.45,
    "num_cotas": 2976.0,
-   "vp_cota": 14223.2049
+   "vp_cota": 14189.61
   },
   {
    "cnpj": "32.222.912/0001-02",
@@ -2504,16 +2511,16 @@
   {
    "cnpj": "32.274.197/0001-43",
    "fundo": "SNOWBIRD MASTER FII RESP LIMITADA",
-   "patrimonio_liquido": 897139863.06,
+   "patrimonio_liquido": 895949161.0,
    "num_cotas": 869803676.8196,
-   "vp_cota": 1.0314
+   "vp_cota": 1.0301
   },
   {
    "cnpj": "32.274.553/0001-29",
    "fundo": "SNOWBIRD PARALLEL FII",
-   "patrimonio_liquido": 566223379.0,
+   "patrimonio_liquido": 566156276.54,
    "num_cotas": 524121139.45056,
-   "vp_cota": 1.0803
+   "vp_cota": 1.0802
   },
   {
    "cnpj": "32.275.196/0001-13",
@@ -2560,9 +2567,9 @@
   {
    "cnpj": "32.441.656/0001-36",
    "fundo": "RBR DESEN III FII RL",
-   "patrimonio_liquido": 38928198.19,
+   "patrimonio_liquido": 38781131.39,
    "num_cotas": 139665.0,
-   "vp_cota": 278.7255
+   "vp_cota": 277.6725
   },
   {
    "cnpj": "32.527.552/0001-49",
@@ -2588,9 +2595,9 @@
   {
    "cnpj": "32.754.734/0001-52",
    "fundo": "PATRIA AGRO FII RL",
-   "patrimonio_liquido": 362002046.42,
+   "patrimonio_liquido": 362725579.1,
    "num_cotas": 5452634.0,
-   "vp_cota": 66.3903
+   "vp_cota": 66.523
   },
   {
    "cnpj": "32.892.018/0001-31",
@@ -2623,30 +2630,30 @@
   {
    "cnpj": "33.354.650/0001-94",
    "fundo": "AVM FII",
-   "patrimonio_liquido": 342345590.81,
+   "patrimonio_liquido": 364496054.66,
    "num_cotas": 3469192.0,
-   "vp_cota": 98.6817
+   "vp_cota": 105.0666
   },
   {
    "cnpj": "33.554.611/0001-30",
    "fundo": "LOTEAR FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 7992153.03,
+   "patrimonio_liquido": 7986811.58,
    "num_cotas": 13956.5282063,
-   "vp_cota": 572.6462
+   "vp_cota": 572.2635
   },
   {
    "cnpj": "33.701.455/0001-93",
    "fundo": "FRAM CAPITAL PENHA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 69595342.43,
+   "patrimonio_liquido": 69439228.97,
    "num_cotas": 55.55556023,
-   "vp_cota": 1252716.0583
+   "vp_cota": 1249906.0163
   },
   {
    "cnpj": "33.701.485/0001-08",
    "fundo": "FRAM CAPITAL TESSEN FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 25627.91,
+   "patrimonio_liquido": 22323.92,
    "num_cotas": 20.0,
-   "vp_cota": 1281.3955
+   "vp_cota": 1116.196
   },
   {
    "cnpj": "33.701.501/0001-54",
@@ -2658,16 +2665,16 @@
   {
    "cnpj": "33.701.887/0001-02",
    "fundo": "FII INTRA ESTATE",
-   "patrimonio_liquido": 58767698.93,
+   "patrimonio_liquido": 58730462.53,
    "num_cotas": 82524.0682,
-   "vp_cota": 712.128
+   "vp_cota": 711.6768
   },
   {
    "cnpj": "33.842.871/0001-01",
    "fundo": "YORK FII",
-   "patrimonio_liquido": 17982015.61,
+   "patrimonio_liquido": 17838596.35,
    "num_cotas": 133620.0,
-   "vp_cota": 134.5758
+   "vp_cota": 133.5024
   },
   {
    "cnpj": "33.884.145/0001-51",
@@ -2714,16 +2721,16 @@
   {
    "cnpj": "34.197.776/0001-65",
    "fundo": "TZDK FII RL",
-   "patrimonio_liquido": 25273288.36,
+   "patrimonio_liquido": 25579203.38,
    "num_cotas": 1313784.0,
-   "vp_cota": 19.237
+   "vp_cota": 19.4699
   },
   {
    "cnpj": "34.197.811/0001-46",
    "fundo": "VALORA CRI FII RL",
-   "patrimonio_liquido": 1068908931.89,
+   "patrimonio_liquido": 1090722709.53,
    "num_cotas": 11787247.0,
-   "vp_cota": 90.6835
+   "vp_cota": 92.5341
   },
   {
    "cnpj": "34.508.872/0001-87",
@@ -2741,10 +2748,10 @@
   },
   {
    "cnpj": "34.509.007/0001-55",
-   "fundo": "CARTEIRA: FII PLANNER 2467 - FII JAPURA",
-   "patrimonio_liquido": 101879754.9,
+   "fundo": "FII JAPURÁ",
+   "patrimonio_liquido": 102017526.18,
    "num_cotas": 772497.18065818,
-   "vp_cota": 131.8837
+   "vp_cota": 132.062
   },
   {
    "cnpj": "34.547.078/0001-42",
@@ -2756,23 +2763,23 @@
   {
    "cnpj": "34.598.181/0001-11",
    "fundo": "INTER LOGÍSTICO FII",
-   "patrimonio_liquido": 479588479.58,
+   "patrimonio_liquido": 476942056.47,
    "num_cotas": 4512103.0,
-   "vp_cota": 106.2893
+   "vp_cota": 105.7028
   },
   {
    "cnpj": "34.691.520/0001-00",
    "fundo": "CAPITANIA HBC II FII",
-   "patrimonio_liquido": 669123322.54,
-   "num_cotas": 67825745.0,
-   "vp_cota": 9.8653
+   "patrimonio_liquido": 744066307.97,
+   "num_cotas": 75871197.0,
+   "vp_cota": 9.807
   },
   {
    "cnpj": "34.691.925/0001-48",
    "fundo": "IMMOB III FUNDO DE INVESTIMENTO IMOBILIARIO - FII",
-   "patrimonio_liquido": 203253595.86,
+   "patrimonio_liquido": 204286057.06,
    "num_cotas": 408817.0,
-   "vp_cota": 497.175
+   "vp_cota": 499.7005
   },
   {
    "cnpj": "34.736.474/0001-18",
@@ -2791,9 +2798,9 @@
   {
    "cnpj": "34.835.191/0001-23",
    "fundo": "INTER RESIDENCE FII",
-   "patrimonio_liquido": 7774164.36,
+   "patrimonio_liquido": 7832081.78,
    "num_cotas": 1128870.0,
-   "vp_cota": 6.8867
+   "vp_cota": 6.938
   },
   {
    "cnpj": "34.847.042/0001-84",
@@ -2812,9 +2819,9 @@
   {
    "cnpj": "34.895.711/0001-93",
    "fundo": "CIVITAS - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 6171669.71,
+   "patrimonio_liquido": 5394112.54,
    "num_cotas": 15295.2835,
-   "vp_cota": 403.5015
+   "vp_cota": 352.6651
   },
   {
    "cnpj": "34.895.752/0001-80",
@@ -2882,44 +2889,44 @@
   {
    "cnpj": "35.652.081/0001-99",
    "fundo": "GOLDEN LOG FII RL",
-   "patrimonio_liquido": 12309763.04,
+   "patrimonio_liquido": 11584578.53,
    "num_cotas": 348246.0,
-   "vp_cota": 35.3479
+   "vp_cota": 33.2655
   },
   {
    "cnpj": "35.652.102/0001-76",
    "fundo": "VBI PRIME FII RL",
-   "patrimonio_liquido": 2844307834.3,
+   "patrimonio_liquido": 2847108524.64,
    "num_cotas": 27130067.0,
-   "vp_cota": 104.8397
+   "vp_cota": 104.9429
   },
   {
    "cnpj": "35.652.174/0001-13",
    "fundo": "PATRIA RBR FII",
-   "patrimonio_liquido": 11181050.68,
+   "patrimonio_liquido": 11164942.68,
    "num_cotas": 461030.0,
-   "vp_cota": 24.2523
+   "vp_cota": 24.2174
   },
   {
    "cnpj": "35.652.227/0001-04",
    "fundo": "FII RB LOG RL",
-   "patrimonio_liquido": 19403278.69,
+   "patrimonio_liquido": 19862995.07,
    "num_cotas": 640199.0,
-   "vp_cota": 30.3082
+   "vp_cota": 31.0263
   },
   {
    "cnpj": "35.652.252/0001-80",
    "fundo": "VINCI TR FII RL",
-   "patrimonio_liquido": 49479974.33,
+   "patrimonio_liquido": 49176666.72,
    "num_cotas": 612282.0,
-   "vp_cota": 80.8124
+   "vp_cota": 80.317
   },
   {
    "cnpj": "35.652.278/0001-28",
    "fundo": "RAIZZ RENDA LOG FII",
-   "patrimonio_liquido": 1030452843.48,
-   "num_cotas": 5623115.0,
-   "vp_cota": 183.253
+   "patrimonio_liquido": 1035429903.3,
+   "num_cotas": 5647951.0,
+   "vp_cota": 183.3284
   },
   {
    "cnpj": "35.688.460/0001-39",
@@ -2938,9 +2945,9 @@
   {
    "cnpj": "35.689.670/0001-41",
    "fundo": "PATRIA D FEEDER FII",
-   "patrimonio_liquido": 33361477.15,
+   "patrimonio_liquido": 33301744.91,
    "num_cotas": 323200.0,
-   "vp_cota": 103.2224
+   "vp_cota": 103.0376
   },
   {
    "cnpj": "35.689.733/0001-60",
@@ -2952,9 +2959,9 @@
   {
    "cnpj": "35.704.849/0001-20",
    "fundo": "MILETO - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 191742587.48,
+   "patrimonio_liquido": 193210757.67,
    "num_cotas": 2216118.532,
-   "vp_cota": 86.5218
+   "vp_cota": 87.1843
   },
   {
    "cnpj": "35.705.463/0001-33",
@@ -3008,9 +3015,9 @@
   {
    "cnpj": "35.765.889/0001-82",
    "fundo": "JACARANDÁ FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 487166800.2,
+   "patrimonio_liquido": 486791541.03,
    "num_cotas": 2322238.7854156,
-   "vp_cota": 209.7833
+   "vp_cota": 209.6217
   },
   {
    "cnpj": "35.765.907/0001-26",
@@ -3050,16 +3057,16 @@
   {
    "cnpj": "35.940.506/0001-65",
    "fundo": "PLATINIUM XXI FUNDO DE INVESTIMENTO IMOBILIÁRIO RL",
-   "patrimonio_liquido": 1161386.55,
+   "patrimonio_liquido": 1157886.18,
    "num_cotas": 7039156.36790362,
-   "vp_cota": 0.165
+   "vp_cota": 0.1645
   },
   {
    "cnpj": "36.098.375/0001-83",
    "fundo": "BTSP I FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 121029553.72,
+   "patrimonio_liquido": 121035725.35,
    "num_cotas": 775015.0,
-   "vp_cota": 156.1641
+   "vp_cota": 156.1721
   },
   {
    "cnpj": "36.200.654/0001-06",
@@ -3071,9 +3078,9 @@
   {
    "cnpj": "36.200.701/0001-11",
    "fundo": "TELLUS DESENVOLVIMENTO LOGÍSTICO FUNDO DE INV. IMOBILIÁRIO",
-   "patrimonio_liquido": 9060845.53,
+   "patrimonio_liquido": 9071085.97,
    "num_cotas": 469760.1875,
-   "vp_cota": 19.2882
+   "vp_cota": 19.31
   },
   {
    "cnpj": "36.244.015/0001-42",
@@ -3092,9 +3099,9 @@
   {
    "cnpj": "36.293.425/0001-83",
    "fundo": "INTER TEVA ÍNDICE DE TIJOLO FII",
-   "patrimonio_liquido": 63647137.84,
+   "patrimonio_liquido": 64638771.49,
    "num_cotas": 900494.0,
-   "vp_cota": 70.6802
+   "vp_cota": 71.7815
   },
   {
    "cnpj": "36.312.025/0001-78",
@@ -3148,9 +3155,9 @@
   {
    "cnpj": "36.501.159/0001-37",
    "fundo": "FII HBC RENDA URBANA",
-   "patrimonio_liquido": 197226224.27,
+   "patrimonio_liquido": 196658392.18,
    "num_cotas": 1600000.0,
-   "vp_cota": 123.2664
+   "vp_cota": 122.9115
   },
   {
    "cnpj": "36.501.181/0001-87",
@@ -3169,9 +3176,9 @@
   {
    "cnpj": "36.501.210/0001-00",
    "fundo": "BARRA MALLS FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "patrimonio_liquido": 165536400.86,
+   "patrimonio_liquido": 164938951.07,
    "num_cotas": 1134132.23495008,
-   "vp_cota": 145.9586
+   "vp_cota": 145.4319
   },
   {
    "cnpj": "36.501.233/0001-15",
@@ -3183,9 +3190,9 @@
   {
    "cnpj": "36.501.249/0001-28",
    "fundo": "LWTC FII",
-   "patrimonio_liquido": 1040680883.73,
+   "patrimonio_liquido": 1039336856.16,
    "num_cotas": 414790.0,
-   "vp_cota": 2508.9344
+   "vp_cota": 2505.6941
   },
   {
    "cnpj": "36.517.660/0001-91",
@@ -3204,9 +3211,9 @@
   {
    "cnpj": "36.642.219/0001-31",
    "fundo": "RIZA AKIN FII RL",
-   "patrimonio_liquido": 774457320.94,
+   "patrimonio_liquido": 777290190.32,
    "num_cotas": 8807885.0,
-   "vp_cota": 87.9277
+   "vp_cota": 88.2494
   },
   {
    "cnpj": "36.642.244/0001-15",
@@ -3218,30 +3225,30 @@
   {
    "cnpj": "36.642.275/0001-76",
    "fundo": "RBR DESENV IV FII RL",
-   "patrimonio_liquido": 250445098.55,
+   "patrimonio_liquido": 250084962.18,
    "num_cotas": 2623752.0,
-   "vp_cota": 95.453
+   "vp_cota": 95.3158
   },
   {
    "cnpj": "36.642.293/0001-58",
    "fundo": "AF INVEST CRI FII",
-   "patrimonio_liquido": 503338676.64,
+   "patrimonio_liquido": 510322302.06,
    "num_cotas": 5288811.0,
-   "vp_cota": 95.1705
+   "vp_cota": 96.4909
   },
   {
    "cnpj": "36.642.311/0001-00",
    "fundo": "BTGP RE PRIME FII",
-   "patrimonio_liquido": 216992766.71,
+   "patrimonio_liquido": 217622834.02,
    "num_cotas": 1941075.0,
-   "vp_cota": 111.79
+   "vp_cota": 112.1146
   },
   {
    "cnpj": "36.655.973/0001-06",
    "fundo": "MAUÁ CAP REAL FII RL",
-   "patrimonio_liquido": 1086680131.89,
-   "num_cotas": 111598921.0,
-   "vp_cota": 9.7374
+   "patrimonio_liquido": 1149516578.0,
+   "num_cotas": 118993205.0,
+   "vp_cota": 9.6604
   },
   {
    "cnpj": "36.669.535/0001-05",
@@ -3253,9 +3260,9 @@
   {
    "cnpj": "36.669.660/0001-07",
    "fundo": "KILIMA FIC FII",
-   "patrimonio_liquido": 419818692.4,
+   "patrimonio_liquido": 0.0,
    "num_cotas": 59544167.0,
-   "vp_cota": 7.0505
+   "vp_cota": null
   },
   {
    "cnpj": "36.673.421/0001-20",
@@ -3274,9 +3281,9 @@
   {
    "cnpj": "36.741.215/0001-00",
    "fundo": "FII STRUAN",
-   "patrimonio_liquido": 85458012.83,
+   "patrimonio_liquido": 85406227.88,
    "num_cotas": 31193805.0801182,
-   "vp_cota": 2.7396
+   "vp_cota": 2.7379
   },
   {
    "cnpj": "36.771.692/0001-19",
@@ -3316,16 +3323,16 @@
   {
    "cnpj": "36.930.464/0001-44",
    "fundo": "BTSP II FUNDO DE INVESTIMENTO IMOBILIÁRI",
-   "patrimonio_liquido": 855683314.96,
+   "patrimonio_liquido": 857418419.13,
    "num_cotas": 6373961.0,
-   "vp_cota": 134.2467
+   "vp_cota": 134.5189
   },
   {
    "cnpj": "36.969.658/0001-53",
    "fundo": "FII ENERGY RESORT",
-   "patrimonio_liquido": 100604629.69,
+   "patrimonio_liquido": 100528181.15,
    "num_cotas": 762353.03714333,
-   "vp_cota": 131.9659
+   "vp_cota": 131.8657
   },
   {
    "cnpj": "37.087.810/0001-37",
@@ -3344,9 +3351,9 @@
   {
    "cnpj": "37.180.091/0001-02",
    "fundo": "BB FUNDO DE FUNDOS - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 257999973.26,
+   "patrimonio_liquido": 259824367.84,
    "num_cotas": 4003900.0,
-   "vp_cota": 64.4372
+   "vp_cota": 64.8928
   },
   {
    "cnpj": "37.262.531/0001-62",
@@ -3378,10 +3385,10 @@
   },
   {
    "cnpj": "37.295.952/0001-90",
-   "fundo": "CARTEIRA: FII PLANNER 2461 - FBV KEYDEV FII",
-   "patrimonio_liquido": 82467272.38,
-   "num_cotas": 26496.46483942,
-   "vp_cota": 3112.3877
+   "fundo": "FBV KEYDEV FII",
+   "patrimonio_liquido": 82452210.05,
+   "num_cotas": 29351.93480541,
+   "vp_cota": 2809.0894
   },
   {
    "cnpj": "37.433.832/0001-01",
@@ -3393,9 +3400,9 @@
   {
    "cnpj": "37.899.356/0001-19",
    "fundo": "FII CENU",
-   "patrimonio_liquido": 113995389.18,
+   "patrimonio_liquido": 114950129.8,
    "num_cotas": 1139780.0,
-   "vp_cota": 100.0153
+   "vp_cota": 100.8529
   },
   {
    "cnpj": "37.899.400/0001-90",
@@ -3421,9 +3428,9 @@
   {
    "cnpj": "37.950.819/0001-20",
    "fundo": "CONTE BIANCAMANO FII",
-   "patrimonio_liquido": 569572827.13,
-   "num_cotas": 476475445.0,
-   "vp_cota": 1.1954
+   "patrimonio_liquido": 570541870.23,
+   "num_cotas": 470530484.0,
+   "vp_cota": 1.2126
   },
   {
    "cnpj": "38.082.796/0001-41",
@@ -3435,16 +3442,16 @@
   {
    "cnpj": "38.293.862/0001-22",
    "fundo": "ALIANZA DIGITAL FII",
-   "patrimonio_liquido": 139006654.15,
+   "patrimonio_liquido": 138498879.6,
    "num_cotas": 1380700.0,
-   "vp_cota": 100.6784
+   "vp_cota": 100.3106
   },
   {
    "cnpj": "38.293.897/0001-61",
    "fundo": "GALAPAGOS CRI FII",
-   "patrimonio_liquido": 134141977.28,
+   "patrimonio_liquido": 134856382.07,
    "num_cotas": 1453859.0,
-   "vp_cota": 92.2662
+   "vp_cota": 92.7575
   },
   {
    "cnpj": "38.293.921/0001-62",
@@ -3456,23 +3463,23 @@
   {
    "cnpj": "38.294.086/0001-85",
    "fundo": "FII BTGP AAA CORP",
-   "patrimonio_liquido": 546232950.92,
+   "patrimonio_liquido": 394872038.99,
    "num_cotas": 6778234.0,
-   "vp_cota": 80.5863
+   "vp_cota": 58.2559
   },
   {
    "cnpj": "38.294.329/0001-85",
    "fundo": "CVPAR CRI FII RL",
-   "patrimonio_liquido": 47057944.62,
+   "patrimonio_liquido": 56746194.97,
    "num_cotas": 645783.0,
-   "vp_cota": 72.8696
+   "vp_cota": 87.8719
   },
   {
    "cnpj": "38.376.805/0001-07",
    "fundo": "IMMOB V DESENVOLVIMENTO FII",
-   "patrimonio_liquido": 14410128.15,
+   "patrimonio_liquido": 4666048.15,
    "num_cotas": 87884.0,
-   "vp_cota": 163.9676
+   "vp_cota": 53.0933
   },
   {
    "cnpj": "38.456.508/0001-71",
@@ -3540,9 +3547,9 @@
   {
    "cnpj": "39.714.024/0001-48",
    "fundo": "TJK RENDA IMOBILIARIA FII - RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 599914794.91,
+   "patrimonio_liquido": 599049676.72,
    "num_cotas": 2146524.0,
-   "vp_cota": 279.482
+   "vp_cota": 279.079
   },
   {
    "cnpj": "39.753.295/0001-02",
@@ -3568,9 +3575,9 @@
   {
    "cnpj": "40.011.225/0001-68",
    "fundo": "SUNO FOF FII RL",
-   "patrimonio_liquido": 307177358.86,
+   "patrimonio_liquido": 0.0,
    "num_cotas": 4020635.0,
-   "vp_cota": 76.4002
+   "vp_cota": null
   },
   {
    "cnpj": "40.011.234/0001-59",
@@ -3582,16 +3589,16 @@
   {
    "cnpj": "40.011.251/0001-96",
    "fundo": "CRI BREI FII RL",
-   "patrimonio_liquido": 84580542.05,
+   "patrimonio_liquido": 84781513.9,
    "num_cotas": 958423.0,
-   "vp_cota": 88.2497
+   "vp_cota": 88.4594
   },
   {
    "cnpj": "40.011.279/0001-23",
    "fundo": "ALIANZA ITACA  FII",
-   "patrimonio_liquido": 22950680.74,
+   "patrimonio_liquido": 22925229.34,
    "num_cotas": 22980.0,
-   "vp_cota": 998.7241
+   "vp_cota": 997.6166
   },
   {
    "cnpj": "40.011.324/0001-40",
@@ -3624,16 +3631,16 @@
   {
    "cnpj": "40.054.838/0001-82",
    "fundo": "LOFT III FII RL",
-   "patrimonio_liquido": 5700936.37,
+   "patrimonio_liquido": 4029772.59,
    "num_cotas": 855000.0,
-   "vp_cota": 6.6678
+   "vp_cota": 4.7132
   },
   {
    "cnpj": "40.054.913/0001-05",
    "fundo": "BLUECAP DESENVOLVIMENTO LOGÍSTICO FII",
-   "patrimonio_liquido": 9599682.16,
+   "patrimonio_liquido": 9532573.97,
    "num_cotas": 417875.0146,
-   "vp_cota": 22.9726
+   "vp_cota": 22.812
   },
   {
    "cnpj": "40.063.899/0001-06",
@@ -3652,9 +3659,9 @@
   {
    "cnpj": "40.102.445/0001-05",
    "fundo": "DEVELOPMENT V1 FII",
-   "patrimonio_liquido": 74465000.42,
+   "patrimonio_liquido": 74555251.84,
    "num_cotas": 66811.0,
-   "vp_cota": 1114.562
+   "vp_cota": 1115.9128
   },
   {
    "cnpj": "40.189.596/0001-34",
@@ -3666,16 +3673,16 @@
   {
    "cnpj": "40.225.262/0001-79",
    "fundo": "SUPREMO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 306249357.36,
-   "num_cotas": 1816065.0,
-   "vp_cota": 168.6335
+   "patrimonio_liquido": 306246932.97,
+   "num_cotas": 1816253.0,
+   "vp_cota": 168.6147
   },
   {
    "cnpj": "40.346.049/0001-15",
    "fundo": "GREEN LOG FI IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 411217429.49,
+   "patrimonio_liquido": 411483624.39,
    "num_cotas": 3384680.0,
-   "vp_cota": 121.4937
+   "vp_cota": 121.5724
   },
   {
    "cnpj": "40.414.001/0001-05",
@@ -3700,10 +3707,10 @@
   },
   {
    "cnpj": "40.837.664/0001-24",
-   "fundo": "CARTEIRA: FII PLANNER 2400 - LOG IND FII",
-   "patrimonio_liquido": 23572705.91,
+   "fundo": "LOG IND FII",
+   "patrimonio_liquido": 23551253.14,
    "num_cotas": 877.90494843,
-   "vp_cota": 26851.0913
+   "vp_cota": 26826.655
   },
   {
    "cnpj": "40.886.241/0001-02",
@@ -3729,44 +3736,44 @@
   {
    "cnpj": "40.944.707/0001-70",
    "fundo": "FRAM CAPITAL HELMER FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 46475137.87,
+   "patrimonio_liquido": 46505087.21,
    "num_cotas": 54639.57578128,
-   "vp_cota": 850.5765
+   "vp_cota": 851.1246
   },
   {
    "cnpj": "40.944.736/0001-32",
    "fundo": "BR7 SENADO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 9172915.99,
+   "patrimonio_liquido": 9146585.64,
    "num_cotas": 2000.0,
-   "vp_cota": 4586.458
+   "vp_cota": 4573.2928
   },
   {
    "cnpj": "41.076.380/0001-25",
    "fundo": "EQI CRI FII RL",
-   "patrimonio_liquido": 105832431.12,
+   "patrimonio_liquido": 106799855.84,
    "num_cotas": 10909315.0,
-   "vp_cota": 9.7011
+   "vp_cota": 9.7898
   },
   {
    "cnpj": "41.076.564/0001-95",
    "fundo": "IRIDIUM CRI FII RL",
-   "patrimonio_liquido": 2876535401.61,
+   "patrimonio_liquido": 2906385198.13,
    "num_cotas": 35225947.0,
-   "vp_cota": 81.6596
+   "vp_cota": 82.5069
   },
   {
    "cnpj": "41.076.710/0001-82",
    "fundo": "SUNO CRI FII RL",
-   "patrimonio_liquido": 404000902.05,
+   "patrimonio_liquido": 404645278.23,
    "num_cotas": 4200000.0,
-   "vp_cota": 96.1907
+   "vp_cota": 96.3441
   },
   {
    "cnpj": "41.076.748/0001-55",
    "fundo": "CATUAÍ VBI FII RL",
-   "patrimonio_liquido": 191536030.22,
+   "patrimonio_liquido": 191922587.79,
    "num_cotas": 1600000.0,
-   "vp_cota": 119.71
+   "vp_cota": 119.9516
   },
   {
    "cnpj": "41.076.823/0001-88",
@@ -3778,16 +3785,16 @@
   {
    "cnpj": "41.076.851/0001-03",
    "fundo": "EXES CRI FII RL",
-   "patrimonio_liquido": 136230622.74,
-   "num_cotas": 14101454.0,
-   "vp_cota": 9.6608
+   "patrimonio_liquido": 196571786.33,
+   "num_cotas": 20310994.0,
+   "vp_cota": 9.6781
   },
   {
    "cnpj": "41.080.968/0001-52",
    "fundo": "MAUA MPD FII RL",
-   "patrimonio_liquido": 35796314.58,
+   "patrimonio_liquido": 36202847.35,
    "num_cotas": 530497.0,
-   "vp_cota": 67.4769
+   "vp_cota": 68.2433
   },
   {
    "cnpj": "41.081.336/0001-03",
@@ -3813,16 +3820,16 @@
   {
    "cnpj": "41.088.458/0001-21",
    "fundo": "PATRIA PLUS MULT FII",
-   "patrimonio_liquido": 1341608212.52,
+   "patrimonio_liquido": 1337773780.64,
    "num_cotas": 146354302.0,
-   "vp_cota": 9.1669
+   "vp_cota": 9.1407
   },
   {
    "cnpj": "41.088.534/0001-07",
    "fundo": "LEBLON REALTY FII",
-   "patrimonio_liquido": 30563203.81,
+   "patrimonio_liquido": 29656702.18,
    "num_cotas": 370244.0,
-   "vp_cota": 82.5488
+   "vp_cota": 80.1004
   },
   {
    "cnpj": "41.114.606/0001-35",
@@ -3834,9 +3841,9 @@
   {
    "cnpj": "41.199.975/0001-78",
    "fundo": "FII ROOFTOP II RL",
-   "patrimonio_liquido": 12980747.8,
+   "patrimonio_liquido": 13002699.93,
    "num_cotas": 500000.0,
-   "vp_cota": 25.9615
+   "vp_cota": 26.0054
   },
   {
    "cnpj": "41.218.404/0001-33",
@@ -3911,9 +3918,9 @@
   {
    "cnpj": "41.394.946/0001-67",
    "fundo": "CONTE ROSSO FII",
-   "patrimonio_liquido": 313427970.19,
+   "patrimonio_liquido": 314920281.12,
    "num_cotas": 1057798.0,
-   "vp_cota": 296.3023
+   "vp_cota": 297.7131
   },
   {
    "cnpj": "41.650.310/0001-39",
@@ -3931,10 +3938,10 @@
   },
   {
    "cnpj": "41.650.365/0001-49",
-   "fundo": "CARTEIRA: FII PLANNER 2614 - SATURNO FII",
-   "patrimonio_liquido": 43232530.38,
+   "fundo": "SATURNO FII",
+   "patrimonio_liquido": 43202351.78,
    "num_cotas": 36710274.9865026,
-   "vp_cota": 1.1777
+   "vp_cota": 1.1768
   },
   {
    "cnpj": "41.673.349/0001-71",
@@ -3994,10 +4001,10 @@
   },
   {
    "cnpj": "41.969.537/0001-41",
-   "fundo": "CARTEIRA: FII PLANNER 4515 - ANGRA FII",
-   "patrimonio_liquido": 38277088.85,
+   "fundo": "ANGRA FII",
+   "patrimonio_liquido": 38170046.11,
    "num_cotas": 28609190.6047642,
-   "vp_cota": 1.3379
+   "vp_cota": 1.3342
   },
   {
    "cnpj": "41.978.140/0001-16",
@@ -4022,10 +4029,10 @@
   },
   {
    "cnpj": "42.031.201/0001-04",
-   "fundo": "CARTEIRA: FII PLANNER 0407 - INSTANT RENDA URBANA",
-   "patrimonio_liquido": 93768465.39,
+   "fundo": "INSTANT RENDA URBANA FII",
+   "patrimonio_liquido": 93671630.3,
    "num_cotas": 471681.36150225,
-   "vp_cota": 198.7962
+   "vp_cota": 198.5909
   },
   {
    "cnpj": "42.066.916/0001-94",
@@ -4065,9 +4072,9 @@
   {
    "cnpj": "42.408.956/0001-77",
    "fundo": "PORT2 FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "patrimonio_liquido": 86721693.28,
+   "patrimonio_liquido": 89890277.76,
    "num_cotas": 3140115.8352,
-   "vp_cota": 27.6174
+   "vp_cota": 28.6264
   },
   {
    "cnpj": "42.432.327/0001-82",
@@ -4100,30 +4107,30 @@
   {
    "cnpj": "42.516.999/0001-76",
    "fundo": "BRAY REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "patrimonio_liquido": 17747537.07,
-   "num_cotas": 17545066.9922717,
-   "vp_cota": 1.0115
+   "patrimonio_liquido": 17755388.52,
+   "num_cotas": 17578718.2508188,
+   "vp_cota": 1.0101
   },
   {
    "cnpj": "42.517.145/0001-04",
-   "fundo": "CARTEIRA: 44773 - FII ARAGUAIA",
-   "patrimonio_liquido": 43112756.11,
+   "fundo": "ARAGUAIA FII",
+   "patrimonio_liquido": 43210930.27,
    "num_cotas": 53781.14549812,
-   "vp_cota": 801.6333
+   "vp_cota": 803.4587
   },
   {
    "cnpj": "42.537.492/0001-07",
    "fundo": "PRIMEOFFICES III FII",
-   "patrimonio_liquido": 87117687.26,
+   "patrimonio_liquido": 87068789.36,
    "num_cotas": 658953.0,
-   "vp_cota": 132.2062
+   "vp_cota": 132.132
   },
   {
    "cnpj": "42.537.540/0001-59",
    "fundo": "BRICK 80 FII RL",
-   "patrimonio_liquido": 156215275.37,
-   "num_cotas": 816565.0,
-   "vp_cota": 191.3078
+   "patrimonio_liquido": 158736402.15,
+   "num_cotas": 819160.0,
+   "vp_cota": 193.7795
   },
   {
    "cnpj": "42.537.601/0001-88",
@@ -4198,9 +4205,9 @@
   {
    "cnpj": "42.869.879/0001-52",
    "fundo": "JACARANDÁ 03 FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-   "patrimonio_liquido": 146804483.78,
-   "num_cotas": 1354688.805,
-   "vp_cota": 108.3677
+   "patrimonio_liquido": 167107516.26,
+   "num_cotas": 1557001.5,
+   "vp_cota": 107.3265
   },
   {
    "cnpj": "42.869.892/0001-01",
@@ -4233,16 +4240,16 @@
   {
    "cnpj": "43.008.233/0001-43",
    "fundo": "BTG INCORPORACAO FII",
-   "patrimonio_liquido": 984172248.12,
+   "patrimonio_liquido": 981811333.69,
    "num_cotas": 98041159.0,
-   "vp_cota": 10.0384
+   "vp_cota": 10.0143
   },
   {
    "cnpj": "43.008.884/0001-33",
    "fundo": "MAUÁ PROP INVEST FII",
-   "patrimonio_liquido": 148505585.97,
+   "patrimonio_liquido": 131986064.62,
    "num_cotas": 1557530.0,
-   "vp_cota": 95.3469
+   "vp_cota": 84.7406
   },
   {
    "cnpj": "43.009.610/0001-69",
@@ -4261,37 +4268,37 @@
   {
    "cnpj": "43.010.543/0001-00",
    "fundo": "SPX REAL ESTATE FII",
-   "patrimonio_liquido": 184508678.56,
+   "patrimonio_liquido": 185015557.48,
    "num_cotas": 20189040.0,
-   "vp_cota": 9.1391
+   "vp_cota": 9.1642
   },
   {
    "cnpj": "43.010.601/0001-98",
    "fundo": "CYRELA LOG FII RL",
-   "patrimonio_liquido": 149914873.17,
+   "patrimonio_liquido": 136963625.97,
    "num_cotas": 1241847.0,
-   "vp_cota": 120.7193
+   "vp_cota": 110.2903
   },
   {
    "cnpj": "43.010.844/0001-26",
    "fundo": "CANUMA CAPITAL FII",
-   "patrimonio_liquido": 718842468.73,
+   "patrimonio_liquido": 715755169.97,
    "num_cotas": 67797053.0,
-   "vp_cota": 10.6029
+   "vp_cota": 10.5573
   },
   {
    "cnpj": "43.011.068/0001-89",
    "fundo": "NM KSM FII RL",
-   "patrimonio_liquido": 959208034.82,
+   "patrimonio_liquido": 959047809.41,
    "num_cotas": 305831.0,
-   "vp_cota": 3136.399
+   "vp_cota": 3135.8751
   },
   {
    "cnpj": "43.101.312/0001-02",
-   "fundo": "CARTEIRA: FII PLANNER 2837 - MEIRINGEN FII",
-   "patrimonio_liquido": 390821772.29,
-   "num_cotas": 31444557.7135606,
-   "vp_cota": 12.4289
+   "fundo": "MEIRINGEN FII",
+   "patrimonio_liquido": 390645457.09,
+   "num_cotas": 31437401.5699221,
+   "vp_cota": 12.4261
   },
   {
    "cnpj": "43.164.799/0001-64",
@@ -4309,10 +4316,10 @@
   },
   {
    "cnpj": "43.565.147/0001-31",
-   "fundo": "REAL STATE TRANCOSO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 218051921.79,
+   "fundo": "REAL STATE TRANCOSO FII",
+   "patrimonio_liquido": 228357462.12,
    "num_cotas": 177328.89938148,
-   "vp_cota": 1229.6468
+   "vp_cota": 1287.7622
   },
   {
    "cnpj": "43.617.647/0001-70",
@@ -4324,9 +4331,9 @@
   {
    "cnpj": "43.617.702/0001-21",
    "fundo": "MODULO RENDA CORPORATIVA FII RESP LIMITADA",
-   "patrimonio_liquido": 30279430.93,
-   "num_cotas": 288942.8457,
-   "vp_cota": 104.7938
+   "patrimonio_liquido": 30569507.74,
+   "num_cotas": 291331.1567,
+   "vp_cota": 104.9304
   },
   {
    "cnpj": "43.619.174/0001-40",
@@ -4344,10 +4351,10 @@
   },
   {
    "cnpj": "43.671.250/0001-66",
-   "fundo": "CARTEIRA: FII PLANNER 3464 - LAGUNA FII",
-   "patrimonio_liquido": 118331482.6,
+   "fundo": "LAGUNA FII - FII",
+   "patrimonio_liquido": 118274245.64,
    "num_cotas": 60264.0,
-   "vp_cota": 1963.5517
+   "vp_cota": 1962.602
   },
   {
    "cnpj": "43.671.358/0001-59",
@@ -4386,10 +4393,10 @@
   },
   {
    "cnpj": "43.790.197/0001-12",
-   "fundo": "CARTEIRA: FII PLANNER 3570 - NOVO CAMPO FII RL",
-   "patrimonio_liquido": 59794438.55,
+   "fundo": "NOVO CAMPO FII",
+   "patrimonio_liquido": 59765371.4,
    "num_cotas": 52800.0,
-   "vp_cota": 1132.4704
+   "vp_cota": 1131.9199
   },
   {
    "cnpj": "43.862.625/0001-75",
@@ -4688,9 +4695,9 @@
   {
    "cnpj": "45.188.033/0001-45",
    "fundo": "DAYCOVAL RET FII RL",
-   "patrimonio_liquido": 37834971.48,
+   "patrimonio_liquido": 38589553.12,
    "num_cotas": 4000.0,
-   "vp_cota": 9458.7429
+   "vp_cota": 9647.3883
   },
   {
    "cnpj": "45.188.066/0001-95",
@@ -4702,30 +4709,30 @@
   {
    "cnpj": "45.188.099/0001-35",
    "fundo": "TELLUS MULTI FII RL",
-   "patrimonio_liquido": 31738489.29,
+   "patrimonio_liquido": 32786481.87,
    "num_cotas": 3100500.0,
-   "vp_cota": 10.2366
+   "vp_cota": 10.5746
   },
   {
    "cnpj": "45.188.124/0001-80",
    "fundo": "EMPIRICA CRI FII RL",
-   "patrimonio_liquido": 7492823.66,
+   "patrimonio_liquido": 4812719.26,
    "num_cotas": 178925.0,
-   "vp_cota": 41.8769
+   "vp_cota": 26.898
   },
   {
    "cnpj": "45.188.176/0001-57",
    "fundo": "BTGP HEDGE FUND FII",
-   "patrimonio_liquido": 1905142594.23,
+   "patrimonio_liquido": 1926620135.01,
    "num_cotas": 205846940.0,
-   "vp_cota": 9.2551
+   "vp_cota": 9.3595
   },
   {
    "cnpj": "45.188.199/0001-61",
    "fundo": "BRICK 104 FII RL",
-   "patrimonio_liquido": 13295414.09,
+   "patrimonio_liquido": 13205985.21,
    "num_cotas": 15704.0,
-   "vp_cota": 846.626
+   "vp_cota": 840.9313
   },
   {
    "cnpj": "45.254.732/0001-46",
@@ -4765,9 +4772,9 @@
   {
    "cnpj": "46.027.189/0001-07",
    "fundo": "BRC III DESENVOLVIMENTO FII - RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 2485293.5,
+   "patrimonio_liquido": 383371.25,
    "num_cotas": 204897.0,
-   "vp_cota": 12.1295
+   "vp_cota": 1.871
   },
   {
    "cnpj": "46.078.492/0001-39",
@@ -4848,10 +4855,10 @@
   },
   {
    "cnpj": "46.965.606/0001-62",
-   "fundo": "CARTEIRA: FII PLANNER 2412 - PEDRA ALTA FII",
-   "patrimonio_liquido": 19574099.83,
+   "fundo": "PEDRA ALTA FII",
+   "patrimonio_liquido": 19093396.62,
    "num_cotas": 24121.31659313,
-   "vp_cota": 811.4855
+   "vp_cota": 791.557
   },
   {
    "cnpj": "47.085.640/0001-05",
@@ -4884,9 +4891,9 @@
   {
    "cnpj": "47.154.849/0001-83",
    "fundo": "PROPP I FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 215286935.55,
+   "patrimonio_liquido": 216809819.07,
    "num_cotas": 210087.0,
-   "vp_cota": 1024.7513
+   "vp_cota": 1032.0002
   },
   {
    "cnpj": "47.669.336/0001-05",
@@ -4912,16 +4919,16 @@
   {
    "cnpj": "48.373.413/0001-48",
    "fundo": "CIX ITAPURANGA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 305220824.96,
+   "patrimonio_liquido": 312979167.76,
    "num_cotas": 746852.0,
-   "vp_cota": 408.6765
+   "vp_cota": 419.0645
   },
   {
    "cnpj": "48.373.428/0001-06",
    "fundo": "CIX PONTA NEGRA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 68251574.42,
+   "patrimonio_liquido": 69613615.19,
    "num_cotas": 134733.9998,
-   "vp_cota": 506.5653
+   "vp_cota": 516.6744
   },
   {
    "cnpj": "48.389.780/0001-30",
@@ -4932,24 +4939,24 @@
   },
   {
    "cnpj": "48.904.259/0001-93",
-   "fundo": "CARTEIRA: FII PLANNER 3602 - CARFAN FII RESP LIMITADA",
-   "patrimonio_liquido": 3964038.6,
+   "fundo": "CARFAN FII",
+   "patrimonio_liquido": 3956805.83,
    "num_cotas": 15613.0,
-   "vp_cota": 253.8935
+   "vp_cota": 253.4302
   },
   {
    "cnpj": "48.916.699/0001-60",
    "fundo": "CAPITÂNIA OFFICE FII",
-   "patrimonio_liquido": 707025866.85,
-   "num_cotas": 5489284.0,
-   "vp_cota": 128.8011
+   "patrimonio_liquido": 759491107.98,
+   "num_cotas": 6017797.0,
+   "vp_cota": 126.2075
   },
   {
    "cnpj": "48.961.539/0001-33",
    "fundo": "BRYGGEN FII",
-   "patrimonio_liquido": 24639778.54,
+   "patrimonio_liquido": 24810877.15,
    "num_cotas": 236898.0,
-   "vp_cota": 104.0101
+   "vp_cota": 104.7323
   },
   {
    "cnpj": "48.964.604/0001-84",
@@ -4967,24 +4974,24 @@
   },
   {
    "cnpj": "48.978.731/0001-32",
-   "fundo": "CARTEIRA: FII PLANNER 3468 - FRATIX FII RP LM",
-   "patrimonio_liquido": 34552885.07,
+   "fundo": "FRATIX FII",
+   "patrimonio_liquido": 31837473.65,
    "num_cotas": 15684.0,
-   "vp_cota": 2203.0659
+   "vp_cota": 2029.9333
   },
   {
    "cnpj": "48.978.797/0001-22",
-   "fundo": "CARTEIRA: FII PLANNER 3470 - MENESCAL FII RL",
-   "patrimonio_liquido": 23194394.91,
+   "fundo": "MENESCAL FII",
+   "patrimonio_liquido": 23179209.22,
    "num_cotas": 21237.0,
-   "vp_cota": 1092.1691
+   "vp_cota": 1091.454
   },
   {
    "cnpj": "48.978.859/0001-04",
    "fundo": "BRPR CORPORATE FII",
-   "patrimonio_liquido": 1260668061.03,
+   "patrimonio_liquido": 1260731582.41,
    "num_cotas": 11610812.0,
-   "vp_cota": 108.5771
+   "vp_cota": 108.5826
   },
   {
    "cnpj": "48.984.698/0001-53",
@@ -5024,9 +5031,9 @@
   {
    "cnpj": "49.184.940/0001-77",
    "fundo": "V2 RENDA IMOB FII RL",
-   "patrimonio_liquido": 285094596.62,
-   "num_cotas": 33118824.0,
-   "vp_cota": 8.6082
+   "patrimonio_liquido": 255941774.03,
+   "num_cotas": 33118827.0,
+   "vp_cota": 7.728
   },
   {
    "cnpj": "49.318.661/0001-59",
@@ -5044,10 +5051,10 @@
   },
   {
    "cnpj": "49.640.601/0001-58",
-   "fundo": "CARTEIRA: FII PLANNER 4482 - AGILE INVESTE DESENVOLVIMENTO F",
-   "patrimonio_liquido": 22199540.36,
+   "fundo": "AGILE INVESTE DESENVOLVIMENTO FII",
+   "patrimonio_liquido": 22172883.29,
    "num_cotas": 23028.75904,
-   "vp_cota": 963.992
+   "vp_cota": 962.8345
   },
   {
    "cnpj": "49.649.500/0001-48",
@@ -5136,16 +5143,16 @@
   {
    "cnpj": "50.352.284/0001-53",
    "fundo": "PATRIA OPORT FII",
-   "patrimonio_liquido": 238790477.02,
+   "patrimonio_liquido": 239401623.93,
    "num_cotas": 2383522.0,
-   "vp_cota": 100.1839
+   "vp_cota": 100.4403
   },
   {
    "cnpj": "50.375.550/0001-63",
-   "fundo": "CARTEIRA: FII PLANNER 2422 - FII ARANDU AUCTION OPPORTUNITIE",
-   "patrimonio_liquido": 6237855.74,
+   "fundo": "ARANDU AUCTION OPPORTUNITIES FII",
+   "patrimonio_liquido": 6149130.62,
    "num_cotas": 1683103.4131795,
-   "vp_cota": 3.7062
+   "vp_cota": 3.6534
   },
   {
    "cnpj": "50.385.179/0001-10",
@@ -5164,9 +5171,9 @@
   {
    "cnpj": "50.479.122/0001-80",
    "fundo": "BTGP LOGCP FII",
-   "patrimonio_liquido": 1401943375.46,
+   "patrimonio_liquido": 1399125922.74,
    "num_cotas": 135551986.0,
-   "vp_cota": 10.3425
+   "vp_cota": 10.3217
   },
   {
    "cnpj": "50.492.450/0001-17",
@@ -5178,9 +5185,9 @@
   {
    "cnpj": "50.522.058/0001-73",
    "fundo": "SANTA CATARINA FII",
-   "patrimonio_liquido": 88217756.24,
+   "patrimonio_liquido": 88246335.68,
    "num_cotas": 74340.0,
-   "vp_cota": 1186.6795
+   "vp_cota": 1187.064
   },
   {
    "cnpj": "50.555.700/0001-10",
@@ -5220,16 +5227,16 @@
   {
    "cnpj": "50.718.891/0001-94",
    "fundo": "FOF JHSF PRIV FII RL",
-   "patrimonio_liquido": 268196248.97,
+   "patrimonio_liquido": 269127804.22,
    "num_cotas": 1435128.0,
-   "vp_cota": 186.8797
+   "vp_cota": 187.5288
   },
   {
    "cnpj": "50.718.976/0001-72",
    "fundo": "JHSF CAP INST FII RL",
-   "patrimonio_liquido": 232447288.37,
+   "patrimonio_liquido": 231723355.4,
    "num_cotas": 1317717.0,
-   "vp_cota": 176.4015
+   "vp_cota": 175.8521
   },
   {
    "cnpj": "50.750.438/0001-65",
@@ -5290,9 +5297,9 @@
   {
    "cnpj": "51.192.125/0001-00",
    "fundo": "MORE CRED IMOB FII",
-   "patrimonio_liquido": 109296155.61,
+   "patrimonio_liquido": 110626785.56,
    "num_cotas": 10387333.0,
-   "vp_cota": 10.5221
+   "vp_cota": 10.6502
   },
   {
    "cnpj": "51.226.569/0001-00",
@@ -5353,9 +5360,9 @@
   {
    "cnpj": "51.392.366/0001-94",
    "fundo": "CERRO VERDE FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 26366007.76,
+   "patrimonio_liquido": 26337301.13,
    "num_cotas": 33978.46984473,
-   "vp_cota": 775.9622
+   "vp_cota": 775.1173
   },
   {
    "cnpj": "51.407.683/0001-37",
@@ -5451,16 +5458,16 @@
   {
    "cnpj": "51.786.271/0001-55",
    "fundo": "RAIZZ DESENV FII",
-   "patrimonio_liquido": 219400226.69,
+   "patrimonio_liquido": 219338096.72,
    "num_cotas": 173540.0,
-   "vp_cota": 1264.2631
+   "vp_cota": 1263.9051
   },
   {
    "cnpj": "51.802.350/0001-02",
    "fundo": "VBI CRED MULT FII RL",
-   "patrimonio_liquido": 356216446.15,
+   "patrimonio_liquido": 344982432.04,
    "num_cotas": 3492678.0,
-   "vp_cota": 101.9895
+   "vp_cota": 98.773
   },
   {
    "cnpj": "51.817.522/0001-11",
@@ -5486,9 +5493,9 @@
   {
    "cnpj": "51.889.479/0001-08",
    "fundo": "FLORESTA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 227210004.26,
-   "num_cotas": 198816.58563285,
-   "vp_cota": 1142.8121
+   "patrimonio_liquido": 232349404.75,
+   "num_cotas": 198739.31678279,
+   "vp_cota": 1169.1165
   },
   {
    "cnpj": "51.890.054/0001-00",
@@ -5507,9 +5514,9 @@
   {
    "cnpj": "51.991.587/0001-89",
    "fundo": "FII BTW",
-   "patrimonio_liquido": 209926406.89,
-   "num_cotas": 214454.9919,
-   "vp_cota": 978.8833
+   "patrimonio_liquido": 209985809.96,
+   "num_cotas": 215274.3099,
+   "vp_cota": 975.4337
   },
   {
    "cnpj": "51.991.713/0001-03",
@@ -5542,9 +5549,9 @@
   {
    "cnpj": "52.227.760/0001-30",
    "fundo": "SUNO MULT FII RL",
-   "patrimonio_liquido": 1499946103.12,
+   "patrimonio_liquido": 1516691096.58,
    "num_cotas": 158034714.0,
-   "vp_cota": 9.4912
+   "vp_cota": 9.5972
   },
   {
    "cnpj": "52.241.939/0001-41",
@@ -5619,9 +5626,9 @@
   {
    "cnpj": "52.366.833/0001-74",
    "fundo": "CODEMAR FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 120359114.54,
-   "num_cotas": 125637170.563782,
-   "vp_cota": 0.958
+   "patrimonio_liquido": 147878066.18,
+   "num_cotas": 156202631.592819,
+   "vp_cota": 0.9467
   },
   {
    "cnpj": "52.371.756/0001-40",
@@ -5633,9 +5640,9 @@
   {
    "cnpj": "52.446.271/0001-79",
    "fundo": "APEX REALTY FII",
-   "patrimonio_liquido": 8477615.46,
+   "patrimonio_liquido": 8484062.36,
    "num_cotas": 109567.0,
-   "vp_cota": 77.3738
+   "vp_cota": 77.4326
   },
   {
    "cnpj": "52.521.137/0001-95",
@@ -5654,9 +5661,9 @@
   {
    "cnpj": "52.589.406/0001-55",
    "fundo": "D3 TZI DESENVOLVIMENTO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 11211819.65,
+   "patrimonio_liquido": 7047780.81,
    "num_cotas": 40.0,
-   "vp_cota": 280295.4913
+   "vp_cota": 176194.5203
   },
   {
    "cnpj": "52.609.938/0001-07",
@@ -5682,9 +5689,9 @@
   {
    "cnpj": "52.635.194/0001-03",
    "fundo": "INTER DESENVOLVIMENTO FII",
-   "patrimonio_liquido": 49769366.1,
+   "patrimonio_liquido": 49830623.41,
    "num_cotas": 447921.0,
-   "vp_cota": 111.1119
+   "vp_cota": 111.2487
   },
   {
    "cnpj": "52.649.350/0001-87",
@@ -5710,9 +5717,9 @@
   {
    "cnpj": "52.714.934/0001-99",
    "fundo": "VERA CRUZ THREE FII",
-   "patrimonio_liquido": 67515100.57,
+   "patrimonio_liquido": 67395640.06,
    "num_cotas": 715952.0,
-   "vp_cota": 94.3012
+   "vp_cota": 94.1343
   },
   {
    "cnpj": "52.889.976/0001-60",
@@ -5731,9 +5738,9 @@
   {
    "cnpj": "52.904.581/0001-90",
    "fundo": "GESIM SMART FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 14170421.88,
+   "patrimonio_liquido": 14162416.42,
    "num_cotas": 14951.49725393,
-   "vp_cota": 947.7594
+   "vp_cota": 947.224
   },
   {
    "cnpj": "52.966.340/0001-75",
@@ -5794,16 +5801,16 @@
   {
    "cnpj": "53.123.631/0001-64",
    "fundo": "REVERSE INVEST FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 5727051.08,
+   "patrimonio_liquido": 5730204.2,
    "num_cotas": 7250.0,
-   "vp_cota": 789.9381
+   "vp_cota": 790.373
   },
   {
    "cnpj": "53.127.942/0001-00",
    "fundo": "SPGM FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 4466053.09,
-   "num_cotas": 746656.41164103,
-   "vp_cota": 5.9814
+   "patrimonio_liquido": 4180964.13,
+   "num_cotas": 747676.41164103,
+   "vp_cota": 5.5919
   },
   {
    "cnpj": "53.137.434/0001-02",
@@ -5828,10 +5835,10 @@
   },
   {
    "cnpj": "53.190.891/0001-52",
-   "fundo": "CARTEIRA: FII PLANNER 2524 - BOQ1 FIAGRO FII",
-   "patrimonio_liquido": 15344774.98,
+   "fundo": "BOQ1 FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUST",
+   "patrimonio_liquido": 15329379.06,
    "num_cotas": 12681.89071671,
-   "vp_cota": 1209.9753
+   "vp_cota": 1208.7613
   },
   {
    "cnpj": "53.191.611/0001-20",
@@ -5843,9 +5850,9 @@
   {
    "cnpj": "53.193.237/0001-00",
    "fundo": "ARTEMIS FII",
-   "patrimonio_liquido": 97682790.71,
+   "patrimonio_liquido": 100397755.32,
    "num_cotas": 9499643.0,
-   "vp_cota": 10.2828
+   "vp_cota": 10.5686
   },
   {
    "cnpj": "53.211.851/0001-40",
@@ -5856,10 +5863,10 @@
   },
   {
    "cnpj": "53.249.951/0001-65",
-   "fundo": "CARTEIRA: FII PLANNER 2450 - ESPANHOL FII",
-   "patrimonio_liquido": 35630860.6,
+   "fundo": "ESPANHOL FII",
+   "patrimonio_liquido": 36404403.13,
    "num_cotas": 29575.79443786,
-   "vp_cota": 1204.7305
+   "vp_cota": 1230.885
   },
   {
    "cnpj": "53.250.967/0001-98",
@@ -5877,17 +5884,17 @@
   },
   {
    "cnpj": "53.251.715/0001-83",
-   "fundo": "CARTEIRA: FII PLANNER 2477 - SGON FII",
-   "patrimonio_liquido": 35636647.63,
+   "fundo": "SGON FII",
+   "patrimonio_liquido": 36410023.49,
    "num_cotas": 29587.22472246,
-   "vp_cota": 1204.4606
+   "vp_cota": 1230.5995
   },
   {
    "cnpj": "53.251.882/0001-24",
-   "fundo": "CARTEIRA: FII PLANNER 2473 - TCG FII",
-   "patrimonio_liquido": 35417069.36,
+   "fundo": "TCG FII",
+   "patrimonio_liquido": 36195954.2,
    "num_cotas": 29575.79783878,
-   "vp_cota": 1197.5017
+   "vp_cota": 1223.8369
   },
   {
    "cnpj": "53.260.548/0001-37",
@@ -5899,9 +5906,9 @@
   {
    "cnpj": "53.275.496/0001-72",
    "fundo": "TERRA MINAS FII",
-   "patrimonio_liquido": 59591983.99,
-   "num_cotas": 779930.59216588,
-   "vp_cota": 76.4068
+   "patrimonio_liquido": 55886605.19,
+   "num_cotas": 809092.23574393,
+   "vp_cota": 69.0732
   },
   {
    "cnpj": "53.294.563/0001-04",
@@ -5920,16 +5927,16 @@
   {
    "cnpj": "53.309.565/0001-11",
    "fundo": "CROMOSSOMO FII",
-   "patrimonio_liquido": 317373290.84,
+   "patrimonio_liquido": 319382804.07,
    "num_cotas": 309000.0,
-   "vp_cota": 1027.098
+   "vp_cota": 1033.6013
   },
   {
    "cnpj": "53.317.751/0001-00",
    "fundo": "ECOPARQUE BAIRROS INTEGRADOS FII",
-   "patrimonio_liquido": 3986863.86,
-   "num_cotas": 11582.07910981,
-   "vp_cota": 344.227
+   "patrimonio_liquido": 3966957.08,
+   "num_cotas": 11837.28612769,
+   "vp_cota": 335.1239
   },
   {
    "cnpj": "53.322.282/0001-00",
@@ -5955,16 +5962,16 @@
   {
    "cnpj": "53.391.567/0001-00",
    "fundo": "RBR DESENV LOG I FII",
-   "patrimonio_liquido": 717978.95,
+   "patrimonio_liquido": 719721.02,
    "num_cotas": 1924193.0,
-   "vp_cota": 0.3731
+   "vp_cota": 0.374
   },
   {
    "cnpj": "53.391.653/0001-05",
    "fundo": "PATRIA PRIME FII",
-   "patrimonio_liquido": 211334293.36,
+   "patrimonio_liquido": 212750369.54,
    "num_cotas": 1832784.0,
-   "vp_cota": 115.3078
+   "vp_cota": 116.0804
   },
   {
    "cnpj": "53.463.715/0001-47",
@@ -6025,9 +6032,9 @@
   {
    "cnpj": "53.724.231/0001-04",
    "fundo": "JGP DESENV I FII",
-   "patrimonio_liquido": 404768882.19,
-   "num_cotas": 212031.0,
-   "vp_cota": 1909.008
+   "patrimonio_liquido": 412956974.55,
+   "num_cotas": 218558.0,
+   "vp_cota": 1889.4617
   },
   {
    "cnpj": "53.730.029/0001-95",
@@ -6053,9 +6060,9 @@
   {
    "cnpj": "53.866.872/0001-01",
    "fundo": "DAMA FII",
-   "patrimonio_liquido": 37516479.6,
+   "patrimonio_liquido": 36567660.11,
    "num_cotas": 5537031.0,
-   "vp_cota": 6.7756
+   "vp_cota": 6.6042
   },
   {
    "cnpj": "54.010.546/0001-52",
@@ -6066,10 +6073,10 @@
   },
   {
    "cnpj": "54.045.925/0001-88",
-   "fundo": "CARTEIRA: FII PLANNER 2687 - SUNNY FII",
-   "patrimonio_liquido": 14439551.1,
+   "fundo": "SUNNY INVESTIMENTOS FII",
+   "patrimonio_liquido": 14363680.37,
    "num_cotas": 20582.54097193,
-   "vp_cota": 701.5437
+   "vp_cota": 697.8575
   },
   {
    "cnpj": "54.064.962/0001-33",
@@ -6102,9 +6109,9 @@
   {
    "cnpj": "54.134.474/0001-55",
    "fundo": "RAIZZ DESENV II FII",
-   "patrimonio_liquido": 146084726.97,
+   "patrimonio_liquido": 146105510.92,
    "num_cotas": 111541.0,
-   "vp_cota": 1309.6953
+   "vp_cota": 1309.8817
   },
   {
    "cnpj": "54.174.907/0001-04",
@@ -6151,9 +6158,9 @@
   {
    "cnpj": "54.375.187/0001-37",
    "fundo": "BB PREMIUM MALLS FII DE RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 962567407.74,
+   "patrimonio_liquido": 961388294.93,
    "num_cotas": 99120994.0,
-   "vp_cota": 9.711
+   "vp_cota": 9.6991
   },
   {
    "cnpj": "54.386.365/0001-25",
@@ -6200,9 +6207,9 @@
   {
    "cnpj": "54.500.419/0001-31",
    "fundo": "RIVIERA DOURADA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 974669.7,
+   "patrimonio_liquido": 876197.59,
    "num_cotas": 2480.17204906,
-   "vp_cota": 392.9847
+   "vp_cota": 353.281
   },
   {
    "cnpj": "54.505.336/0001-35",
@@ -6221,9 +6228,9 @@
   {
    "cnpj": "54.557.596/0001-54",
    "fundo": "BM FII",
-   "patrimonio_liquido": 63400242.2,
+   "patrimonio_liquido": 64623174.19,
    "num_cotas": 540500.0,
-   "vp_cota": 117.2992
+   "vp_cota": 119.5618
   },
   {
    "cnpj": "54.564.113/0001-49",
@@ -6269,10 +6276,10 @@
   },
   {
    "cnpj": "54.675.539/0001-70",
-   "fundo": "CARTEIRA: FII PLANNER 2392 - FRANCORCHAMPS FII",
-   "patrimonio_liquido": 72124204.55,
+   "fundo": "FRANCORCHAMPS FII",
+   "patrimonio_liquido": 73178333.5,
    "num_cotas": 203095.03570745,
-   "vp_cota": 355.1254
+   "vp_cota": 360.3157
   },
   {
    "cnpj": "54.698.848/0001-65",
@@ -6305,9 +6312,9 @@
   {
    "cnpj": "55.074.554/0001-25",
    "fundo": "SPX RE RPPS FII",
-   "patrimonio_liquido": 71194626.48,
+   "patrimonio_liquido": 70033517.69,
    "num_cotas": 7695358.0,
-   "vp_cota": 9.2516
+   "vp_cota": 9.1007
   },
   {
    "cnpj": "55.089.373/0001-72",
@@ -6368,9 +6375,9 @@
   {
    "cnpj": "55.314.271/0001-03",
    "fundo": "FII BLUEROCK ONE",
-   "patrimonio_liquido": 37541805.04,
+   "patrimonio_liquido": 37849450.15,
    "num_cotas": 58281.0,
-   "vp_cota": 644.1517
+   "vp_cota": 649.4303
   },
   {
    "cnpj": "55.315.760/0001-80",
@@ -6389,9 +6396,9 @@
   {
    "cnpj": "55.431.577/0001-40",
    "fundo": "SPX G MASTER DESEN",
-   "patrimonio_liquido": 133185403.98,
+   "patrimonio_liquido": 131500838.38,
    "num_cotas": 13231800.0,
-   "vp_cota": 10.0656
+   "vp_cota": 9.9382
   },
   {
    "cnpj": "55.435.378/0001-00",
@@ -6403,9 +6410,9 @@
   {
    "cnpj": "55.611.150/0001-23",
    "fundo": "SPX RE PRIV FII",
-   "patrimonio_liquido": 23730406.01,
-   "num_cotas": 2265050.0,
-   "vp_cota": 10.4768
+   "patrimonio_liquido": 23381038.39,
+   "num_cotas": 2259406.0,
+   "vp_cota": 10.3483
   },
   {
    "cnpj": "55.661.358/0001-57",
@@ -6431,9 +6438,9 @@
   {
    "cnpj": "55.768.096/0001-24",
    "fundo": "FII UNIMED INVESTCOOP NACIONAL II",
-   "patrimonio_liquido": 148980677.33,
+   "patrimonio_liquido": 149171785.91,
    "num_cotas": 141957.0,
-   "vp_cota": 1049.4775
+   "vp_cota": 1050.8237
   },
   {
    "cnpj": "55.793.516/0001-22",
@@ -6458,10 +6465,10 @@
   },
   {
    "cnpj": "55.969.466/0001-91",
-   "fundo": "CARTEIRA: 51463 - SUNXITT FII RESP LTDA",
-   "patrimonio_liquido": 84863798.25,
-   "num_cotas": 25363.32214109,
-   "vp_cota": 3345.926
+   "fundo": "SUNXITT FII DE",
+   "patrimonio_liquido": 31850633.45,
+   "num_cotas": 162427.68004512,
+   "vp_cota": 196.0912
   },
   {
    "cnpj": "55.985.251/0001-64",
@@ -6494,23 +6501,23 @@
   {
    "cnpj": "56.008.757/0001-86",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIO XINGU",
-   "patrimonio_liquido": 17848188.71,
+   "patrimonio_liquido": 17815551.73,
    "num_cotas": 19252.00591928,
-   "vp_cota": 927.082
+   "vp_cota": 925.3868
   },
   {
    "cnpj": "56.012.069/0001-90",
    "fundo": "CASAS AAA SP FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 186612826.67,
+   "patrimonio_liquido": 188300315.98,
    "num_cotas": 1629051.3882,
-   "vp_cota": 114.5531
+   "vp_cota": 115.5889
   },
   {
    "cnpj": "56.028.598/0001-81",
-   "fundo": "CARTEIRA: FII PLANNER 3893 - ALEGRIA FII RP LM",
-   "patrimonio_liquido": 19312247.62,
+   "fundo": "ALEGRIA FII DE RESPONSABILIDADE ILIMITADA",
+   "patrimonio_liquido": 18760239.31,
    "num_cotas": 39288.42811701,
-   "vp_cota": 491.5505
+   "vp_cota": 477.5004
   },
   {
    "cnpj": "56.053.824/0001-84",
@@ -6536,9 +6543,9 @@
   {
    "cnpj": "56.174.611/0001-00",
    "fundo": "SHOPPING TOTALBRAS & NEWMALL FII",
-   "patrimonio_liquido": 267595726.36,
-   "num_cotas": 119092.02071512,
-   "vp_cota": 2246.966
+   "patrimonio_liquido": 304364075.88,
+   "num_cotas": 135639.49685811,
+   "vp_cota": 2243.9192
   },
   {
    "cnpj": "56.191.016/0001-83",
@@ -6550,9 +6557,9 @@
   {
    "cnpj": "56.212.023/0001-14",
    "fundo": "RIZA LECCI FII",
-   "patrimonio_liquido": 218982735.42,
-   "num_cotas": 214100.0,
-   "vp_cota": 1022.8059
+   "patrimonio_liquido": 219678167.65,
+   "num_cotas": 212048.0,
+   "vp_cota": 1035.9832
   },
   {
    "cnpj": "56.303.820/0001-07",
@@ -6627,9 +6634,9 @@
   {
    "cnpj": "57.077.139/0001-50",
    "fundo": "SPGM II FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 89500230.86,
-   "num_cotas": 6551038.166,
-   "vp_cota": 13.662
+   "patrimonio_liquido": 89395343.22,
+   "num_cotas": 6555792.053,
+   "vp_cota": 13.6361
   },
   {
    "cnpj": "57.109.161/0001-35",
@@ -6655,9 +6662,9 @@
   {
    "cnpj": "57.170.846/0001-97",
    "fundo": "HSI CRED ESTR FII",
-   "patrimonio_liquido": 80068870.43,
+   "patrimonio_liquido": 80354822.52,
    "num_cotas": 8105120.0,
-   "vp_cota": 9.8788
+   "vp_cota": 9.9141
   },
   {
    "cnpj": "57.216.258/0001-47",
@@ -6732,16 +6739,16 @@
   {
    "cnpj": "57.378.678/0001-20",
    "fundo": "SPX RE BRAD FII",
-   "patrimonio_liquido": 17251195.69,
+   "patrimonio_liquido": 16978165.12,
    "num_cotas": 1939379.0,
-   "vp_cota": 8.8952
+   "vp_cota": 8.7544
   },
   {
    "cnpj": "57.457.407/0001-60",
    "fundo": "MONTE BIANCO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RL",
-   "patrimonio_liquido": 1119704877.45,
-   "num_cotas": 623286.38415972,
-   "vp_cota": 1796.4533
+   "patrimonio_liquido": 1160524295.77,
+   "num_cotas": 634282.55431322,
+   "vp_cota": 1829.6645
   },
   {
    "cnpj": "57.466.934/0001-30",
@@ -6753,23 +6760,23 @@
   {
    "cnpj": "57.469.492/0001-86",
    "fundo": "BTGP RE HF MULT FII",
-   "patrimonio_liquido": 115861313.86,
+   "patrimonio_liquido": 118157624.88,
    "num_cotas": 12085604.0,
-   "vp_cota": 9.5867
+   "vp_cota": 9.7767
   },
   {
    "cnpj": "57.495.006/0001-02",
    "fundo": "BRC IV DESENVOLVIMENTO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 6974754.54,
+   "patrimonio_liquido": 6670700.9,
    "num_cotas": 170740.0,
-   "vp_cota": 40.8501
+   "vp_cota": 39.0694
   },
   {
    "cnpj": "57.519.008/0001-86",
    "fundo": "STARBOARD III FII",
-   "patrimonio_liquido": 29945289.06,
+   "patrimonio_liquido": 29759122.74,
    "num_cotas": 36179.0,
-   "vp_cota": 827.6981
+   "vp_cota": 822.5524
   },
   {
    "cnpj": "57.545.219/0001-93",
@@ -6795,9 +6802,9 @@
   {
    "cnpj": "57.593.613/0001-05",
    "fundo": "RIZA EQUITUS FII",
-   "patrimonio_liquido": 484752463.84,
-   "num_cotas": 3896298.0,
-   "vp_cota": 124.4136
+   "patrimonio_liquido": 484655827.4,
+   "num_cotas": 3896703.0,
+   "vp_cota": 124.3759
   },
   {
    "cnpj": "57.640.413/0001-58",
@@ -6809,9 +6816,9 @@
   {
    "cnpj": "57.682.963/0001-30",
    "fundo": "RBR FLAGSHIP I FII",
-   "patrimonio_liquido": 181901807.15,
-   "num_cotas": 1789110.0,
-   "vp_cota": 101.6717
+   "patrimonio_liquido": 187647053.16,
+   "num_cotas": 1844452.0,
+   "vp_cota": 101.7359
   },
   {
    "cnpj": "57.683.576/0001-18",
@@ -6844,16 +6851,16 @@
   {
    "cnpj": "57.909.000/0001-26",
    "fundo": "VINCI OPORT LOG FII",
-   "patrimonio_liquido": 58322084.05,
-   "num_cotas": 578376.0,
-   "vp_cota": 100.8377
+   "patrimonio_liquido": 59109078.62,
+   "num_cotas": 578751.0,
+   "vp_cota": 102.1321
   },
   {
    "cnpj": "57.927.297/0001-52",
    "fundo": "FII HCO OPPS AERO I",
-   "patrimonio_liquido": 60757440.7,
+   "patrimonio_liquido": 60722624.76,
    "num_cotas": 627261.0,
-   "vp_cota": 96.8615
+   "vp_cota": 96.806
   },
   {
    "cnpj": "57.965.466/0001-49",
@@ -6906,10 +6913,10 @@
   },
   {
    "cnpj": "58.054.129/0001-62",
-   "fundo": "CARTEIRA: FII PLANNER 3478 - LUMINI FII",
-   "patrimonio_liquido": 49980497.74,
+   "fundo": "LUMINI FII",
+   "patrimonio_liquido": 49978565.72,
    "num_cotas": 3672.0,
-   "vp_cota": 13611.2467
+   "vp_cota": 13610.7205
   },
   {
    "cnpj": "58.099.321/0001-75",
@@ -6942,9 +6949,9 @@
   {
    "cnpj": "58.239.657/0001-96",
    "fundo": "JUBARTE BGS LOG FII",
-   "patrimonio_liquido": 1763694.46,
-   "num_cotas": 9488736.0,
-   "vp_cota": 0.1859
+   "patrimonio_liquido": 1734550.36,
+   "num_cotas": 9480083.0,
+   "vp_cota": 0.183
   },
   {
    "cnpj": "58.250.751/0001-46",
@@ -6970,23 +6977,23 @@
   {
    "cnpj": "58.290.688/0001-71",
    "fundo": "SPX RE RENDA I FII",
-   "patrimonio_liquido": 125205507.83,
+   "patrimonio_liquido": 125056121.66,
    "num_cotas": 1273090.0,
-   "vp_cota": 98.3477
+   "vp_cota": 98.2304
   },
   {
    "cnpj": "58.316.418/0001-92",
    "fundo": "BRASOL IMOB S FII",
-   "patrimonio_liquido": 368661092.29,
+   "patrimonio_liquido": 368679180.1,
    "num_cotas": 353525.0,
-   "vp_cota": 1042.8148
+   "vp_cota": 1042.8659
   },
   {
    "cnpj": "58.350.082/0001-84",
    "fundo": "RB DESENV V FII",
-   "patrimonio_liquido": 65832049.18,
+   "patrimonio_liquido": 65826546.46,
    "num_cotas": 69323.0,
-   "vp_cota": 949.6422
+   "vp_cota": 949.5629
   },
   {
    "cnpj": "58.366.499/0001-35",
@@ -6998,9 +7005,9 @@
   {
    "cnpj": "58.372.239/0001-72",
    "fundo": "FII JK1 - CLASSE UNICA",
-   "patrimonio_liquido": 31495410.25,
+   "patrimonio_liquido": 31440273.51,
    "num_cotas": 32493.64033984,
-   "vp_cota": 969.2792
+   "vp_cota": 967.5824
   },
   {
    "cnpj": "58.378.463/0001-71",
@@ -7026,9 +7033,9 @@
   {
    "cnpj": "58.478.291/0001-08",
    "fundo": "ATIVOS DE RENDA MULT OPEN KAPITAL FII",
-   "patrimonio_liquido": 19699981.87,
+   "patrimonio_liquido": 19662557.11,
    "num_cotas": 2100000.0,
-   "vp_cota": 9.3809
+   "vp_cota": 9.3631
   },
   {
    "cnpj": "58.495.684/0001-20",
@@ -7047,9 +7054,9 @@
   {
    "cnpj": "58.501.860/0001-99",
    "fundo": "INTER HEDGE FII",
-   "patrimonio_liquido": 297554782.1,
-   "num_cotas": 29657384.0,
-   "vp_cota": 10.0331
+   "patrimonio_liquido": 294539130.75,
+   "num_cotas": 29553538.0,
+   "vp_cota": 9.9663
   },
   {
    "cnpj": "58.523.596/0001-94",
@@ -7082,44 +7089,44 @@
   {
    "cnpj": "58.561.054/0001-06",
    "fundo": "OXIGENIO FII DE RESPONSABILIDADE LTDA",
-   "patrimonio_liquido": 11886374.59,
+   "patrimonio_liquido": 11897123.29,
    "num_cotas": 222413.0,
-   "vp_cota": 53.4428
+   "vp_cota": 53.4911
   },
   {
    "cnpj": "58.561.237/0001-21",
    "fundo": "OXIGENIO 2 FII DE RESPONSABILIDADE LTDA",
-   "patrimonio_liquido": 47713624.62,
+   "patrimonio_liquido": 58199524.62,
    "num_cotas": 495658.0,
-   "vp_cota": 96.2632
+   "vp_cota": 117.4187
   },
   {
    "cnpj": "58.561.306/0001-05",
    "fundo": "OXIGENIO 3 FII DE RESPONSABILIDADE LTDA",
-   "patrimonio_liquido": 5246357.77,
+   "patrimonio_liquido": 5301104.74,
    "num_cotas": 54893.0,
-   "vp_cota": 95.5743
+   "vp_cota": 96.5716
   },
   {
    "cnpj": "58.561.581/0001-10",
    "fundo": "OXIGENIO 4 FII DE RESPONSABILIDADE LTDA",
-   "patrimonio_liquido": 6252822.51,
+   "patrimonio_liquido": 6308058.95,
    "num_cotas": 58677.0,
-   "vp_cota": 106.5634
+   "vp_cota": 107.5048
   },
   {
    "cnpj": "58.564.382/0001-66",
    "fundo": "OXIGENIO 5 FII DE RESPONSABILIDADE LTDA",
-   "patrimonio_liquido": 10904189.4,
+   "patrimonio_liquido": 11005949.24,
    "num_cotas": 101706.0,
-   "vp_cota": 107.2128
+   "vp_cota": 108.2134
   },
   {
    "cnpj": "58.564.425/0001-03",
    "fundo": "OXIGÊNIO 6 FII DE RESPONSABILIDADE LTDA",
-   "patrimonio_liquido": 11172003.51,
+   "patrimonio_liquido": 11278472.29,
    "num_cotas": 99879.0,
-   "vp_cota": 111.8554
+   "vp_cota": 112.9214
   },
   {
    "cnpj": "58.568.605/0001-63",
@@ -7131,9 +7138,9 @@
   {
    "cnpj": "58.580.017/0001-45",
    "fundo": "FII SPOT ONE",
-   "patrimonio_liquido": 60798432.0,
+   "patrimonio_liquido": 60756862.95,
    "num_cotas": 127311.8057,
-   "vp_cota": 477.5553
+   "vp_cota": 477.2288
   },
   {
    "cnpj": "58.643.797/0001-25",
@@ -7236,9 +7243,9 @@
   {
    "cnpj": "59.337.307/0001-25",
    "fundo": "RIZA ONYX FII",
-   "patrimonio_liquido": 56493086.45,
+   "patrimonio_liquido": 56762315.43,
    "num_cotas": 577656.0,
-   "vp_cota": 97.7971
+   "vp_cota": 98.2632
   },
   {
    "cnpj": "59.436.431/0001-48",
@@ -7257,9 +7264,9 @@
   {
    "cnpj": "59.658.166/0001-42",
    "fundo": "BTG AAA CAJAMAR FII",
-   "patrimonio_liquido": 859345657.4,
+   "patrimonio_liquido": 864336981.97,
    "num_cotas": 79185608.0,
-   "vp_cota": 10.8523
+   "vp_cota": 10.9153
   },
   {
    "cnpj": "59.663.265/0001-12",
@@ -7306,30 +7313,30 @@
   {
    "cnpj": "59.718.930/0001-28",
    "fundo": "SPX FEEDER GALAP FII",
-   "patrimonio_liquido": 25685027.7,
+   "patrimonio_liquido": 25285864.12,
    "num_cotas": 2476689.0,
-   "vp_cota": 10.3707
+   "vp_cota": 10.2095
   },
   {
    "cnpj": "59.890.241/0001-04",
    "fundo": "REAL ESTATE TRANCOSO II FII - CLASSE B",
-   "patrimonio_liquido": 5146113.26,
+   "patrimonio_liquido": 5188753.12,
    "num_cotas": 107992.76068164,
-   "vp_cota": 47.6524
+   "vp_cota": 48.0472
   },
   {
    "cnpj": "59.891.323/0001-65",
    "fundo": "REAL ESTATE TRANCOSO II FII - CLASSE C",
-   "patrimonio_liquido": 1531121.33,
+   "patrimonio_liquido": 1686427.32,
    "num_cotas": 53996.3804082,
-   "vp_cota": 28.356
+   "vp_cota": 31.2322
   },
   {
    "cnpj": "59.891.409/0001-98",
    "fundo": "REAL ESTATE TRANCOSO II FII - CLASSE D",
-   "patrimonio_liquido": 1548834.6,
+   "patrimonio_liquido": 1708082.35,
    "num_cotas": 161989.14102246,
-   "vp_cota": 9.5613
+   "vp_cota": 10.5444
   },
   {
    "cnpj": "59.987.139/0001-13",
@@ -7341,9 +7348,9 @@
   {
    "cnpj": "60.027.987/0001-60",
    "fundo": "BTG CRD IMOB CDI FII",
-   "patrimonio_liquido": 1027833418.1,
+   "patrimonio_liquido": 1029400815.99,
    "num_cotas": 102367354.0,
-   "vp_cota": 10.0406
+   "vp_cota": 10.0559
   },
   {
    "cnpj": "60.077.386/0001-61",
@@ -7369,9 +7376,9 @@
   {
    "cnpj": "60.127.177/0001-85",
    "fundo": "REC ONE FII",
-   "patrimonio_liquido": 56049846.57,
+   "patrimonio_liquido": 57039381.06,
    "num_cotas": 5762063.0,
-   "vp_cota": 9.7274
+   "vp_cota": 9.8991
   },
   {
    "cnpj": "60.176.399/0001-98",
@@ -7390,16 +7397,16 @@
   {
    "cnpj": "60.220.343/0001-93",
    "fundo": "GUIMMAR FUNDO DE INVESTIMENTO IMOBILIÁRI",
-   "patrimonio_liquido": 95442934.9,
-   "num_cotas": 550867.76,
-   "vp_cota": 173.2592
+   "patrimonio_liquido": 106487495.21,
+   "num_cotas": 609244.8761,
+   "vp_cota": 174.786
   },
   {
    "cnpj": "60.329.826/0001-20",
    "fundo": "BTG HOSP RET TOT FII",
-   "patrimonio_liquido": 400994846.9,
+   "patrimonio_liquido": 393629990.13,
    "num_cotas": 33675336.0,
-   "vp_cota": 11.9077
+   "vp_cota": 11.689
   },
   {
    "cnpj": "60.355.424/0001-09",
@@ -7488,9 +7495,9 @@
   {
    "cnpj": "60.801.196/0001-45",
    "fundo": "RCRI FII",
-   "patrimonio_liquido": 40085188.62,
+   "patrimonio_liquido": 40198519.68,
    "num_cotas": 422144.0,
-   "vp_cota": 94.9562
+   "vp_cota": 95.2247
   },
   {
    "cnpj": "60.868.732/0001-20",
@@ -7502,16 +7509,16 @@
   {
    "cnpj": "60.871.972/0001-83",
    "fundo": "CENTRAL RE HY FII",
-   "patrimonio_liquido": 170040409.79,
-   "num_cotas": 137348.0,
-   "vp_cota": 1238.0261
+   "patrimonio_liquido": 165509405.96,
+   "num_cotas": 131943.0,
+   "vp_cota": 1254.4008
   },
   {
    "cnpj": "60.922.008/0001-37",
    "fundo": "PRIME LOGISTICA FII",
-   "patrimonio_liquido": 1094696983.05,
-   "num_cotas": 99262591.0,
-   "vp_cota": 11.0283
+   "patrimonio_liquido": 1106645911.19,
+   "num_cotas": 99127991.0,
+   "vp_cota": 11.1638
   },
   {
    "cnpj": "60.958.603/0001-22",
@@ -7551,9 +7558,9 @@
   {
    "cnpj": "61.112.477/0001-53",
    "fundo": "PROPP II FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 399073686.71,
+   "patrimonio_liquido": 399799072.38,
    "num_cotas": 171520.0,
-   "vp_cota": 2326.6889
+   "vp_cota": 2330.9181
   },
   {
    "cnpj": "61.232.706/0001-73",
@@ -7593,9 +7600,9 @@
   {
    "cnpj": "61.250.889/0001-50",
    "fundo": "BR ENERGIA FII",
-   "patrimonio_liquido": 399209208.75,
+   "patrimonio_liquido": 399709208.75,
    "num_cotas": 550337.0,
-   "vp_cota": 725.3905
+   "vp_cota": 726.299
   },
   {
    "cnpj": "61.271.000/0001-10",
@@ -7614,9 +7621,9 @@
   {
    "cnpj": "61.272.325/0001-18",
    "fundo": "INTER OPORTUNIDADE COTA SUB",
-   "patrimonio_liquido": 299715944.56,
+   "patrimonio_liquido": 297601058.26,
    "num_cotas": 2800000.0,
-   "vp_cota": 107.0414
+   "vp_cota": 106.2861
   },
   {
    "cnpj": "61.293.720/0001-87",
@@ -7628,16 +7635,16 @@
   {
    "cnpj": "61.305.758/0001-22",
    "fundo": "KINEA GUARARA FII",
-   "patrimonio_liquido": 26163461.64,
+   "patrimonio_liquido": 26092793.81,
    "num_cotas": 2764682.0,
-   "vp_cota": 9.4635
+   "vp_cota": 9.4379
   },
   {
    "cnpj": "61.305.996/0001-38",
    "fundo": "KINEA GUARARA JD FII",
-   "patrimonio_liquido": 29210237.01,
+   "patrimonio_liquido": 29152287.69,
    "num_cotas": 2935609.0,
-   "vp_cota": 9.9503
+   "vp_cota": 9.9306
   },
   {
    "cnpj": "61.424.730/0001-04",
@@ -7656,9 +7663,9 @@
   {
    "cnpj": "61.455.116/0001-00",
    "fundo": "IMMOB VI DESENVOLVIMENTO FII",
-   "patrimonio_liquido": 330765194.87,
+   "patrimonio_liquido": 330674790.96,
    "num_cotas": 16000.0,
-   "vp_cota": 20672.8247
+   "vp_cota": 20667.1744
   },
   {
    "cnpj": "61.458.257/0001-86",
@@ -7704,10 +7711,10 @@
   },
   {
    "cnpj": "61.537.964/0001-68",
-   "fundo": "CARTEIRA: FII PLANNER 4529 - LOHTSE FII",
-   "patrimonio_liquido": 57115994.13,
+   "fundo": "LOHTSE FII",
+   "patrimonio_liquido": 57128151.47,
    "num_cotas": 26113.94008627,
-   "vp_cota": 2187.1841
+   "vp_cota": 2187.6496
   },
   {
    "cnpj": "61.594.920/0001-70",
@@ -7733,9 +7740,9 @@
   {
    "cnpj": "61.761.762/0001-03",
    "fundo": "APIUNA FUNDO DE INVESTIMENTO IMOBILIÁRIO.",
-   "patrimonio_liquido": 247799288.71,
-   "num_cotas": 219966584.985374,
-   "vp_cota": 1.1265
+   "patrimonio_liquido": 252130413.7,
+   "num_cotas": 223847774.444904,
+   "vp_cota": 1.1263
   },
   {
    "cnpj": "61.762.309/0001-03",
@@ -7761,9 +7768,9 @@
   {
    "cnpj": "61.793.651/0001-70",
    "fundo": "INVITATO RE CI FII",
-   "patrimonio_liquido": 238916138.68,
+   "patrimonio_liquido": 238356219.14,
    "num_cotas": 2295275.0,
-   "vp_cota": 104.0904
+   "vp_cota": 103.8465
   },
   {
    "cnpj": "61.796.062/0001-46",
@@ -7775,9 +7782,9 @@
   {
    "cnpj": "61.816.615/0001-85",
    "fundo": "LB REALTY DSV II FII",
-   "patrimonio_liquido": 8176441.7,
+   "patrimonio_liquido": 8151658.26,
    "num_cotas": 81990.0,
-   "vp_cota": 99.7249
+   "vp_cota": 99.4226
   },
   {
    "cnpj": "61.820.010/0001-68",
@@ -7908,9 +7915,9 @@
   {
    "cnpj": "62.173.916/0001-09",
    "fundo": "LOTUS TOWER FII",
-   "patrimonio_liquido": 438140478.5,
+   "patrimonio_liquido": 382978971.97,
    "num_cotas": 380990.0,
-   "vp_cota": 1150.0052
+   "vp_cota": 1005.2205
   },
   {
    "cnpj": "62.203.816/0001-70",
@@ -7971,9 +7978,9 @@
   {
    "cnpj": "62.305.611/0001-03",
    "fundo": "RIZA TRAKTOS FII",
-   "patrimonio_liquido": 190320930.45,
+   "patrimonio_liquido": 189725930.27,
    "num_cotas": 1883652.0,
-   "vp_cota": 101.0383
+   "vp_cota": 100.7224
   },
   {
    "cnpj": "62.308.074/0001-47",
@@ -8020,9 +8027,9 @@
   {
    "cnpj": "62.452.316/0001-71",
    "fundo": "BOCOM BBM RESIDENCIAL FII",
-   "patrimonio_liquido": 39672203.78,
+   "patrimonio_liquido": 40622139.8,
    "num_cotas": 353779.6771095,
-   "vp_cota": 112.1382
+   "vp_cota": 114.8233
   },
   {
    "cnpj": "62.455.533/0001-15",
@@ -8034,9 +8041,9 @@
   {
    "cnpj": "62.502.267/0001-34",
    "fundo": "LOG DOMINIUM FII RL",
-   "patrimonio_liquido": 1108719.4,
+   "patrimonio_liquido": 1173846.0,
    "num_cotas": 379620.0,
-   "vp_cota": 2.9206
+   "vp_cota": 3.0922
   },
   {
    "cnpj": "62.526.654/0001-00",
@@ -8069,9 +8076,9 @@
   {
    "cnpj": "62.572.288/0001-26",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO MARIAH",
-   "patrimonio_liquido": 59919618.83,
-   "num_cotas": 200.0,
-   "vp_cota": 299598.0942
+   "patrimonio_liquido": 59997968.19,
+   "num_cotas": 200.33378694,
+   "vp_cota": 299490.0117
   },
   {
    "cnpj": "62.603.652/0001-78",
@@ -8118,9 +8125,9 @@
   {
    "cnpj": "62.754.323/0001-28",
    "fundo": "SIGA SPECIAL SITUATIONS FUNDO DE INVEST IMOB- S3FII",
-   "patrimonio_liquido": 13177927.23,
-   "num_cotas": 444870.83961927,
-   "vp_cota": 29.6219
+   "patrimonio_liquido": 13420852.03,
+   "num_cotas": 454313.06905112,
+   "vp_cota": 29.541
   },
   {
    "cnpj": "62.805.438/0001-02",
@@ -8132,9 +8139,9 @@
   {
    "cnpj": "62.808.826/0001-39",
    "fundo": "BRM MCASA MVIDA FII",
-   "patrimonio_liquido": 24678535.95,
+   "patrimonio_liquido": 24506051.09,
    "num_cotas": 285590.0,
-   "vp_cota": 86.4125
+   "vp_cota": 85.8085
   },
   {
    "cnpj": "62.811.491/0001-08",
@@ -8237,16 +8244,16 @@
   {
    "cnpj": "63.009.499/0001-18",
    "fundo": "TIVIO OPPORTUNITIES IPCA FII",
-   "patrimonio_liquido": 313501096.91,
+   "patrimonio_liquido": 315671896.86,
    "num_cotas": 3000000.0,
-   "vp_cota": 104.5004
+   "vp_cota": 105.224
   },
   {
    "cnpj": "63.032.672/0001-07",
    "fundo": "J SAFRA FII RL",
-   "patrimonio_liquido": 148675456.62,
+   "patrimonio_liquido": 149819982.78,
    "num_cotas": 1427983.0,
-   "vp_cota": 104.1157
+   "vp_cota": 104.9172
   },
   {
    "cnpj": "63.034.061/0001-90",
@@ -8279,9 +8286,9 @@
   {
    "cnpj": "63.105.082/0001-59",
    "fundo": "BTS SERENA CLASSE",
-   "patrimonio_liquido": 22340615.57,
+   "patrimonio_liquido": 22300100.45,
    "num_cotas": 236126.4039,
-   "vp_cota": 94.6129
+   "vp_cota": 94.4414
   },
   {
    "cnpj": "63.134.454/0001-75",
@@ -8293,9 +8300,9 @@
   {
    "cnpj": "63.168.672/0001-20",
    "fundo": "TZI ÁGATA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": -15123371.99,
+   "patrimonio_liquido": -5822797.45,
    "num_cotas": 30.0,
-   "vp_cota": -504112.3997
+   "vp_cota": -194093.2483
   },
   {
    "cnpj": "63.186.685/0001-22",
@@ -8341,10 +8348,10 @@
   },
   {
    "cnpj": "63.279.539/0001-41",
-   "fundo": "CARTEIRA: FII PLANNER 4082 - EQR RETROFIT FII",
-   "patrimonio_liquido": -308539.79,
+   "fundo": "EQR RETROFIT FII",
+   "patrimonio_liquido": -418213.56,
    "num_cotas": 3122.83073845,
-   "vp_cota": -98.8013
+   "vp_cota": -133.9213
   },
   {
    "cnpj": "63.286.011/0001-08",
@@ -8405,9 +8412,9 @@
   {
    "cnpj": "63.420.458/0001-10",
    "fundo": "TIVIO OPPORTUNITIES MASTER FII",
-   "patrimonio_liquido": 338776446.34,
+   "patrimonio_liquido": 344914292.95,
    "num_cotas": 4000000.0,
-   "vp_cota": 84.6941
+   "vp_cota": 86.2286
   },
   {
    "cnpj": "63.429.256/0001-39",
@@ -8419,9 +8426,9 @@
   {
    "cnpj": "63.441.263/0001-56",
    "fundo": "MANATI FII",
-   "patrimonio_liquido": 250828774.12,
+   "patrimonio_liquido": 250004926.4,
    "num_cotas": 2480106.0,
-   "vp_cota": 101.1363
+   "vp_cota": 100.8041
   },
   {
    "cnpj": "63.459.843/0001-70",
@@ -8433,9 +8440,9 @@
   {
    "cnpj": "63.460.267/0001-81",
    "fundo": "NAMOR FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 8032238.48,
+   "patrimonio_liquido": 8003519.15,
    "num_cotas": 8377.0847,
-   "vp_cota": 958.8346
+   "vp_cota": 955.4063
   },
   {
    "cnpj": "63.461.382/0001-70",
@@ -8475,9 +8482,9 @@
   {
    "cnpj": "63.573.987/0001-53",
    "fundo": "OCCASIO FII RL",
-   "patrimonio_liquido": 84275932.01,
-   "num_cotas": 99642.0,
-   "vp_cota": 845.7872
+   "patrimonio_liquido": 84344136.48,
+   "num_cotas": 97484.0,
+   "vp_cota": 865.21
   },
   {
    "cnpj": "63.574.240/0001-10",
@@ -8587,9 +8594,9 @@
   {
    "cnpj": "63.757.906/0001-75",
    "fundo": "RIZA CORP FII RL",
-   "patrimonio_liquido": 85636424.02,
+   "patrimonio_liquido": 85477422.22,
    "num_cotas": 66604.0,
-   "vp_cota": 1285.755
+   "vp_cota": 1283.3677
   },
   {
    "cnpj": "63.759.978/0001-51",
@@ -8608,9 +8615,9 @@
   {
    "cnpj": "63.787.107/0001-41",
    "fundo": "DEFAT FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 138179988.49,
-   "num_cotas": 43452.55864523,
-   "vp_cota": 3180.0196
+   "patrimonio_liquido": 144461585.82,
+   "num_cotas": 43616.78312495,
+   "vp_cota": 3312.0642
   },
   {
    "cnpj": "63.787.222/0001-16",
@@ -8629,16 +8636,16 @@
   {
    "cnpj": "63.787.833/0001-64",
    "fundo": "OXIGÊNIO DEVELOPEMENT I FII DE RESPONSABILIDADE LTDA",
-   "patrimonio_liquido": 9526628.71,
-   "num_cotas": 91830.0,
-   "vp_cota": 103.742
+   "patrimonio_liquido": 9921544.55,
+   "num_cotas": 95940.0,
+   "vp_cota": 103.4141
   },
   {
    "cnpj": "63.791.163/0001-50",
    "fundo": "ALL BRAS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 217925445.34,
-   "num_cotas": 145222.74306607,
-   "vp_cota": 1500.6289
+   "patrimonio_liquido": 258008147.61,
+   "num_cotas": 164742.93157756,
+   "vp_cota": 1566.1258
   },
   {
    "cnpj": "63.801.471/0001-19",
@@ -8685,23 +8692,23 @@
   {
    "cnpj": "63.852.839/0001-78",
    "fundo": "MGT FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "patrimonio_liquido": 27492705.66,
+   "patrimonio_liquido": 28684210.21,
    "num_cotas": 9916.66700003,
-   "vp_cota": 2772.3736
+   "vp_cota": 2892.5253
   },
   {
    "cnpj": "63.879.307/0001-24",
-   "fundo": "CARTEIRA: FII PLANNER 3472 - MASSARO FII RP LM",
-   "patrimonio_liquido": 5483856.34,
+   "fundo": "MASSARO FII",
+   "patrimonio_liquido": 5475593.59,
    "num_cotas": 4884.0,
-   "vp_cota": 1122.8207
+   "vp_cota": 1121.1289
   },
   {
    "cnpj": "63.879.740/0001-60",
-   "fundo": "CARTEIRA: FII PLANNER 3474 - ZAMOR FII RP LM",
-   "patrimonio_liquido": 141642583.55,
+   "fundo": "ZAMOR FII",
+   "patrimonio_liquido": 141576874.92,
    "num_cotas": 136716.0,
-   "vp_cota": 1036.0352
+   "vp_cota": 1035.5545
   },
   {
    "cnpj": "63.918.369/0001-06",
@@ -8734,9 +8741,9 @@
   {
    "cnpj": "63.952.812/0001-57",
    "fundo": "VENUS 11 FUNDO DE INVESTIMENTO EM COTAS",
-   "patrimonio_liquido": 106572469.71,
+   "patrimonio_liquido": 107695837.22,
    "num_cotas": 971165.0,
-   "vp_cota": 109.7367
+   "vp_cota": 110.8934
   },
   {
    "cnpj": "63.952.986/0001-10",
@@ -8811,9 +8818,9 @@
   {
    "cnpj": "64.083.111/0001-91",
    "fundo": "HEDGE FUND LORE FII",
-   "patrimonio_liquido": 9192962.99,
+   "patrimonio_liquido": 8725968.61,
    "num_cotas": 1218782.0,
-   "vp_cota": 7.5427
+   "vp_cota": 7.1596
   },
   {
    "cnpj": "64.089.566/0001-14",
@@ -8839,23 +8846,23 @@
   {
    "cnpj": "64.144.327/0001-10",
    "fundo": "TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 19159255.59,
+   "patrimonio_liquido": 9183861.41,
    "num_cotas": 7315.57551625,
-   "vp_cota": 2618.9676
+   "vp_cota": 1255.3847
   },
   {
    "cnpj": "64.145.714/0001-70",
    "fundo": "TIERS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 56702380.21,
-   "num_cotas": 24910.04754885,
-   "vp_cota": 2276.2855
+   "patrimonio_liquido": 49242934.6,
+   "num_cotas": 25395.32025226,
+   "vp_cota": 1939.0555
   },
   {
    "cnpj": "64.145.927/0001-00",
    "fundo": "CENTRO LOG RIO C FII",
-   "patrimonio_liquido": 83256322.82,
+   "patrimonio_liquido": 83284799.89,
    "num_cotas": 8185324.0,
-   "vp_cota": 10.1714
+   "vp_cota": 10.1749
   },
   {
    "cnpj": "64.156.203/0001-54",
@@ -8867,9 +8874,9 @@
   {
    "cnpj": "64.280.202/0001-17",
    "fundo": "COTINGUIBA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RL",
-   "patrimonio_liquido": 84959961.42,
+   "patrimonio_liquido": 84905556.82,
    "num_cotas": 780200.0,
-   "vp_cota": 108.8951
+   "vp_cota": 108.8254
   },
   {
    "cnpj": "64.357.284/0001-50",
@@ -8909,23 +8916,23 @@
   {
    "cnpj": "64.634.907/0001-95",
    "fundo": "RIZA FORTIX PRE FII",
-   "patrimonio_liquido": 389304345.37,
+   "patrimonio_liquido": 393738817.96,
    "num_cotas": 3800000.0,
-   "vp_cota": 102.4485
+   "vp_cota": 103.6155
   },
   {
    "cnpj": "64.635.947/0001-51",
    "fundo": "RIZA FORTIX PR FII F",
-   "patrimonio_liquido": 420111594.94,
-   "num_cotas": 3999530.0,
-   "vp_cota": 105.0402
+   "patrimonio_liquido": 421676144.74,
+   "num_cotas": 3999250.0,
+   "vp_cota": 105.4388
   },
   {
    "cnpj": "64.636.299/0001-58",
-   "fundo": "CARTEIRA: FII PLANNER 2371 - S2 SMARTSAVE REAL ESTATE FII",
-   "patrimonio_liquido": 40378850.64,
+   "fundo": "S2 SMARTSAVE REAL ESTATE FII",
+   "patrimonio_liquido": 40314997.65,
    "num_cotas": 40740.0,
-   "vp_cota": 991.1353
+   "vp_cota": 989.5679
   },
   {
    "cnpj": "64.722.519/0001-66",
@@ -8965,9 +8972,9 @@
   {
    "cnpj": "64.851.907/0001-47",
    "fundo": "GRPLRG FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 5089459.75,
+   "patrimonio_liquido": 5072457.48,
    "num_cotas": 50035.4196828,
-   "vp_cota": 101.7171
+   "vp_cota": 101.3773
   },
   {
    "cnpj": "64.889.548/0001-17",
@@ -9035,9 +9042,9 @@
   {
    "cnpj": "65.261.977/0001-08",
    "fundo": "LCP RENDA PRE FII",
-   "patrimonio_liquido": 184782273.28,
-   "num_cotas": 18438396.0,
-   "vp_cota": 10.0216
+   "patrimonio_liquido": 186908609.47,
+   "num_cotas": 18333219.0,
+   "vp_cota": 10.1951
   },
   {
    "cnpj": "65.275.189/0001-70",
@@ -9063,30 +9070,30 @@
   {
    "cnpj": "65.331.709/0001-15",
    "fundo": "BTG PRIME HOSP FII",
-   "patrimonio_liquido": 650113258.58,
+   "patrimonio_liquido": 650209124.34,
    "num_cotas": 62787666.0,
-   "vp_cota": 10.3542
+   "vp_cota": 10.3557
   },
   {
    "cnpj": "65.427.709/0001-13",
    "fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO AURUM TERRA RL",
-   "patrimonio_liquido": 24958333.3,
+   "patrimonio_liquido": 25168169.5,
    "num_cotas": 205000.0,
-   "vp_cota": 121.748
+   "vp_cota": 122.7716
   },
   {
    "cnpj": "65.456.922/0001-53",
    "fundo": "SOROCABA FII RL",
-   "patrimonio_liquido": 20496749.75,
+   "patrimonio_liquido": 20543044.97,
    "num_cotas": 200000.0,
-   "vp_cota": 102.4837
+   "vp_cota": 102.7152
   },
   {
    "cnpj": "65.511.886/0001-83",
    "fundo": "MAUA CRED180 FII",
-   "patrimonio_liquido": 120118605.27,
+   "patrimonio_liquido": 121456419.89,
    "num_cotas": 1108519.0,
-   "vp_cota": 108.3595
+   "vp_cota": 109.5664
   },
   {
    "cnpj": "65.600.446/0001-00",
@@ -9098,9 +9105,9 @@
   {
    "cnpj": "65.629.469/0001-30",
    "fundo": "ARTON CAPIT FOF FII",
-   "patrimonio_liquido": 91808524.96,
+   "patrimonio_liquido": 97239593.27,
    "num_cotas": 10001800.0,
-   "vp_cota": 9.1792
+   "vp_cota": 9.7222
   },
   {
    "cnpj": "65.654.231/0001-64",
@@ -9112,9 +9119,9 @@
   {
    "cnpj": "65.676.386/0001-00",
    "fundo": "PARATY FUNDO DE INVESTIMENTO IMOBILIARIO - RESP LIMITADA",
-   "patrimonio_liquido": 12689719.26,
+   "patrimonio_liquido": 12671160.23,
    "num_cotas": 1025000.0,
-   "vp_cota": 12.3802
+   "vp_cota": 12.3621
   },
   {
    "cnpj": "65.680.221/0001-01",
@@ -9133,16 +9140,16 @@
   {
    "cnpj": "65.787.500/0001-60",
    "fundo": "RBR RENDA FIXA FII",
-   "patrimonio_liquido": 157484293.66,
+   "patrimonio_liquido": 157360593.06,
    "num_cotas": 1548017.0,
-   "vp_cota": 101.7329
+   "vp_cota": 101.653
   },
   {
    "cnpj": "65.788.132/0001-75",
-   "fundo": "CARTEIRA: FII PLANNER 3448 - CLEAR FII",
-   "patrimonio_liquido": 431855691.78,
+   "fundo": "CLEAR FII",
+   "patrimonio_liquido": 433037972.85,
    "num_cotas": 431567100.0,
-   "vp_cota": 1.0007
+   "vp_cota": 1.0034
   },
   {
    "cnpj": "65.793.850/0001-30",
@@ -9154,16 +9161,16 @@
   {
    "cnpj": "65.794.271/0001-01",
    "fundo": "CVPAR BC FII",
-   "patrimonio_liquido": 83365516.86,
+   "patrimonio_liquido": 83568847.03,
    "num_cotas": 81647.0,
-   "vp_cota": 1021.0481
+   "vp_cota": 1023.5385
   },
   {
    "cnpj": "65.794.655/0001-24",
    "fundo": "OLIVIA FII",
-   "patrimonio_liquido": 54466916.39,
+   "patrimonio_liquido": 55449868.02,
    "num_cotas": 17628.80282,
-   "vp_cota": 3089.6549
+   "vp_cota": 3145.4131
   },
   {
    "cnpj": "65.837.970/0001-91",
@@ -9196,9 +9203,9 @@
   {
    "cnpj": "65.920.467/0001-03",
    "fundo": "SPX RENDA II FII",
-   "patrimonio_liquido": 270657071.72,
+   "patrimonio_liquido": 273120342.38,
    "num_cotas": 2716956.0,
-   "vp_cota": 99.6178
+   "vp_cota": 100.5244
   },
   {
    "cnpj": "65.923.811/0001-00",
@@ -9210,9 +9217,9 @@
   {
    "cnpj": "65.974.097/0001-89",
    "fundo": "OXIGÊNIO DEVELOPEMENT II FII DE RESPONSABILIDADE LTDA",
-   "patrimonio_liquido": 15841821.78,
+   "patrimonio_liquido": 15693609.92,
    "num_cotas": 163200.0,
-   "vp_cota": 97.07
+   "vp_cota": 96.1618
   },
   {
    "cnpj": "66.038.922/0001-04",
@@ -9266,9 +9273,9 @@
   {
    "cnpj": "66.234.807/0001-05",
    "fundo": "IMPERIUM II - FII RESP ILIMITADA",
-   "patrimonio_liquido": 32893144.3,
+   "patrimonio_liquido": 32823254.34,
    "num_cotas": 33000.0,
-   "vp_cota": 996.7619
+   "vp_cota": 994.6441
   },
   {
    "cnpj": "66.285.471/0001-00",
@@ -9279,10 +9286,10 @@
   },
   {
    "cnpj": "66.286.953/0001-76",
-   "fundo": "CARTEIRA: FII PLANNER 3739 - GERIR FII RL",
-   "patrimonio_liquido": 4261984.27,
+   "fundo": "GERIR FII",
+   "patrimonio_liquido": 4243635.55,
    "num_cotas": 4315000.0,
-   "vp_cota": 0.9877
+   "vp_cota": 0.9835
   },
   {
    "cnpj": "66.287.781/0001-55",
@@ -9301,16 +9308,16 @@
   {
    "cnpj": "66.298.955/0001-85",
    "fundo": "SPX RENDA III FII",
-   "patrimonio_liquido": 244158988.92,
+   "patrimonio_liquido": 244065249.0,
    "num_cotas": 2427628.0,
-   "vp_cota": 100.5751
+   "vp_cota": 100.5365
   },
   {
    "cnpj": "66.334.070/0001-94",
    "fundo": "FARIA LIMA PLAZA FII",
-   "patrimonio_liquido": 225519295.44,
+   "patrimonio_liquido": 227173475.2,
    "num_cotas": 217770.0,
-   "vp_cota": 1035.5848
+   "vp_cota": 1043.1808
   },
   {
    "cnpj": "66.362.379/0001-98",
@@ -9329,16 +9336,16 @@
   {
    "cnpj": "66.425.993/0001-51",
    "fundo": "VALORA CRI180 FII",
-   "patrimonio_liquido": 85693413.26,
+   "patrimonio_liquido": 86584174.39,
    "num_cotas": 822745.0,
-   "vp_cota": 104.1555
+   "vp_cota": 105.2382
   },
   {
    "cnpj": "66.579.728/0001-28",
    "fundo": "PMSS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 19511338.99,
+   "patrimonio_liquido": 20541692.68,
    "num_cotas": 8292.12131384,
-   "vp_cota": 2352.9973
+   "vp_cota": 2477.2542
   },
   {
    "cnpj": "66.629.246/0001-35",
@@ -9378,37 +9385,37 @@
   {
    "cnpj": "66.743.243/0001-28",
    "fundo": "CAP ARTON JP FII",
-   "patrimonio_liquido": 65630913.22,
+   "patrimonio_liquido": 65570111.53,
    "num_cotas": 688230.0,
-   "vp_cota": 95.3619
+   "vp_cota": 95.2735
   },
   {
    "cnpj": "66.755.248/0001-70",
    "fundo": "LIVRAMENTO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 10105445.99,
+   "patrimonio_liquido": 10165665.97,
    "num_cotas": 9950.0,
-   "vp_cota": 1015.6227
+   "vp_cota": 1021.675
   },
   {
    "cnpj": "66.765.117/0001-74",
    "fundo": "PILARES FUNDO DE INVESTIMENTOS IMOBILIÁRIO",
-   "patrimonio_liquido": 10266735.83,
+   "patrimonio_liquido": 10238449.54,
    "num_cotas": 60000.0,
-   "vp_cota": 171.1123
+   "vp_cota": 170.6408
   },
   {
    "cnpj": "66.768.655/0001-12",
    "fundo": "RBR FS2 FII",
-   "patrimonio_liquido": 3920000.0,
-   "num_cotas": 39200.0,
-   "vp_cota": 100.0
+   "patrimonio_liquido": 24249411.82,
+   "num_cotas": 238752.0,
+   "vp_cota": 101.5674
   },
   {
    "cnpj": "66.794.896/0001-36",
    "fundo": "IRIDIUM GD IVI FII",
-   "patrimonio_liquido": 64163789.53,
+   "patrimonio_liquido": 64200595.47,
    "num_cotas": 6331198.0,
-   "vp_cota": 10.1345
+   "vp_cota": 10.1404
   },
   {
    "cnpj": "66.813.698/0001-72",
@@ -9462,9 +9469,9 @@
   {
    "cnpj": "66.868.478/0001-46",
    "fundo": "RIO BRAVO FII RL",
-   "patrimonio_liquido": 305461355.75,
+   "patrimonio_liquido": 303911341.51,
    "num_cotas": 3039418.0,
-   "vp_cota": 100.4999
+   "vp_cota": 99.99
   },
   {
    "cnpj": "66.873.762/0001-00",
@@ -9476,37 +9483,37 @@
   {
    "cnpj": "66.959.502/0001-52",
    "fundo": "CTA III FII RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 45553462.41,
+   "patrimonio_liquido": 45872263.39,
    "num_cotas": 491462.8564,
-   "vp_cota": 92.6895
+   "vp_cota": 93.3382
   },
   {
    "cnpj": "66.961.207/0001-30",
    "fundo": "CTA II FII RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 2698004.26,
-   "num_cotas": 27000.0,
-   "vp_cota": 99.9261
+   "patrimonio_liquido": 26126814.82,
+   "num_cotas": 259500.0,
+   "vp_cota": 100.6814
   },
   {
    "cnpj": "66.961.964/0001-04",
    "fundo": "SNIPER C FII RESPONSABILIDADE LIMITADA",
-   "patrimonio_liquido": 56955575.29,
+   "patrimonio_liquido": 52266964.99,
    "num_cotas": 580000.0,
-   "vp_cota": 98.1993
+   "vp_cota": 90.1155
   },
   {
    "cnpj": "66.965.056/0001-99",
    "fundo": "BTSP III CLASSE",
-   "patrimonio_liquido": 109761919.42,
-   "num_cotas": 1118955.5012,
-   "vp_cota": 98.0932
+   "patrimonio_liquido": 143979289.08,
+   "num_cotas": 1475648.8782,
+   "vp_cota": 97.5702
   },
   {
    "cnpj": "66.974.704/0001-73",
    "fundo": "INVISTA BP FII",
-   "patrimonio_liquido": 751379005.7,
+   "patrimonio_liquido": 722267742.84,
    "num_cotas": 91796362.0,
-   "vp_cota": 8.1853
+   "vp_cota": 7.8682
   },
   {
    "cnpj": "66.987.515/0001-35",
@@ -9518,16 +9525,16 @@
   {
    "cnpj": "66.992.565/0001-00",
    "fundo": "BTG R METRO FII",
-   "patrimonio_liquido": 312968231.66,
-   "num_cotas": 31067129.0,
-   "vp_cota": 10.0739
+   "patrimonio_liquido": 314816912.57,
+   "num_cotas": 31051104.0,
+   "vp_cota": 10.1387
   },
   {
    "cnpj": "67.001.147/0001-77",
    "fundo": "FII ARIE IDEES",
-   "patrimonio_liquido": 26092711.5,
+   "patrimonio_liquido": 26071607.72,
    "num_cotas": 26500.0,
-   "vp_cota": 984.6306
+   "vp_cota": 983.8343
   },
   {
    "cnpj": "67.016.721/0001-60",
@@ -9539,9 +9546,9 @@
   {
    "cnpj": "67.045.944/0001-56",
    "fundo": "CIX MCMV FEEDER FII",
-   "patrimonio_liquido": 292035121.53,
-   "num_cotas": 2766675.0,
-   "vp_cota": 105.5545
+   "patrimonio_liquido": 293958631.21,
+   "num_cotas": 2746770.0,
+   "vp_cota": 107.0197
   },
   {
    "cnpj": "67.046.949/0001-01",
@@ -9574,9 +9581,9 @@
   {
    "cnpj": "67.108.880/0001-95",
    "fundo": "CIX MCMV FII",
-   "patrimonio_liquido": 330151560.43,
-   "num_cotas": 3258754.0,
-   "vp_cota": 101.3122
+   "patrimonio_liquido": 334129417.43,
+   "num_cotas": 3237698.0,
+   "vp_cota": 103.1997
   },
   {
    "cnpj": "67.113.366/0001-48",
@@ -9637,9 +9644,9 @@
   {
    "cnpj": "67.224.455/0001-61",
    "fundo": "RIZA PACTUS FII",
-   "patrimonio_liquido": 150387888.5,
+   "patrimonio_liquido": 150785178.76,
    "num_cotas": 1487118.0,
-   "vp_cota": 101.1271
+   "vp_cota": 101.3942
   },
   {
    "cnpj": "67.254.758/0001-27",
@@ -9700,16 +9707,16 @@
   {
    "cnpj": "67.681.556/0001-61",
    "fundo": "VELS FII",
-   "patrimonio_liquido": 44246202.99,
-   "num_cotas": 45900.0,
-   "vp_cota": 963.9696
+   "patrimonio_liquido": 145706044.56,
+   "num_cotas": 150900.0,
+   "vp_cota": 965.5801
   },
   {
    "cnpj": "67.686.992/0001-23",
    "fundo": "PATRIA CM CDI FII",
-   "patrimonio_liquido": 241064215.57,
-   "num_cotas": 2410073.0,
-   "vp_cota": 100.0236
+   "patrimonio_liquido": 257748577.9,
+   "num_cotas": 2588044.0,
+   "vp_cota": 99.592
   },
   {
    "cnpj": "67.689.649/0001-32",
@@ -9735,9 +9742,9 @@
   {
    "cnpj": "67.783.481/0001-20",
    "fundo": "RBR PFN CRED FII",
-   "patrimonio_liquido": 25323871.83,
-   "num_cotas": 250000.0,
-   "vp_cota": 101.2955
+   "patrimonio_liquido": 40307789.5,
+   "num_cotas": 400000.0,
+   "vp_cota": 100.7695
   },
   {
    "cnpj": "67.809.994/0001-62",
@@ -9756,9 +9763,9 @@
   {
    "cnpj": "67.863.429/0001-83",
    "fundo": "BRIO RENDA IMOBILIÁRIA FII RL",
-   "patrimonio_liquido": 144333522.18,
+   "patrimonio_liquido": 144181061.02,
    "num_cotas": 1451963.20860348,
-   "vp_cota": 99.4058
+   "vp_cota": 99.3008
   },
   {
    "cnpj": "67.903.696/0001-37",
@@ -9805,16 +9812,16 @@
   {
    "cnpj": "67.952.825/0001-87",
    "fundo": "SPX CAJAMAR FII",
-   "patrimonio_liquido": 60988481.5,
-   "num_cotas": 6077201.0,
-   "vp_cota": 10.0356
+   "patrimonio_liquido": 62731054.53,
+   "num_cotas": 6644690.0,
+   "vp_cota": 9.4408
   },
   {
    "cnpj": "67.987.944/0001-75",
    "fundo": "SUNO GL3A FII",
-   "patrimonio_liquido": 52599906.34,
+   "patrimonio_liquido": 56798230.94,
    "num_cotas": 49263.0,
-   "vp_cota": 1067.7366
+   "vp_cota": 1152.9592
   },
   {
    "cnpj": "67.988.297/0001-16",
@@ -9833,16 +9840,16 @@
   {
    "cnpj": "68.058.946/0001-42",
    "fundo": "MAUA CAP LOG FII",
-   "patrimonio_liquido": 80175549.02,
+   "patrimonio_liquido": 73980102.1,
    "num_cotas": 800000.0,
-   "vp_cota": 100.2194
+   "vp_cota": 92.4751
   },
   {
    "cnpj": "68.059.313/0001-59",
    "fundo": "MZO LOG FII",
-   "patrimonio_liquido": 69967142.86,
+   "patrimonio_liquido": 69952142.86,
    "num_cotas": 700000.0,
-   "vp_cota": 99.9531
+   "vp_cota": 99.9316
   },
   {
    "cnpj": "68.065.832/0001-20",
@@ -9875,9 +9882,9 @@
   {
    "cnpj": "68.073.028/0001-92",
    "fundo": "VILA NOVA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 21808966.74,
-   "num_cotas": 21972.2869861,
-   "vp_cota": 992.567
+   "patrimonio_liquido": 21906951.69,
+   "num_cotas": 22110.21684913,
+   "vp_cota": 990.8067
   },
   {
    "cnpj": "68.132.550/0001-06",
@@ -9903,9 +9910,9 @@
   {
    "cnpj": "68.235.113/0001-00",
    "fundo": "FII DOMO",
-   "patrimonio_liquido": 1258660.54,
-   "num_cotas": 1454.6309,
-   "vp_cota": 865.2783
+   "patrimonio_liquido": 1316510.23,
+   "num_cotas": 1542.3313,
+   "vp_cota": 853.5846
   },
   {
    "cnpj": "68.239.830/0001-00",
@@ -9917,16 +9924,16 @@
   {
    "cnpj": "68.246.163/0001-92",
    "fundo": "TIJOLO FII RL",
-   "patrimonio_liquido": 229966441.04,
+   "patrimonio_liquido": 229962083.21,
    "num_cotas": 2300000.0,
-   "vp_cota": 99.9854
+   "vp_cota": 99.9835
   },
   {
    "cnpj": "68.250.582/0001-06",
    "fundo": "FII PROJ LIQ GD",
-   "patrimonio_liquido": 388557016.51,
+   "patrimonio_liquido": 364176762.12,
    "num_cotas": 410311000.0,
-   "vp_cota": 0.947
+   "vp_cota": 0.8876
   },
   {
    "cnpj": "68.277.745/0001-36",
@@ -9980,9 +9987,9 @@
   {
    "cnpj": "68.411.333/0001-47",
    "fundo": "AZQ P V3 FII",
-   "patrimonio_liquido": 120349602.99,
-   "num_cotas": 1146377.0,
-   "vp_cota": 104.9826
+   "patrimonio_liquido": 150124657.28,
+   "num_cotas": 1423990.0,
+   "vp_cota": 105.4254
   },
   {
    "cnpj": "68.500.379/0001-32",
@@ -9994,16 +10001,16 @@
   {
    "cnpj": "68.576.536/0001-93",
    "fundo": "FII FGT HOSPITALITY RL",
-   "patrimonio_liquido": 93485.71,
-   "num_cotas": 205.0,
-   "vp_cota": 456.0279
+   "patrimonio_liquido": 110239.36,
+   "num_cotas": 478.65662561,
+   "vp_cota": 230.3099
   },
   {
    "cnpj": "68.577.138/0001-91",
    "fundo": "CASCAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RL",
-   "patrimonio_liquido": 428509975.28,
+   "patrimonio_liquido": 398204221.9,
    "num_cotas": 5020605.83058429,
-   "vp_cota": 85.3503
+   "vp_cota": 79.314
   },
   {
    "cnpj": "68.634.365/0001-01",
@@ -10036,9 +10043,9 @@
   {
    "cnpj": "68.729.014/0001-84",
    "fundo": "MAUA CAPT FII",
-   "patrimonio_liquido": 143541051.36,
-   "num_cotas": 1393846.0,
-   "vp_cota": 102.982
+   "patrimonio_liquido": 391562320.35,
+   "num_cotas": 3803362.0,
+   "vp_cota": 102.9516
   },
   {
    "cnpj": "68.785.890/0001-28",
@@ -10057,9 +10064,9 @@
   {
    "cnpj": "68.948.341/0001-27",
    "fundo": "FII PAC MAN",
-   "patrimonio_liquido": 156187739.76,
-   "num_cotas": 179860845.4943,
-   "vp_cota": 0.8684
+   "patrimonio_liquido": 142076104.24,
+   "num_cotas": 144397812.0,
+   "vp_cota": 0.9839
   },
   {
    "cnpj": "68.949.992/0001-31",
@@ -10069,6 +10076,13 @@
    "vp_cota": 997.6243
   },
   {
+   "cnpj": "68.950.709/0001-91",
+   "fundo": "FII SC DRE",
+   "patrimonio_liquido": 4995179.71,
+   "num_cotas": 5000.0,
+   "vp_cota": 999.0359
+  },
+  {
    "cnpj": "68.969.695/0001-58",
    "fundo": "CTA IV FII RESP LIMITADA",
    "patrimonio_liquido": 621311120.62,
@@ -10076,11 +10090,18 @@
    "vp_cota": 99.7275
   },
   {
+   "cnpj": "69.011.838/0001-87",
+   "fundo": "GATTI LOGÍSTICA FUNDO DE INVESTIMENTO IM",
+   "patrimonio_liquido": 19400500.0,
+   "num_cotas": 194005.0,
+   "vp_cota": 100.0
+  },
+  {
    "cnpj": "69.131.160/0001-76",
    "fundo": "FII TERRA NOVA",
-   "patrimonio_liquido": 13763644.99,
+   "patrimonio_liquido": 12483725.17,
    "num_cotas": 15000000.0,
-   "vp_cota": 0.9176
+   "vp_cota": 0.8322
   },
   {
    "cnpj": "69.169.489/0001-26",
@@ -10092,16 +10113,16 @@
   {
    "cnpj": "69.205.494/0001-47",
    "fundo": "CAP CRED HG FII",
-   "patrimonio_liquido": 16050598.63,
-   "num_cotas": 1628620.0,
-   "vp_cota": 9.8553
+   "patrimonio_liquido": 30561108.95,
+   "num_cotas": 3028620.0,
+   "vp_cota": 10.0908
   },
   {
    "cnpj": "69.230.038/0001-57",
    "fundo": "CENTER 9 RE FII",
-   "patrimonio_liquido": 65632681.68,
+   "patrimonio_liquido": 49182330.26,
    "num_cotas": 153550.0,
-   "vp_cota": 427.4352
+   "vp_cota": 320.3017
   },
   {
    "cnpj": "69.243.382/0001-80",
@@ -10120,16 +10141,51 @@
   {
    "cnpj": "69.386.592/0001-28",
    "fundo": "ATLAS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "patrimonio_liquido": 60929741.92,
+   "patrimonio_liquido": 62065814.25,
    "num_cotas": 58200.0,
-   "vp_cota": 1046.9028
+   "vp_cota": 1066.4229
   },
   {
    "cnpj": "69.445.142/0001-69",
    "fundo": "FII ONDA",
-   "patrimonio_liquido": 9537019.86,
+   "patrimonio_liquido": 11273104.89,
    "num_cotas": 1500000.0,
-   "vp_cota": 6.358
+   "vp_cota": 7.5154
+  },
+  {
+   "cnpj": "69.905.025/0001-30",
+   "fundo": "ORIGEM CAPITAL FII - RESPONSABILIDADE LIMITADA",
+   "patrimonio_liquido": 79309.04,
+   "num_cotas": 50.0,
+   "vp_cota": 1586.1808
+  },
+  {
+   "cnpj": "70.041.982/0001-45",
+   "fundo": "FII TERRAL",
+   "patrimonio_liquido": 38300490.35,
+   "num_cotas": 36609.0,
+   "vp_cota": 1046.2042
+  },
+  {
+   "cnpj": "70.112.554/0001-66",
+   "fundo": "STIVALE FII",
+   "patrimonio_liquido": 421290000.0,
+   "num_cotas": 4212900.0,
+   "vp_cota": 100.0
+  },
+  {
+   "cnpj": "70.226.061/0001-57",
+   "fundo": "PRIMO FII",
+   "patrimonio_liquido": 16560000.0,
+   "num_cotas": 165600.0,
+   "vp_cota": 100.0
+  },
+  {
+   "cnpj": "70.231.820/0001-70",
+   "fundo": "FII VELEIRO",
+   "patrimonio_liquido": 20480984.01,
+   "num_cotas": 195259.7891,
+   "vp_cota": 104.8909
   },
   {
    "cnpj": "97.521.225/0001-25",
