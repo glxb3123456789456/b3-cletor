@@ -1,7 +1,19 @@
 {
  "fonte": "fatos_fidc_raw",
- "itens": 37,
+ "itens": 38,
  "dados": [
+  {
+   "empresa": "DIAMANTE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE CLASSE ÚNICA FECHADA",
+   "cnpj": "",
+   "data": "2026-12-17",
+   "assunto": "",
+   "categoria": "Fato Relevante",
+   "pregao": "",
+   "link": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414876&cvm=true",
+   "_id": 1414876,
+   "texto": "DIAMANTE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE CLASSE ÚNICA FECHADA CNPJ n° 53.969.337/0001-78 (“Fundo”) FATO RELEVANTE Data-base de monitoramento: 11 de Dezembro de 2026 A QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (“Administradora”), inscrita no CNPJ sob o nº 62.285.390/0001-40, com sede na Avenida Rebouças, nº 2.942, 7º ao 12º andar, Parte I, cidade e Estado de São Paulo, na qualidade de instituição administradora do FUNDO, vem, por meio deste, comunicar aos seus cotistas e demais interessados que na data base de monitoramento o fundo apresentou o desenquadramento tributário na alocação mínima em ativos elegíveis, nos termos da Lei nº 14.754/2023 em vigor, ficando sujeito às regras previstas na Seção II, Do Regime Geral dos Fundos, Art. 17 desta Lei. Informações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: enquadramento@qitech.com.br. São Paulo, 16 de Dezembro de 2026. QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. qitech.com.br Av. Rebouças, nº 2.942, 7º ao 12º andar, Parte I Jardim Paulistano - CEP 05402-500 SP - São Paulo",
+   "visto_em": "2026-12-17"
+  },
   {
    "empresa": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS BEES BANK RESPONSABILIDADE LIMITADA",
    "cnpj": "",
@@ -219,7 +231,7 @@
    "visto_em": "2026-12-16"
   },
   {
-   "empresa": "MONTE CRISTO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE CLASSE ÚNICA FECHADA",
+   "empresa": "COBUCCIO MASTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE CLASSE ÚNICA FECHADA",
    "cnpj": "",
    "data": "2026-12-15",
    "assunto": "",
