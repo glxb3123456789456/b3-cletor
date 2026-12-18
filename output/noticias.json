@@ -3,24 +3,294 @@
  "itens": 105,
  "dados": [
   {
-   "fonte": "Money Times",
-   "titulo": "Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe",
-   "url": "https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/",
-   "publicado": "2026-12-17T23:06:17+00:00",
-   "tickers": [
-    "DIRR3"
-   ],
-   "resumo": "A Direcional (DIRR3) vai distribuir R$ 259,4 milhões em dividendos intermediários, conforme aprovado pelo Conselho de Administração da companhia. O montante corresponde a R$ 0,50 por ação, considerando as 518,9 milhões de ações em circulação, excluídos os papéis mantidos em tesou"
+   "fonte": "InvestNews",
+   "titulo": "IPVA 2027 em SP: como consultar o valor venal e quando pagar",
+   "url": "https://investnews.com.br/financas/ipva-2027-sp-consultar-valor-venal/",
+   "publicado": "2026-12-18T15:08:14+00:00",
+   "tickers": [],
+   "resumo": "O calendário de IPVA 2027 em SP para veículos usados começa em 11 de janeiro"
   },
   {
    "fonte": "Money Times",
-   "titulo": "C&A (CEAB3) pagará R$ 252 milhões em JCP; veja quem tem direito",
-   "url": "https://www.moneytimes.com.br/ca-ceab3-pagara-r-252-milhoes-em-jcp-veja-quem-tem-direito/",
-   "publicado": "2026-12-17T22:52:07+00:00",
+   "titulo": "IPVA 2027: veja calendário de pagamento e desconto para quitar à vista em SP",
+   "url": "https://www.moneytimes.com.br/ipva-2027-veja-calendario-de-pagamento-e-desconto-para-quitar-a-vista-em-sp-rmjk/",
+   "publicado": "2026-12-18T15:03:04+00:00",
+   "tickers": [],
+   "resumo": "A Secretaria da Fazenda e Planejamento de São Paulo (Sefaz-SP) publicou nesta sexta-feira (18) a tabela de valores venais que serve de base para o cálculo do IPVA 2027. As alíquotas são as mesmas de 2026. A mudança fica com os carros híbridos flex, isentos em 2025 e 2026, que vol"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "JBSS3: Austrália aprova parceria da JBS com fundo da Indonésia",
+   "url": "https://www.suno.com.br/noticias/jbss3-firb-aprova-parceria-fundo-indonesia/",
+   "publicado": "2026-12-18T15:00:16+00:00",
    "tickers": [
-    "CEAB3"
+    "JBSS3"
    ],
-   "resumo": "A C&#38;A (CEAB3) anunciou nesta quinta-feira (17) a distribuição de R$ 252 milhões em juros sobre o capital próprio (JCP), conforme aprovado pelo Conselho de Administração da companhia. O montante corresponde a R$ 0,85116984 por ação ordinária, considerando o valor bruto. Após a"
+   "resumo": "JBSS3: Austrália aprova parceria da JBS com fundo da IndonésiaA JBS N.V. (JBSS3) anunciou nesta quinta-feira, 17 de dezembro de 2026, que o Conselho de Revisão de Investimentos Estrangeiros da Austrália, conhecido como FIRB, aprovou a parceria estratégica previamente anunciada en"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "De olho nos dividendos: Santander elege nova favorita no setor de educação; veja as recomendações",
+   "url": "https://www.moneytimes.com.br/de-olho-nos-dividendos-santander-elege-nova-favorita-no-setor-de-educacao-veja-as-recomendacoes-lmrs/",
+   "publicado": "2026-12-18T14:59:13+00:00",
+   "tickers": [
+    "VTRU3"
+   ],
+   "resumo": "O Santander elevou a recomendação da Vitru (VTRU3) de neutra para compra e colocou a companhia como principal escolha (top pick) do setor de educação. Os analistas veem na companhia uma oportunidade de investimento com foco em dividendos. A expectativa é que a Vitru ofereça o mai"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Banco do Brasil (BBAS3): o paradoxo tributário que pode dar um fôlego bilionário ao banco",
+   "url": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-paradoxo-tributario-que-pode-dar-um-folego-bilionario-ao-banco/",
+   "publicado": "2026-12-18T14:45:04+00:00",
+   "tickers": [
+    "BBAS3"
+   ],
+   "resumo": "O aumento de impostos costuma ser uma notícia ruim para as empresas, já que significa uma fatia maior dos lucros nas mãos do governo. Para o Banco do Brasil (BBAS3), porém, a história pode ser diferente. Pelo menos no curto prazo. A elevação da alíquota da Contribuição Social sob"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
+   "url": "https://www.moneytimes.com.br/wall-street-abertura-18-12-26-lils/",
+   "publicado": "2026-12-18T14:41:28+00:00",
+   "tickers": [],
+   "resumo": "Os índices de Wall Street operam sem direção única, em dia de maior volatilidade devido ao vencimento de opções sobre ações, índices e contratos futuros de índices – também chamado nos EUA de &#8216;triple witching&#8216; (“bruxaria tripla”, na tradução literal). Por volta de 11h"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
+   "url": "https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/",
+   "publicado": "2026-12-18T14:33:46+00:00",
+   "tickers": [],
+   "resumo": "As mudanças no Minha Casa, Minha Vida (MCMV) aprovadas nesta quinta-feira (17) devem ajudar as vendas das construtoras de baixa renda, segundo o Itaú BBA e o Santander. Pelas contas dos dois bancos, os juros menores nas faixas 3 e 4 aumentam o poder de compra das famílias em cerc"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI",
+   "url": "https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/",
+   "publicado": "2026-12-18T14:32:09+00:00",
+   "tickers": [],
+   "resumo": "O governo do presidente Luiz Inácio Lula da Silva (PT) e seu futuro ministro da Fazenda, Luiz Carlos Trabuco, terão uma conta ainda mais difícil de fechar nos próximos anos. Apesar das recentes medidas de ajuste fiscal e da melhora nas perspectivas para as contas públicas, o esfo"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Arrecadação federal cresce 6,8% em novembro com ajuda de ganhos atípicos e marca recorde para o mês",
+   "url": "https://www.moneytimes.com.br/arrecadacao-federal-cresce-68-em-novembro-com-ajuda-de-ganhos-atipicos-e-marca-recorde-para-o-mes-mlem/",
+   "publicado": "2026-12-18T14:29:08+00:00",
+   "tickers": [],
+   "resumo": "A arrecadação do governo federal teve alta real de 6,8% em novembro sobre igual mês do ano anterior, somando R$253,923 bilhões. O valor representa o melhor resultado para o mês da série histórica iniciada em 1995 sob impulso de ganhos considerados atípicos, informou a Receita Fed"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "FII que pode vender todo o portfólio anuncia dividendos recordes",
+   "url": "https://www.suno.com.br/noticias/dividendos-do-brof11-fundo-recorde/",
+   "publicado": "2026-12-18T14:00:17+00:00",
+   "tickers": [
+    "BROF11"
+   ],
+   "resumo": "FII que pode vender todo o portfólio anuncia dividendos recordesO fundo imobiliário BRPR Corporate Offices (BROF11) anunciou nesta quarta-feira (16) o pagamento de R$ 1,05 por cota em dividendos, referentes a novembro, o maior valor já distribuído pelo fundo. O depósito está prev"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "SUZB3: Suzano aprova CAPEX total de R$ 10 bilhões para 2027",
+   "url": "https://www.suno.com.br/noticias/suzb3-suzano-aprova-capex-2027/",
+   "publicado": "2026-12-18T14:00:16+00:00",
+   "tickers": [
+    "SUZB3"
+   ],
+   "resumo": "SUZB3: Suzano aprova CAPEX total de R$ 10 bilhões para 2027A Suzano S.A. (SUZB3), por meio de fato relevante divulgado em 17 de dezembro de 2026, informou que seu Conselho de Administração aprovou, em reunião realizada na mesma data, a estimativa de investimento de capital (CAPEX"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Fundos de previdência dobram em seis anos e se aproximam de R$ 2 trilhões. Vale investir?",
+   "url": "https://valorinveste.globo.com/produtos/previdencia-privada/noticia/2026/12/18/fundos-de-previdencia-dobram-em-seis-anos-e-se-aproximam-de-r-2-trilhoes-vale-investir.ghtml",
+   "publicado": "2026-12-18T14:00:00+00:00",
+   "tickers": [],
+   "resumo": "Apesar dos fundos de previdência privada registrarem resgates pelo segundo ano consecutivo em 2026, descontando as entradas, o patrimônio líquido desses fundos dobrou em seis anos e se aproxima de bater a marca de US$ 2 trilhões, mostram dados da Associação Brasileira das Entidad"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Braskem (BRKM5) ganha 30 dias para formalizar adesões e apresentar plano definitivo de recuperação extrajudicial",
+   "url": "https://www.moneytimes.com.br/braskem-brkm5-ganha-30-dias-para-formalizar-adesoes-e-apresentar-plano-definitivo-de-recuperacao-extrajudicial-lmrs/",
+   "publicado": "2026-12-18T13:41:30+00:00",
+   "tickers": [
+    "BRKM5"
+   ],
+   "resumo": "O Juízo da 2ª Vara de Falências e Recuperações Judiciais do Foro Central Cível de São Paulo deu mais 30 dias corridos para a Braskem (BRKM5) formalizar as adesões e redigir e apresentar o plano definitivo de recuperação extrajudicial. A decisão prorrogou, por uma única vez e por "
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Quer renda o mês todo? Veja em que dia os principais FIIs pagam",
+   "url": "https://www.suno.com.br/noticias/fiis-datas-pagamento-dividendos-2026/",
+   "publicado": "2026-12-18T13:30:10+00:00",
+   "tickers": [],
+   "resumo": "Quer renda o mês todo? Veja em que dia os principais FIIs pagamInvestidores que buscam renda mensal com FIIs costumam perguntar em que dia o dinheiro cai na conta. A resposta varia de fundo para fundo, já que cada um segue um calendário próprio de data-com e pagamento, repetido m"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Deltan Dallagnol (Novo-PR) pode virar senador? Entenda a disputa que envolve TSE e STF",
+   "url": "https://www.moneytimes.com.br/deltan-dallagnol-pode-virar-senador-entenda-a-disputa-que-envolve-tse-e-stf-mazv/",
+   "publicado": "2026-12-18T13:25:48+00:00",
+   "tickers": [],
+   "resumo": "Deltan Dallagnol (Novo-PR) recebeu na quinta-feira (17) o diploma de senador eleito pelo Paraná, mas ainda não tem garantia de que vai assumir o mandato, em 1º de fevereiro. O Tribunal Superior Eleitoral (TSE) já tem maioria para rejeitar o registro de candidatura do ex-procurado"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Mesmo com mudanças no Minha Casa, Minha Vida, esta ação pode se beneficiar e gerar dividendos",
+   "url": "https://www.moneytimes.com.br/mesmo-com-mudancas-no-minha-casa-minha-vida-esta-acao-pode-se-beneficiar-e-gerar-dividendos/",
+   "publicado": "2026-12-18T13:19:35+00:00",
+   "tickers": [
+    "DIRR3"
+   ],
+   "resumo": "Aproveitando as recentes mudanças no Minha Casa, Minha Vida, seguimos vendo oportunidades entre as incorporadoras do segmento econômico, especialmente naquelas que combinam estrutura de capital adequada, novas avenidas de crescimento e múltiplos atrativos. É o caso da Direcional "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Justiça amplia prazo da recuperação extrajudicial da Braskem",
+   "url": "https://investnews.com.br/negocios/justica-amplia-prazo-da-recuperacao-extrajudicial-da-braskem/",
+   "publicado": "2026-12-18T13:07:45+00:00",
+   "tickers": [],
+   "resumo": "Justiça também prorrogou por 180 dias a suspensão de ações contra as empresas, com exceção da subsidiária americana"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "MCRE11 eleva aposta em galpões e atualiza projeção de dividendos",
+   "url": "https://www.suno.com.br/noticias/mcre11-resultado-extra-248-milhoes/",
+   "publicado": "2026-12-18T13:00:21+00:00",
+   "tickers": [
+    "MCRE11"
+   ],
+   "resumo": "MCRE11 eleva aposta em galpões e atualiza projeção de dividendosO fundo imobiliário MCRE11 informou, em relatório gerencial referente a novembro de 2026, que projeta um resultado adicional de R$ 248 milhões nos próximos cinco anos, equivalente a R$ 2,22 por cota, com ganhos esper"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "AXIA3: Conselho aprova 16ª emissão de debêntures de R$ 1,1 bilhão",
+   "url": "https://www.suno.com.br/noticias/axia3-16a-emissao-debentures-axia-energia/",
+   "publicado": "2026-12-18T13:00:14+00:00",
+   "tickers": [
+    "AXIA3"
+   ],
+   "resumo": "AXIA3: Conselho aprova 16ª emissão de debêntures de R$ 1,1 bilhãoA AXIA Energia S.A. (AXIA3) informou que o Conselho de Administração aprovou, em 16 de dezembro de 2026, a 16ª emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única. O mo"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Tesouro Direto tem alta nas taxas dos títulos mais longos nesta sexta",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-alta-longos-18122026/",
+   "publicado": "2026-12-18T12:52:58+00:00",
+   "tickers": [],
+   "resumo": "RendA+ 2065 registra a maior queda de preço do dia, enquanto os títulos mais curtos têm pouca variação; Selic permanece em 13,75% ao ano"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Raízen conclui recuperação extrajudicial após aumento de capital e renegociação de dívidas",
+   "url": "https://investnews.com.br/negocios/raizen-conclui-recuperacao-extrajudicial-apos-aumento-de-capital-e-renegociacao-de-dividas/",
+   "publicado": "2026-12-18T12:21:14+00:00",
+   "tickers": [],
+   "resumo": "Reestruturação envolveu mudanças na administração; próximo passo será separar negócios de energia e distribuição de combustíveis"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Quer empreender em 2027? Veja países que permitem abrir empresas sem morar no exterior",
+   "url": "https://valorinveste.globo.com/objetivo/empreenda-se/noticia/2026/12/18/quer-empreender-em-2027-veja-paises-que-permitem-abrir-empresas-sem-morar-no-exterior.ghtml",
+   "publicado": "2026-12-18T12:00:00+00:00",
+   "tickers": [],
+   "resumo": "Empreender está nos planos de quase 60% dos brasileiros ouvidos em pesquisa da Verisure. Entre os entrevistados, 27% pretendem abrir o primeiro negócio em 2027; 20%, expandir o que já têm; e 9%, voltar a empreender. Outros 35% manifestam interesse, mas ainda não têm planos concre"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Banco do Japão eleva juros ao maior nível em 31 anos",
+   "url": "https://investnews.com.br/economia/banco-do-japao-eleva-juros-ao-maior-nivel-em-31-anos/",
+   "publicado": "2026-12-18T11:38:36+00:00",
+   "tickers": [],
+   "resumo": "O Japão registrou a primeira sequência de três aumentos de juros em um mesmo ano em 37 anos"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Stablecoins: cripto dólar USDC tira nota alta na avaliação da S&P, mas USDT fica de recuperação",
+   "url": "https://investnews.com.br/investimentos/stablecoins-cripto-dolar-usdc-tira-nota-alta-mas-usdt-fica-de-recuperacao/",
+   "publicado": "2026-12-18T11:14:14+00:00",
+   "tickers": [],
+   "resumo": "A agências de classificação de risco S&#038;P Global Ratings avaliou as duas principais stablecoins do mercado"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Biolab compra MedQuímica da indiana Lupin e amplia negócio de genéricos",
+   "url": "https://investnews.com.br/negocios/biolab-compra-medquimica/",
+   "publicado": "2026-12-18T11:13:56+00:00",
+   "tickers": [],
+   "resumo": "Acordo de US$ 40 milhões inclui fábrica em Juiz de Fora (MG), marcas e medicamentos"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Segunda parcela do 13º salário deve ser paga nesta sexta-feira (18). Veja quais são os descontos",
+   "url": "https://investnews.com.br/financas/segunda-parcela-do-13o-salario-valores-descontos/",
+   "publicado": "2026-12-18T10:32:00+00:00",
+   "tickers": [],
+   "resumo": "Valor da segunda parcela do 13º salário que chega à conta dos trabalhadores tende a ser menor que o da primeira parcela"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Os planos da Aena em Congonhas: chefs renomados, bares e projetos imobiliários",
+   "url": "https://braziljournal.com/os-planos-da-aena-em-congonhas-chefs-renomados-bares-e-projetos-imobiliarios",
+   "publicado": "2026-12-18T10:17:00+00:00",
+   "tickers": [],
+   "resumo": "É praticamente um MasterChef Edição CGH.&nbsp; Responsável pela operação do aeroporto de Congonhas, a Aena acaba de concluir uma concorrência que selecionou restaurantes para seu novo terminal, hoje em construção – num processo que envolveu até rodadas de degustação com renomados"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Num setor de gás concentrado, o parecer de um ex-STF contra a concorrência",
+   "url": "https://braziljournal.com/num-setor-de-gas-concentrado-o-parecer-de-um-ex-stf-contra-a-concorrencia",
+   "publicado": "2026-12-18T10:16:00+00:00",
+   "tickers": [],
+   "resumo": "A Petrobras está investindo pesado para tentar impedir uma medida da Agência Nacional do Petróleo que visa reduzir a concentração no mercado de gás natural, contratando pareceres do ex-ministro do STF, Luis Roberto Barroso, e de um ex-diretor da agência, Helder Queiroz. O chamado"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "O alerta do CEO da JBS ao Brasil: só exportar alimentos já não basta",
+   "url": "https://investnews.com.br/negocios/jbs-ceo-alerta-agro-comercio-brasil/",
+   "publicado": "2026-12-18T10:01:27+00:00",
+   "tickers": [],
+   "resumo": "Gilberto Tomazoni defende que o Brasil transforme sua capacidade de garantir a segurança alimentar de outros países em poder de negociação"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Metade dos jovens investidores deixaria que a IA negociasse em seu nome",
+   "url": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/18/metade-dos-jovens-investidores-deixaria-que-a-ia-negociasse-em-seu-nome.ghtml",
+   "publicado": "2026-12-18T10:00:00+00:00",
+   "tickers": [],
+   "resumo": "Metade dos pequenos investidores entre 18 e 34 anos daria \"carta branca\" a um sistema de inteligência artificial (IA) para comprar e vender aplicações financeiras - mostra pesquisa encomendada pela Bridgewise, companhia global de tecnologia que usa IA para analisar ativos. Entre "
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "IA e computação quântica e a nova etapa da segurança",
+   "url": "https://valorinveste.globo.com/blogs/fabio-plein/coluna/ia-e-computacao-quantica-e-a-nova-etapa-da-seguranca.ghtml",
+   "publicado": "2026-12-18T09:00:00+00:00",
+   "tickers": [],
+   "resumo": "A inteligência artificial e a computação quântica estão mudando a maneira como pensamos sobre segurança digital. No mercado de ativos digitais, esses avanços levantam questões importantes sobre a proteção de ativos e a capacidade das redes blockchain de acompanhar as mudanças tec"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Alemanha luta pela semana de trabalho de 35 horas na disputa com China e sua jornada de 72 horas",
+   "url": "https://investnews.com.br/the-wall-street-journal/china-registra-jornadas-de-12-horas-enquanto-alemanha-luta-para-manter-semana-de-trabalho-de-35-horas/",
+   "publicado": "2026-12-18T08:07:00+00:00",
+   "tickers": [],
+   "resumo": "Na Volkswagen, ampliar horas de trabalho pelo mesmo salário representaria uma economia em um momento difícil"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Conformidade cooperativa e a autorregularização sem multa de mora",
+   "url": "https://valorinveste.globo.com/blogs/fabio-silva/coluna/conformidade-cooperativa-e-a-autorregularizacao-sem-multa-de-mora.ghtml",
+   "publicado": "2026-12-18T08:00:00+00:00",
+   "tickers": [],
+   "resumo": "Neste texto você vai ler:\nQue a cooperação entre fisco e contribuinte passou de princípio constitucional a norma geral do CTN;\nComo funciona a dispensa da multa de mora prevista no art. 42 da LC nº 225/2026 e qual o seu valor em reais;\nPor que o Confia alcança poucas centenas de "
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "BMP, inteligência artificial e o futuro da segurança financeira: quando a tecnologia também amplia os riscos",
+   "url": "https://valorinveste.globo.com/blogs/jose-brazuna/coluna/bmp-inteligencia-artificial-e-o-futuro-da-seguranca-financeira-quando-a-tecnologia-tambem-amplia-os-riscos.ghtml",
+   "publicado": "2026-12-18T07:00:47+00:00",
+   "tickers": [],
+   "resumo": "Mais um grupo financeiro sendo liquidado pelo Banco Central. Desta vez o conglomerado BMP. Era um grupo financeiro de baixa significância, em termos de volume total no sistema financeiro. Mas o caso ajuda a ilustrar uma transformação muito maior pela qual o mercado de capitais es"
   },
   {
    "fonte": "Suno Noticias",
@@ -33,14 +303,6 @@
    "resumo": "HOFC11: venda do Birmann 20 é confirmada com novas condiçõesO fundo imobiliário HOFC11 (Hedge Office Income) confirmou nesta quinta-feira (17) a venda total das unidades do Edifício Birmann 20, na Avenida das Nações Unidas, em São Paulo, por R$ 68,7 milhões, após a superação das "
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Trump impulsiona Wall Street, e Dow Jones fecha na máxima do dia",
-   "url": "https://www.moneytimes.com.br/trump-impulsiona-wall-street-e-dow-jones-fecha-na-maxima-do-dia-davs/",
-   "publicado": "2026-12-17T22:15:37+00:00",
-   "tickers": [],
-   "resumo": "As bolsas de Nova York fecharam em forte alta nesta quinta-feira (17), impulsionadas novamente pelo desempenho das ações de tecnologia, diante da retomada do apetite por risco em Wall Street. As falas do presidente norte-americano, Donald Trump, impulsionaram as bolsas de Nova Yo"
-  },
-  {
    "fonte": "Suno Noticias",
    "titulo": "RECR11 suspende oferta de R$ 280 milhões após forte queda na B3",
    "url": "https://www.suno.com.br/noticias/recr11-suspende-oferta-r280-milhoes-queda-b3/",
@@ -49,16 +311,6 @@
     "RECR11"
    ],
    "resumo": "RECR11 suspende oferta de R$ 280 milhões após forte queda na B3O fundo imobiliário RECR11, da gestora REC Recebíveis Imobiliários, cancelou nesta quinta-feira (17) sua 14ª emissão de cotas, que previa captar R$ 280 milhões, após a Apex Group, administradora do veículo, apontar mu"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
-   "url": "https://www.moneytimes.com.br/suzano-suzb3-preve-investimentos-de-r-10-bilhoes-em-2027-queda-de-115-em-relacao-a-2026/",
-   "publicado": "2026-12-17T22:02:16+00:00",
-   "tickers": [
-    "SUZB3"
-   ],
-   "resumo": "A Suzano (SUZB3) anunciou nesta quinta-feira (17) que prevê investimentos de R$ 10 bilhões em 2027, uma redução de 11,5% em relação aos R$ 11,3 bilhões estimados para 2026, considerando os desembolsos relacionados à recém-adquirida Arbex. A projeção foi aprovada pelo conselho de "
   },
   {
    "fonte": "Suno Noticias",
@@ -81,78 +333,6 @@
    "resumo": "IFIX fecha na mínima de 52 semanas com RECR11 em forte quedaO IFIX encerrou o pregão desta quinta-feira (17) aos 3.425,42 pontos, queda de 0,81% ante o fechamento anterior, atingindo a menor pontuação intradiária das últimas 52 semanas. O movimento ocorreu em meio ao tombo do REC"
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
-   "url": "https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/",
-   "publicado": "2026-12-17T21:34:53+00:00",
-   "tickers": [
-    "PETR3",
-    "PETR4",
-    "VALE3"
-   ],
-   "resumo": "O Ibovespa encerrou o pregão desta quinta-feira (17) em alta, completando o segundo dia consecutivo de ganhos. O principal índice da bolsa brasileira foi impulsionado pelo maior apetite por risco no exterior e pelo desempenho positivo de grandes bancos, Vale (VALE3) e Petrobras ("
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Sanepar (SAPR11) pagará R$ 130,6 milhões em JCP; veja quem tem direito",
-   "url": "https://www.moneytimes.com.br/sanepar-sapr11-pagara-r-1306-milhoes-em-jcp-veja-quem-tem-direito/",
-   "publicado": "2026-12-17T21:29:40+00:00",
-   "tickers": [
-    "SAPR11",
-    "SAPR3",
-    "SAPR4"
-   ],
-   "resumo": "A Sanepar (SAPR11) anunciou nesta quinta-feira (17) que seu Conselho de Administração aprovou a distribuição de R$ 130,6 milhões em juros sobre o capital próprio (JCP), referentes aos resultados do segundo semestre de 2026. Segundo a companhia, o valor bruto corresponde a R$ 0,08"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e reajusta valor máximo de imóveis",
-   "url": "https://www.moneytimes.com.br/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-reajusta-valor-maximo-de-imoveis/",
-   "publicado": "2026-12-17T21:22:41+00:00",
-   "tickers": [],
-   "resumo": "O Conselho Curador do FGTS aprovou nesta quinta-feira (17) mudanças no Minha Casa, Minha Vida (MCMV), incluindo a redução das taxas de juros praticadas no programa para famílias da Faixa 3 e da modalidade Classe Média. O limite máximo de valor dos imóveis financiados também foi e"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Marcopolo (POMO4) aprova dividendos; veja quem recebe",
-   "url": "https://www.moneytimes.com.br/marcopolo-pomo4-aprova-dividendos-veja-quem-recebe/",
-   "publicado": "2026-12-17T21:20:26+00:00",
-   "tickers": [
-    "POMO4"
-   ],
-   "resumo": "A Marcopolo (POMO4) anunciou nesta quinta-feira (17) que seu Conselho de Administração aprovou a distribuição de R$ 0,08 por ação em dividendos, referentes ao exercício de 2026. Segundo a companhia, os proventos serão pagos a partir de 6 de janeiro de 2027. Terão direito aos divi"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Lojas Renner (LREN3) anuncia pagamento de R$ 233,9 milhões em JCP",
-   "url": "https://www.moneytimes.com.br/lojas-renner-lren3-anuncia-pagamento-de-r-2339-milhoes-em-jcp/",
-   "publicado": "2026-12-17T21:16:48+00:00",
-   "tickers": [
-    "LREN3"
-   ],
-   "resumo": "A Lojas Renner (LREN3) anunciou nesta quinta-feira (17) a distribuição de R$ 233,9 milhões em juros sobre capital próprio (JCP), referentes ao quarto trimestre de 2026. Segundo comunicado divulgado ao mercado, o valor bruto corresponde a R$ 0,248519 por ação ordinária, consideran"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário CXCO11 pode reter R$ 5,95 milhões em lucros",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-cxco11-retencao-lucros-consulta/",
-   "publicado": "2026-12-17T21:02:45+00:00",
-   "tickers": [
-    "CXCO11"
-   ],
-   "resumo": "Fundo imobiliário CXCO11 pode reter R$ 5,95 milhões em lucrosO fundo imobiliário CXCO11 (Caixa Imóveis Corporativos) convocou uma consulta formal aos cotistas para decidir se reterá R$ 5,95 milhões em lucros do segundo semestre de 2026. O valor corresponde ao ganho de capital obt"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Raízen (RAIZ55) vai devolver R$ 118 milhões a acionistas após aumento de capital; veja quem recebe",
-   "url": "https://www.moneytimes.com.br/raizen-raiz55-vai-devolver-r-118-milhoes-a-acionistas-apos-aumento-de-capital-veja-quem-recebe/",
-   "publicado": "2026-12-17T20:59:34+00:00",
-   "tickers": [
-    "RAIZ55"
-   ],
-   "resumo": "A Raízen (RAIZ55) informou nesta quinta-feira (17) que devolverá R$ 118,15 milhões a acionistas que desistiram de suas subscrições no âmbito do aumento de capital de R$ 32,3 bilhões, homologado parcialmente pelo conselho de administração da companhia na última quarta-feira (16). "
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "Novos impostos podem aumentar preço de insumos. Pequena empresa conseguirá manter a margem?",
    "url": "https://investnews.com.br/negocios/novos-impostos-repassar-preco/",
@@ -161,40 +341,12 @@
    "resumo": "Algumas empresas do Simples podem ter aumento indireto de custos com fornecedores; veja quando rever valores"
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "Banco Central corta pela metade projeção do PIB para 2027; inflação segue elevada",
-   "url": "https://www.suno.com.br/noticias/banco-central-reduz-projecao-pib-2027/",
-   "publicado": "2026-12-17T20:40:09+00:00",
-   "tickers": [],
-   "resumo": "Banco Central corta pela metade projeção do PIB para 2027; inflação segue elevadaA economia brasileira deve entrar em 2027 com menos fôlego do que o esperado. O Banco Central (BC) reduziu de 1,4% para 0,7% a projeção de crescimento do Produto Interno Bruto (PIB) para o próximo an"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "HGCR11 mantém dividendo de R$ 1 e amplia CRIs em novembro",
-   "url": "https://www.suno.com.br/noticias/hgcr11-dividendo-cris-novembro-2026/",
-   "publicado": "2026-12-17T20:35:51+00:00",
-   "tickers": [
-    "HGCR11"
-   ],
-   "resumo": "HGCR11 mantém dividendo de R$ 1 e amplia CRIs em novembroO HGCR11 (Pátria Recebíveis Imobiliários) acumulou rentabilidade de 4,4% em 2026, superando o IFIX, que caiu 2,2% no mesmo período, segundo dados divulgados pela gestora em novembro. O fundo imobiliário anunciou a quinta di"
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "Exclusivo: Mubadala falha em tentativa de ampliar participação na Kepler Weber",
    "url": "https://investnews.com.br/negocios/mubadala-tentativa-opa-kepler-resultado/",
    "publicado": "2026-12-17T20:35:31+00:00",
    "tickers": [],
    "resumo": "Fundo árabe não conseguiu adesão suficiente à oferta de R$ 490 milhões pela fabricante de silos, apurou o InvestNews"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fiagro da Kinea vê dividend yield de até 18,41% para KNCA11",
-   "url": "https://www.suno.com.br/noticias/knca11-fiagro-kinea-dividend-yield-recompra/",
-   "publicado": "2026-12-17T20:19:35+00:00",
-   "tickers": [
-    "KNCA11"
-   ],
-   "resumo": "Fiagro da Kinea vê dividend yield de até 18,41% para KNCA11O KNCA11, Fiagro de crédito agro gerido pela Kinea, divulgou em novembro projeções de dividend yield anual entre 13,61% e 18,41% para os próximos 12 meses. O fundo, que reúne mais de 92 mil cotistas, apresentou os dados e"
   },
   {
    "fonte": "InvestNews",
@@ -219,24 +371,6 @@
    "publicado": "2026-12-17T19:54:01+00:00",
    "tickers": [],
    "resumo": "A Associação Brasileira de Planejamento Financeiro (Planejar) comunicou aos seus planejadores financeiros certificados (CFP, na sigla em inglês) que dados pessoais dos profissionais foram acessados sem autorização. Entre as informações afetadas, estão CEP,  e-mail e senha de aces"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "BNDES estuda fundo imobiliário com imóveis da Ceagesp",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-bndes-ceagesp-sao-paulo/",
-   "publicado": "2026-12-17T19:50:47+00:00",
-   "tickers": [],
-   "resumo": "BNDES estuda fundo imobiliário com imóveis da CeagespO BNDES analisa a estruturação de um fundo imobiliário para reunir imóveis da Ceagesp avaliados em R$ 180 milhões, em estudo que envolve 17 propriedades em São Paulo e busca reduzir custos de manutenção da estatal. Sua carteira"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Allos (ALOS3) prepara R$ 438 milhões em dividendos para 2027; veja quem recebe",
-   "url": "https://www.suno.com.br/noticias/dividendos-allos-alos3-calendario-pagamentos-2027/",
-   "publicado": "2026-12-17T19:40:23+00:00",
-   "tickers": [
-    "ALOS3"
-   ],
-   "resumo": "Allos (ALOS3) prepara R$ 438 milhões em dividendos para 2027; veja quem recebeO calendário de dividendos de 2027 já começa a ganhar forma. A Allos (ALOS3), uma das maiores administradoras de shopping centers do Brasil, aprovou, na terça-feira (15), a distribuição de R$ 438 milhõe"
   },
   {
    "fonte": "Valor Investe",
@@ -534,52 +668,12 @@
    "resumo": "PIB argentino caiu 1,6% no terceiro trimestre, na comparação com os três meses anteriores"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "CSN vence nova rodada no STF por indenização bilionária em disputa que envolve a Usiminas",
-   "url": "https://investnews.com.br/negocios/csn-usiminas-ternium-derrota-stf/",
-   "publicado": "2026-12-16T19:40:32+00:00",
-   "tickers": [],
-   "resumo": "Condenação pode custar R$ 3,9 bilhões às empresas envolvidas na compra de ações da siderúrgica mineira em 2012. Ainda cabe recurso"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Binance libera investimento que rende 120% do CDI e planeja oferecê-lo a estrangeiros",
    "url": "https://valorinveste.globo.com/mercados/cripto/noticia/2026/12/16/binance-libera-investimento-cripto-que-rende-120percent-do-cdi-e-planeja-oferece-lo-a-estrangeiros.ghtml",
    "publicado": "2026-12-16T19:35:50+00:00",
    "tickers": [],
    "resumo": "Quatro meses depois de anunciar a criação de um produto de investimento que rende o equivalente a 120% do CDI, a Binance, maior plataforma de negociação de criptoativos do mundo, liberou o acesso à aplicação para todos os seus clientes brasileiros. A empresa também planeja oferec"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "‘Nova Raízen’ estreia na B3: o que muda para quem tem ações, debêntures e CRAs",
-   "url": "https://investnews.com.br/investimentos/nova-raizen-estreia-na-bolsa-o-que-muda-para-quem-tem-acoes-debentures-e-cras/",
-   "publicado": "2026-12-16T19:20:01+00:00",
-   "tickers": [],
-   "resumo": "Credores que converteram dívida em ações recebem os novos papéis nesta sexta, enquanto antigos acionistas sofrem uma diluição de 93%"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "iFood e Uber vão ficar mais caros com a taxa das big techs?",
-   "url": "https://investnews.com.br/economia/ifood-e-uber-vao-ficar-mais-caros-com-a-taxa-das-big-techs/",
-   "publicado": "2026-12-16T18:05:25+00:00",
-   "tickers": [],
-   "resumo": "Estudo do setor calcula alta de 1,1% em exemplo de compra; iFood e Uber preveem preços maiores"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "L’Oréal e dona da Ray-Ban compram participação na Armani",
-   "url": "https://investnews.com.br/negocios/loreal-e-dona-da-ray-ban-compram-participacao-na-armani/",
-   "publicado": "2026-12-16T17:54:48+00:00",
-   "tickers": [],
-   "resumo": "A L’Oréal e a EssilorLuxottica fecharam um acordo para comprar participações na Giorgio Armani, em uma operação que marca um novo capítulo na história da grife italiana após a morte de seu fundador, em setembro de 2025. A L’Oréal, dona de marcas de cosméticos e perfumes, ficará c"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "O preço do monopólio: a briga bilionária entre Petrobras e ANP que pode acabar por R$ 1,6 milhão",
-   "url": "https://investnews.com.br/negocios/petrobras-anp-monopolio-petroleo/",
-   "publicado": "2026-12-16T17:42:29+00:00",
-   "tickers": [],
-   "resumo": "Estatal foi à Justiça para cobrar por dados geológicos que ajudaram suas concorrentes. Vinte anos depois, pode sair devedora"
   },
   {
    "fonte": "Brazil Journal",
@@ -606,14 +700,6 @@
    "resumo": "A BP está lucrando como nunca em sua divisão de trading de energia em meio às turbulências no mercado de petróleo causadas pela guerra no Oriente Médio. Só no acumulado até setembro, as operações geraram US$ 6,8 bilhões, mais de 30% do resultado do grupo. Os números confirmam uma"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Dona da Zara supera LVMH e se torna a empresa de moda mais valiosa da Europa",
-   "url": "https://investnews.com.br/negocios/dona-da-zara-supera-lvmh-e-se-torna-a-empresa-de-moda-mais-valiosa-da-europa/",
-   "publicado": "2026-12-16T15:34:57+00:00",
-   "tickers": [],
-   "resumo": "Inditex chega a US$ 193 bilhões em valor de mercado, enquanto LVMH perde força com crise no setor de luxo"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "CEO da Pernambucanas renuncia. Empresa deve abrir conversa com credores",
    "url": "https://braziljournal.com/exclusivo-ceo-da-pernambucanas-renuncia-empresa-deve-abrir-conversa-com-credores",
@@ -622,36 +708,12 @@
    "resumo": "Marcelo Pimentel renunciou ao cargo de CEO da Pernambucanas, cinco meses após assumir a posição para liderar um turnaround na varejista centenária.&nbsp; O CFO Ernane Abrahão, que entrou na empresa junto com Pimentel, assumiu em seu lugar."
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Cade aprova compra da Medley pela EMS em negócio de R$ 3,2 bilhões",
-   "url": "https://investnews.com.br/negocios/cade-aprova-compra-da-medley-pela-ems-em-negocio-de-r-32-bilhoes/",
-   "publicado": "2026-12-16T15:09:05+00:00",
-   "tickers": [],
-   "resumo": "Aquisição eleva a fatia do grupo para cerca de 30% do mercado brasileiro de genéricos"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Comprar na baixa: tombo do Bitcoin mais que dobra número de compradores em exchange brasileira",
    "url": "https://valorinveste.globo.com/mercados/cripto/noticia/2026/12/16/comprar-na-baixa-tombo-do-bitcoin-mais-que-dobra-numero-de-compradores-em-exchange-brasileira.ghtml",
    "publicado": "2026-12-16T14:00:00+00:00",
    "tickers": [],
    "resumo": "Não foi apenas por meio da bolsa que os investidores brasileiros aproveitaram a derrocada dos preços do Bitcoin (BTC) para ir às compras. Levantamento do Mercado Bitcoin (MB) mostra que, nos primeiros dias de dezembro, quando a principal representante do mercado de criptoativos p"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Tesouro Direto: taxas sobem e títulos longos têm maiores altas",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-alta-renda-longo-16122026/",
-   "publicado": "2026-12-16T12:43:42+00:00",
-   "tickers": [],
-   "resumo": "Prefixados e papéis ligados à inflação pagam mais nesta quarta (16), com alta de poucos centésimos. Veja quanto isso pesa no bolso e confira a tabela completa."
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "WEG altera grupo de controle da companhia e tira parte dos herdeiros do comando",
-   "url": "https://investnews.com.br/negocios/weg-reformula-grupo-de-controle/",
-   "publicado": "2026-12-16T12:04:34+00:00",
-   "tickers": [],
-   "resumo": "Mudança mantém a WPA, holding das famílias fundadoras, com 50,1% das ações e reflete revisão dos critérios de governança"
   },
   {
    "fonte": "Valor Investe",
@@ -668,14 +730,6 @@
    "publicado": "2026-12-16T11:20:06+00:00",
    "tickers": [],
    "resumo": "O Valor publica nesta quinta a edição mais recente do Guia de Fundos. É um suplemento encartado no jornal, feito desde novembro de 2019 no formato atual e que tem por objetivo oferecer ao leitor um panorama do setor de gestão de recursos.\nNo Brasil, ao longo do tempo, os fundos d"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Por que o Mercado Bitcoin não conseguiu autorização para operar na Europa?",
-   "url": "https://investnews.com.br/investimentos/por-que-a-exchange-mercado-bitcoin-nao-conseguiu-autorizacao-para-operar-na-europa/",
-   "publicado": "2026-12-16T10:52:04+00:00",
-   "tickers": [],
-   "resumo": "O regulador português considerou o novo pedido de autorização incompleto"
   },
   {
    "fonte": "Valor Investe",
@@ -742,22 +796,6 @@
    "publicado": "2026-12-15T19:39:00+00:00",
    "tickers": [],
    "resumo": "O diretor do filme Cidade de Deus, Fernando Meirelles, vai contar a história da outra Cidade de Deus — a de Osasco, onde fica a icônica sede do Bradesco. O cineasta foi escolhido pela Fundação Bradesco para produzir um curta-metragem em comemoração aos 70 anos da instituição cria"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "AstraZeneca aposta US$ 11 bilhões em remédio contra obesidade rara",
-   "url": "https://braziljournal.com/astrazeneca-aposta-us-11-bilhoes-em-remedio-contra-obesidade-rara",
-   "publicado": "2026-12-15T18:56:00+00:00",
-   "tickers": [],
-   "resumo": "A britânica AstraZeneca fechou a compra da biotech americana Rhythm Pharmaceuticals por US$ 11,2 bi – uma aposta no desenvolvimento de medicamentos contra doenças metabólicas raras e certos tipos de obesidade. A Rhythm, com sede em Boston, possui atualmente um único medicamento n"
-  },
-  {
-   "fonte": "Brazil Journal",
-   "titulo": "Ecopetrol entra na corrida pelo petróleo (e gás) da Venezuela",
-   "url": "https://braziljournal.com/ecopetrol-entra-na-corrida-pelo-petroleo-e-gas-da-venezuela",
-   "publicado": "2026-12-15T17:06:00+00:00",
-   "tickers": [],
-   "resumo": "A Ecopetrol se juntou ao cada vez maior grupo de empresas à caça de negócios na indústria de petróleo da Venezuela desde que Nicolás Maduro foi expelido do poder pelos Estados Unidos. A estatal colombiana, que passou por mudanças no comando desde a posse do novo presidente do paí"
   },
   {
    "fonte": "Valor Investe",
@@ -865,54 +903,6 @@
    "publicado": "2026-12-14T17:32:59+00:00",
    "tickers": [],
    "resumo": "Quem está planejando uma viagem ao exterior e precisa tirar ou renovar o passaporte conta, a partir desta segunda-feira (14), com uma novidade que promete facilitar a solicitação do documento. A Polícia Federal (PF) lançou um novo formulário eletrônico integrado à plataforma Gov."
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Sair das dívidas, economizar ou investir: qual a meta financeira dos brasileiros para 2027",
-   "url": "https://valorinveste.globo.com/objetivo/organize-as-contas/noticia/2026/12/14/sair-das-dividas-economizar-ou-investir-qual-a-meta-financeira-dos-brasileiros-para-2027.ghtml",
-   "publicado": "2026-12-14T12:00:01+00:00",
-   "tickers": [],
-   "resumo": "Antes de realizar novos sonhos, boa parte dos brasileiros quer resolver antigas pendências financeiras. Limpar o nome e quitar ou negociar dívidas são as principais metas para 2027 de 39% dos consumidores entrevistados em pesquisa realizada pela Serasa em parceria com o instituto"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Ajuste Lulu Santos",
-   "url": "https://valorinveste.globo.com/blogs/alexandre-espirito-santo/coluna/ajuste-lulu-santos.ghtml",
-   "publicado": "2026-12-14T09:34:43+00:00",
-   "tickers": [],
-   "resumo": "No início do ano, meu médico diagnosticou que eu estava com pré-diabetes e decidiu que era preciso agir rapidamente. Para tanto, prescreveu dieta, exercícios físicos e semaglutida. Inicialmente, a dosagem do medicamento seria de 3 mg, passando, algum tempo depois, para 7 mg e, ma"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Vale-alimentação dura mais, mas trabalhador gasta menos a cada compra",
-   "url": "https://valorinveste.globo.com/objetivo/organize-as-contas/noticia/2026/12/14/vale-alimentacao-dura-mais-mas-trabalhador-gasta-menos-a-cada-compra.ghtml",
-   "publicado": "2026-12-14T09:10:00+00:00",
-   "tickers": [],
-   "resumo": "Os trabalhadores brasileiros estão fazendo compras de menor valor e aumentando o intervalo entre as utilizações do vale-alimentação. Com isso, o saldo do benefício passou a durar mais ao longo do mês, embora seu poder de compra continue pressionado pelo preço dos alimentos. É o q"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Ações de IA, criptos e outros investimentos exigem cautela em 2027, alerta FGV",
-   "url": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/14/acoes-de-ia-criptos-e-outros-investimentos-exigem-cautela-em-2027-alerta-fgv.ghtml",
-   "publicado": "2026-12-14T09:00:02+00:00",
-   "tickers": [],
-   "resumo": "O ambiente em 2027 será favorável para os investimentos de renda fixa no Brasil e no exterior, mas difícil para as aplicações de maior risco como um todo. As ações das companhias de inteligência artificial, as favoritas de parte dos profissionais do mercado, demandarão muita sele"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Mega-Sena sorteia prêmio estimado em R$ 12 milhões no domingo; veja até que horas pode apostar",
-   "url": "https://valorinveste.globo.com/loterias/noticia/2026/12/12/mega-sena-3098-sorteio-domingo-veja-ate-que-horas-pode-apostar.ghtml",
-   "publicado": "2026-12-12T03:00:00+00:00",
-   "tickers": [],
-   "resumo": "A Mega-Sena 3098 vai sortear um prêmio estimado em R$ 12 milhões no domingo (13), a partir das 11h (horário de Brasília), em São Paulo.\nVEJA TAMBÉM: \n- Os números mais sorteados na história Mega-Sena\n- Prêmio da Mega da Virada 2026 pode passar de R$ 1 bilhão\nAs apostas podem ser "
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Imposto de 5% em fundos imobiliários e Fiagros: o que acontece com os dividendos a partir de 2027?",
-   "url": "https://valorinveste.globo.com/produtos/fundos-imobiliarios/noticia/2026/12/11/imposto-de-5percent-em-fundos-imobiliarios-e-fiagros-o-que-acontece-com-os-dividendos-a-partir-de-2027.ghtml",
-   "publicado": "2026-12-11T19:24:50+00:00",
-   "tickers": [],
-   "resumo": "A aprovação do projeto de lei do ajuste fiscal pelo Congresso, concluída na madrugada desta sexta-feira (11), trouxe uma novidade importante para quem investe em fundos imobiliários (FIIs) e fundos do agronegócio (Fiagros). A partir de 2027, os rendimentos obtidos por essas carte"
   }
  ]
 }
