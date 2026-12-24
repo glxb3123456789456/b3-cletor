@@ -3,33 +3,270 @@
  "itens": 105,
  "dados": [
   {
-   "fonte": "Suno Noticias",
-   "titulo": "HGRU11 adquire prédio no Rio e amplia diversificação setorial",
-   "url": "https://www.suno.com.br/noticias/hgru11-compra-predio-no-rio-de-janeiro/",
-   "publicado": "2026-12-23T23:59:07+00:00",
-   "tickers": [
-    "HGRU11",
-    "RDOR3"
-   ],
-   "resumo": "HGRU11 adquire prédio no Rio e amplia diversificação setorialO HGRU11 (Pátria Renda Urbana) concluiu nesta quarta-feira (23) a compra do Edifício Standard Building, no centro do Rio de Janeiro, por R$ 79,3 milhões, marcando a entrada do fundo no segmento de saúde. O imóvel está t"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Fundo imobiliário corrige erro e reduz cotas em nova emissão",
-   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-corrige-erro-emissao-cotas/",
-   "publicado": "2026-12-23T22:56:08+00:00",
-   "tickers": [
-    "GANT11"
-   ],
-   "resumo": "Fundo imobiliário corrige erro e reduz cotas em nova emissãoO fundo imobiliário GANT11 (Melo Alves Fundo de Investimento Imobiliário) comunicou nesta quarta-feira (23) uma segunda alteração em sua oferta de cotas, de até R$ 10 milhões, após identificar um erro no cálculo de integ"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "IFIX sobe 1,85% na véspera do Natal e acumula 4,56% na semana",
-   "url": "https://www.suno.com.br/noticias/ifix-fecha-alta-antes-natal-fiis/",
-   "publicado": "2026-12-23T22:35:14+00:00",
+   "fonte": "Valor Investe",
+   "titulo": "Salário mínimo sobe para R$ 1.743 em 2027; veja os impactos no bolso",
+   "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/noticia/2026/12/24/salario-minimo-sobe-para-r-1743-em-2027-veja-os-impactos-no-bolso.ghtml",
+   "publicado": "2026-12-24T15:54:02+00:00",
    "tickers": [],
-   "resumo": "IFIX sobe 1,85% na véspera do Natal e acumula 4,56% na semanaO IFIX, principal índice de fundos imobiliários da B3, fechou nesta quarta-feira (23) aos 3.626,87 pontos, com alta de 1,85%, no último pregão antes do feriado de Natal. O avanço consolidou uma valorização semanal de 4,"
+   "resumo": "O salário mínimo brasileiro passará de R$ 1.621 para R$ 1.743 a partir de 1º de janeiro de 2027, um aumento de R$ 122, ou 7,53%. O decreto que estabelece o novo piso nacional foi publicado pela Presidência da República em edição extra do Diário Oficial da União (DOU) nesta quarta"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Conselho da Equatorial (EQTL3) aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição",
+   "url": "https://www.moneytimes.com.br/conselho-da-equatorial-aprova-investimento-de-r32-bi-do-itau-em-subsidiaria-de-distribuicao/",
+   "publicado": "2026-12-24T14:54:46+00:00",
+   "tickers": [
+    "EQTL3"
+   ],
+   "resumo": "O conselho de administração da Equatorial (EQTL3) aprovou acordo que prevê investimento de R$ 3,2 bilhões do Itaú Unibanco na Equatorial Distribuição, conforme a ata da reunião realizada na quarta-feira. Pelo acordo, o Itaú subscreverá 799.585.007 ações preferenciais classe &#822"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Quem é Jack Rocha, futura ministra da Igualdade Racial?",
+   "url": "https://www.moneytimes.com.br/quem-e-jack-rocha-futura-ministra-da-igualdade-racial/",
+   "publicado": "2026-12-24T14:50:00+00:00",
+   "tickers": [],
+   "resumo": "Anunciada como Ministra da Igualdade Racial para o quarto mandato do presidente Luís Inácio Lula da Silva, Jackeline Rocha (PT-ES), de 43 anos de idade, foi a deputada federal mais votada pelo Espírito Santo e teve presença de destaque em pautas de repercussão nacional na Câmara "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Lula assina decreto que fixa salário mínimo de 2027 em R$ 1.743; veja o que muda",
+   "url": "https://investnews.com.br/economia/lula-salario-minimo-r-1-743-novo-valor/",
+   "publicado": "2026-12-24T14:41:26+00:00",
+   "tickers": [],
+   "resumo": "O novo valor do salário mínimo define quanto recebem os aposentados no piso do INSS, a menor parcela do seguro-desemprego e o valor máximo do abono salarial"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Fundo RBRP11 perde prédio no Rio e tem prejuízo contábil",
+   "url": "https://www.suno.com.br/noticias/rbrp11-fundo-perde-imovel-desapropriacao-rio/",
+   "publicado": "2026-12-24T14:40:07+00:00",
+   "tickers": [
+    "RBRP11"
+   ],
+   "resumo": "Fundo RBRP11 perde prédio no Rio e tem prejuízo contábilO RBRP11 (Pátria Properties) confirmou nesta quarta-feira (23) a desapropriação amigável do Edifício Pátio Mauá, na região portuária do Rio de Janeiro, em operação de R$ 46,82 milhões. A medida, formalizada com o governo est"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Como a falta de mão de obra nas lavouras do Brasil está encarecendo os alimentos no exterior",
+   "url": "https://investnews.com.br/the-wall-street-journal/como-a-falta-de-mao-de-obra-nas-lavouras-do-brasil-esta-encarecendo-os-alimentos-no-exterior/",
+   "publicado": "2026-12-24T14:35:17+00:00",
+   "tickers": [],
+   "resumo": "Em pesquisa com produtores brasileiros, 95% relataram dificuldade para contratar no campo"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "PRIO (PRIO3) abre o cofre: R$ 1,15 bilhão em dividendos e recompra de até 10% das ações",
+   "url": "https://www.suno.com.br/noticias/prio-prio3-dividendos-recompra-acoes-2027/",
+   "publicado": "2026-12-24T14:30:15+00:00",
+   "tickers": [
+    "PRIO3"
+   ],
+   "resumo": "PRIO (PRIO3) abre o cofre: R$ 1,15 bilhão em dividendos e recompra de até 10% das açõesA PRIO (PRIO3) resolveu encerrar 2026 com dinheiro no bolso dos acionistas. A petroleira anunciou, na noite de quarta-feira (23), a distribuição de R$ 1,15 bilhão em dividendos, além de um novo"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Com dívida de quase R$ 45 bilhões, CSN (CSNA3) fecha negócio bilionário para aliviar as contas",
+   "url": "https://www.suno.com.br/noticias/csn-csna3-venda-usina-alemanha/",
+   "publicado": "2026-12-24T14:30:11+00:00",
+   "tickers": [
+    "CSNA3"
+   ],
+   "resumo": "Com dívida de quase R$ 45 bilhões, CSN (CSNA3) fecha negócio bilionário para aliviar as contas Em meio aos esforços para colocar suas contas em ordem, a Companhia Siderúrgica Nacional, CSN (CSNA3), avançou em mais uma etapa de seu plano de venda de ativos. A companhia anunciou, n"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Governo oficializa prorrogação por mais 60 dias do imposto de 12% sobre exportações de petróleo",
+   "url": "https://www.moneytimes.com.br/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/",
+   "publicado": "2026-12-24T14:30:00+00:00",
+   "tickers": [],
+   "resumo": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex) prorrogou por mais 60 dias a cobrança de Imposto de Exportação de 12% sobre as vendas externas de petróleo bruto. Com isso, a alíquota, que venceria em 31 de dezembro deste ano, continuará em vigor a partir de 1º"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Veja os principais lançamentos de ETFs de 2026",
+   "url": "https://www.suno.com.br/noticias/principais-lancamentos-de-etfs-2026-fs/",
+   "publicado": "2026-12-24T14:10:10+00:00",
+   "tickers": [],
+   "resumo": "Veja os principais lançamentos de ETFs de 2026Quatro gestoras colocaram ao menos 42 novos ETFs em negociação na B3 em 2026: 18 da XP Asset, 10 da Investo, 7 da Itaú Asset e 7 da Buena Vista Capital. O levantamento considera os fundos já negociados até esta quarta-feira (23). Entr"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Petrobras (PETR4): Plataforma P-79, do pré-sal, atinge topo de produção dois meses antes do esperado",
+   "url": "https://www.moneytimes.com.br/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses/",
+   "publicado": "2026-12-24T14:06:53+00:00",
+   "tickers": [
+    "PETR4"
+   ],
+   "resumo": "A Petrobras (PETR4) informou nesta quinta-feira que a plataforma P-79, instalada no campo de Búzios, no pré-sal da Bacia de Santos, atingiu na véspera a marca de 180 mil barris de petróleo por dia, correspondente à capacidade nominal da unidade. De acordo com o comunicado da esta"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Europa: bolsas fecham em alta com bancos e tech em sessão de baixa liquidez na véspera de Natal",
+   "url": "https://www.moneytimes.com.br/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
+   "publicado": "2026-12-24T14:04:02+00:00",
+   "tickers": [],
+   "resumo": "As bolsas da Europa fecharam em alta nesta quinta-feira, 24, estendendo a sequência de ganhos, impulsionadas pelos setores bancário e de tecnologia, em pregão reduzido por causa do feriado de Natal. O apetite por risco também foi favorecido pela queda nos preços do petróleo, que "
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Ibovespa sobe, mas sua carteira cai? Entenda o que está por trás dessa diferença",
+   "url": "https://www.suno.com.br/noticias/ibovespa-sobe-carteira-cai-entenda/",
+   "publicado": "2026-12-24T14:02:13+00:00",
+   "tickers": [],
+   "resumo": "Ibovespa sobe, mas sua carteira cai? Entenda o que está por trás dessa diferençaO noticiário anuncia mais um dia de alta na Bolsa, mas, ao abrir o aplicativo da corretora, o investidor encontra sua carteira no vermelho. Parece contraditório, mas não é. O Ibovespa pode subir enqua"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Como a crise da Braskem pesou na decisão de encarecer a resina dos EUA e do Canadá",
+   "url": "https://investnews.com.br/negocios/como-a-crise-da-braskem-pesou-na-decisao-de-encarecer-a-resina-dos-eua-e-do-canada/",
+   "publicado": "2026-12-24T13:51:53+00:00",
+   "tickers": [],
+   "resumo": "A sobretaxa pode chegar a US$ 711 por tonelada, e a indústria do plástico estima impacto bilionário"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Por que Cuba ainda poderia resistir a uma invasão dos EUA",
+   "url": "https://investnews.com.br/economia/por-que-cuba-ainda-poderia-resistir-a-uma-invasao-dos-eua/",
+   "publicado": "2026-12-24T13:36:40+00:00",
+   "tickers": [],
+   "resumo": "Cerca de 1 milhão de paramilitares e milicianos seriam mobilizados para a guerrilha, diz especialista"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Bessent anuncia que EUA e China concordaram em estender trégua comercial de Busan por 6 meses",
+   "url": "https://www.moneytimes.com.br/bessent-anuncia-que-eua-e-china-concordaram-em-estender-tregua-comercial-de-busan-por-6-meses/",
+   "publicado": "2026-12-24T13:30:00+00:00",
+   "tickers": [],
+   "resumo": "O secretário do Tesouro dos EUA, Scott Bessent, disse nesta quarta-feira, 23, que os Estados Unidos e a China concordaram em estender os compromissos do &#8220;acordo de Busan&#8221; até 10 de julho de 2027, uma trégua comercial de tarifas firmada entre os Estados Unidos e a Chin"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "China ameaça fechar a torneira das terras raras e Brasil pode sair ganhando, dizem analistas",
+   "url": "https://www.suno.com.br/noticias/terras-raras-china-eua-brasil/",
+   "publicado": "2026-12-24T13:27:53+00:00",
+   "tickers": [],
+   "resumo": "China ameaça fechar a torneira das terras raras e Brasil pode sair ganhando, dizem analistasEnquanto os Estados Unidos tentam limitar o acesso da China aos chips de inteligência artificial (IA), Pequim tem uma carta na manga: as terras raras. O país estuda ampliar as restrições à"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Governo confirma valor do salário mínimo de 2027",
+   "url": "https://www.moneytimes.com.br/governo-confirma-valor-do-salario-minimo-de-2027/",
+   "publicado": "2026-12-24T13:20:21+00:00",
+   "tickers": [],
+   "resumo": "O presidente Luiz Inácio Lula da Silva oficializou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027. O valor foi estabelecido pelo decreto 13.219 de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União (DOU). O reajuste é de R$ 122, ou 7,53% "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "O jogo pesado da Nike: como uma liga juvenil custou o contrato de Durant e fez LeBron recuar",
+   "url": "https://investnews.com.br/negocios/o-jogo-pesado-da-nike-como-uma-liga-juvenil-custou-o-contrato-de-durant-e-fez-lebron-recuar/",
+   "publicado": "2026-12-24T13:15:16+00:00",
+   "tickers": [],
+   "resumo": "A Futures Basketball League estreia em abril e disputa com a Nike os talentos do basquete de base dos Estados Unidos"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Quanto você investiu?",
+   "url": "https://valorinveste.globo.com/blogs/vera-rita-de-mello-ferreira/coluna/quanto-voce-investiu.ghtml",
+   "publicado": "2026-12-24T13:02:06+00:00",
+   "tickers": [],
+   "resumo": "- é Natal!\n- e que presente você está dando para você mesma/o?\n- tomara que tenha sobrado algum para se presentear...\n- eu não falo no vídeo, mas também vale presentes para si que não envolvam dinheiro, como noite/s bem dormida/s, caminhada em área verde, brincar com as crianças "
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
+   "url": "https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/",
+   "publicado": "2026-12-24T13:00:34+00:00",
+   "tickers": [],
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) iniciará seu quarto mandato sob um cenário de maior desconfiança da população. Pesquisa Datafolha divulgada nesta quarta-feira, 23, mostra que 35% dos entrevistados projetam uma gestão ruim ou péssima a partir de janeiro de 2027. Apesar"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "O que é JCP e como funciona o pagamento aos acionistas?",
+   "url": "https://www.suno.com.br/noticias/o-que-e-jcp-pagamento-acionistas/",
+   "publicado": "2026-12-24T13:00:14+00:00",
+   "tickers": [],
+   "resumo": "O que é JCP e como funciona o pagamento aos acionistas?Quem investe em ações já deve ter visto, na lista de proventos, a sigla JCP ao lado dos dividendos. Os juros sobre capital próprio são uma maneira de a empresa devolver parte do resultado a seus sócios, mas com regras e impos"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Itaúsa (ITSA4): como foi o desempenho em 2026 e o que esperar para 2027",
+   "url": "https://www.suno.com.br/noticias/itausa-itsa4-desempenho-2026-2027-81226/",
+   "publicado": "2026-12-24T13:00:12+00:00",
+   "tickers": [
+    "ITSA4"
+   ],
+   "resumo": "Itaúsa (ITSA4): como foi o desempenho em 2026 e o que esperar para 2027A Itaúsa (ITSA4) chega ao fim de 2026 com crescimento de lucro e recorde no resultado recorrente. No terceiro trimestre, a holding registrou lucro líquido recorrente de R$ 5,06 bilhões, alta de 25% na comparaç"
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "RZAG11 aprova emissão milionária e muda regras de investimento",
+   "url": "https://www.suno.com.br/noticias/rzag11-aprova-emissao-fiagro-diversificacao/",
+   "publicado": "2026-12-24T12:55:12+00:00",
+   "tickers": [
+    "RZAG11"
+   ],
+   "resumo": "RZAG11 aprova emissão milionária e muda regras de investimentoOs cotistas do RZAG11 (Riza Agro) aprovaram, em assembleia extraordinária realizada em 21 de dezembro, a quarta emissão de cotas do fundo, no valor de até R$ 103,7 milhões. A consulta formal contou com a participação d"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Câmara do DF aprova projeto que cria empresa estatal para socorrer BRB",
+   "url": "https://www.moneytimes.com.br/cldf-aprova-em-2o-turno-projeto-que-cria-empresa-para-socorrer-brb-com-17-votos-favoraveis/",
+   "publicado": "2026-12-24T12:30:00+00:00",
+   "tickers": [],
+   "resumo": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou, em segundo turno, o projeto de lei enviado pelo governo de Celina Leão (PP) que autoriza a criação de uma empresa pública distrital para assumir, administrar e liquidar obrigações relacionadas aos depósitos judiciais, depós"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Mega da Virada: confira prazos para apostas e data do sorteio de R$ 1 bilhão",
+   "url": "https://valorinveste.globo.com/loterias/noticia/2026/12/24/mega-da-virada-confira-prazos-para-apostas-e-data-do-sorteio-de-r-1-bilhao.ghtml",
+   "publicado": "2026-12-24T12:19:57+00:00",
+   "tickers": [],
+   "resumo": "Quem está de olho no prêmio bilionário da Mega da Virada precisa ficar atento ao calendário deste ano. O tradicional sorteio de fim de ano da Mega-Sena não será realizado em 31 de dezembro, mas em 1º de janeiro de 2027, às 11h (horário de Brasília), segundo a Caixa. A estimativa "
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Bolsa de Valores não abre hoje (24); veja quando a B3 volta a funcionar",
+   "url": "https://www.suno.com.br/noticias/bolsa-de-valores-natal-funcionamento/",
+   "publicado": "2026-12-24T12:15:13+00:00",
+   "tickers": [],
+   "resumo": "Bolsa de Valores não abre hoje (24); veja quando a B3 volta a funcionarO mercado financeiro brasileiro também entra em clima de Natal. A Bolsa de Valores não terá pregão nesta quinta-feira (24), véspera do feriado, e os investidores precisarão esperar até segunda-feira (28) para "
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips",
+   "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
+   "publicado": "2026-12-24T11:55:22+00:00",
+   "tickers": [],
+   "resumo": "As bolsas da Ásia fecharam em alta generalizada nesta quinta-feira, 24, impulsionadas pela expectativa de que o presidente dos EUA, Donald Trump, vete um projeto de lei que restringiria as exportações de chips avançados e equipamentos de fabricação. Prolongamento do acordo comerc"
+  },
+  {
+   "fonte": "Valor Investe",
+   "titulo": "Tem papéis do Santander (SANB11)? Entenda a oferta de troca de papéis",
+   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/24/tem-papeis-do-santander-sanb11-entenda-a-oferta-de-troca-de-papeis.ghtml",
+   "publicado": "2026-12-24T11:00:00+00:00",
+   "tickers": [
+    "SANB11",
+    "SANB3",
+    "SANB4"
+   ],
+   "resumo": "Quem investe em ações ou units do Santander Brasil (SANB11) terá a oportunidade de trocar seus papéis por certificados de ações do grupo espanhol que controla o banco. O Santander lançou nesta quarta-feira (23) uma oferta pública voluntária de permuta de ações, cujo leilão será r"
+  },
+  {
+   "fonte": "Brazil Journal",
+   "titulo": "Neste Natal, celebrar os nossos velhos",
+   "url": "https://braziljournal.com/neste-natal-celebrar-os-nossos-velhos",
+   "publicado": "2026-12-24T09:50:00+00:00",
+   "tickers": [],
+   "resumo": "A maior vítima desta revolução tecnológica são os velhos. Desde o início da humanidade, os mais antigos de cada comunidade sempre ocuparam o lugar importante, pois carregavam consigo a História."
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "O PlayStation a R$ 5 mil deixa claro: a era da tecnologia barata chegou ao fim",
+   "url": "https://investnews.com.br/the-wall-street-journal/a-era-da-tecnologia-barata-chegou-ao-fim-e-a-ia-e-apenas-parte-da-historia/",
+   "publicado": "2026-12-24T08:07:00+00:00",
+   "tickers": [],
+   "resumo": "Além da IA, limites na fabricação de chips e escassez de memória encarecem notebooks, celulares e consoles"
   },
   {
    "fonte": "InvestNews",
@@ -40,82 +277,6 @@
    "resumo": "Na B3, há nove ETFs com exposição exclusiva ao preço da cripto; veja as diferenças entre esses fundos e a compra direta"
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "Presidente Lula assina decreto de indulto de Natal, que exclui crimes contra a democracia",
-   "url": "https://www.suno.com.br/noticias/presidente-lula-assina-decreto-de-indulto-de-natal-que-exclui-crimes-contra-a-democracia/",
-   "publicado": "2026-12-23T22:10:00+00:00",
-   "tickers": [],
-   "resumo": "Presidente Lula assina decreto de indulto de Natal, que exclui crimes contra a democraciaO presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no Diário Oficial da União (DOU) desta quarta-feira (23), concede perdão ou redução de p"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Ibovespa sobe 0,63% com nova equipe econômica e fecha semana curta em alta",
-   "url": "https://www.suno.com.br/noticias/ibovespa-alta-natal-equipe-economica-trabuco/",
-   "publicado": "2026-12-23T21:57:06+00:00",
-   "tickers": [],
-   "resumo": "Ibovespa sobe 0,63% com nova equipe econômica e fecha semana curta em altaO Ibovespa encerrou esta quarta-feira (23) em alta de 0,63%, aos 166.987,43 pontos, impulsionado pelo anúncio da nova equipe econômica do governo federal e pelo desempenho positivo das bolsas norte-american"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
-   "url": "https://www.suno.com.br/noticias/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade/",
-   "publicado": "2026-12-23T21:42:00+00:00",
-   "tickers": [],
-   "resumo": "Prefeito do Rio sanciona taxa do turismo na cidadeOs visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fome"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-   "url": "https://www.suno.com.br/noticias/previa-da-inflacao-acelera-em-dezembro-e-faz-ano-fechar-em-508/",
-   "publicado": "2026-12-23T21:39:37+00:00",
-   "tickers": [],
-   "resumo": "Inflação. Fonte: iStockA prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram divu"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Prio (PRIO3) pagará R$ 1,15 bilhão em dividendos e vai recomprar até 10% das ações; veja quem tem direito",
-   "url": "https://www.moneytimes.com.br/prio-prio3-pagara-r-115-bilhao-em-dividendos-e-vai-recomprar-ate-10-das-acoes-veja-quem-tem-direito/",
-   "publicado": "2026-12-23T21:38:28+00:00",
-   "tickers": [
-    "PRIO3"
-   ],
-   "resumo": "A Prio (PRIO3) preparou um verdadeiro combo de fim de ano para os investidores. A petroleira anunciou nesta quarta-feira (23) a distribuição de R$ 1,15 bilhão em dividendos, além de um novo programa de recompra de ações que poderá alcançar até 10% dos papéis em circulação. As med"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Grupo Santa Fé, de grãos e pecuária de corte, pede recuperação judicial",
-   "url": "https://www.suno.com.br/noticias/grupo-santa-fe-de-graos-e-pecuaria-de-corte-pede-recuperacao-judicial/",
-   "publicado": "2026-12-23T21:36:48+00:00",
-   "tickers": [],
-   "resumo": "Foto: Licia Rubinstein/Agência IBGE NotíciasO Grupo Santa Fé, conglomerado agropecuário controlado pela família Merola, em Goiás, pediu recuperação judicial após o agravamento de sua situação financeira. Com atuação na produção de grãos e na pecuária de corte, o grupo tem origem "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito",
-   "url": "https://www.moneytimes.com.br/cury-cury3-anuncia-r-120-milhoes-em-dividendos-veja-quem-tem-direito/",
-   "publicado": "2026-12-23T21:34:36+00:00",
-   "tickers": [
-    "CURY3"
-   ],
-   "resumo": "A Cury (CURY3) anunciou nesta quarta-feira (23) a distribuição de R$ 120 milhões em dividendos intercalares, conforme decisão aprovada pelo conselho de administração da companhia. O montante corresponde a R$ 0,3922410869 por ação ordinária, desconsiderando os papéis mantidos em t"
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "PF indicia Paulo Guedes por participação em pirâmide financeira com criptomoedas",
-   "url": "https://www.suno.com.br/noticias/pf-indicia-paulo-guedes-por-participacao-em-piramide-financeira-com-criptomoedas/",
-   "publicado": "2026-12-23T21:31:17+00:00",
-   "tickers": [],
-   "resumo": "PF indicia Paulo Guedes por participação em pirâmide financeira com criptomoedasA Polícia Federal (PF) no Paraná indiciou nesta quarta-feira (23) o ex-ministro da Economia Paulo Guedes pelo crime de oferta irregular de valores mobiliários no âmbito da Operação Iznop. A investigaç"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Fachin diz que extremistas planejavam provocar guerra civil, incendiar STF e matar ministros",
-   "url": "https://www.moneytimes.com.br/fachin-diz-que-extremistas-planejavam-provocar-guerra-civil-incendiar-stf-e-matar-ministros/",
-   "publicado": "2026-12-23T21:27:41+00:00",
-   "tickers": [],
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, enviou nesta quarta-feira (23) uma mensagem simultânea a todos os seus colegas da Corte informando detalhes da Operação Ante Impetum, da Polícia Civil do Distrito Federal e da Agência Brasileira de Inteligênci"
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "Com o novo imposto sobre LCIs, que taxas você deve buscar agora? A IA faz a conta",
    "url": "https://investnews.com.br/investimentos/lci-ou-cdb-imposto-5-por-cento-ia/",
@@ -124,78 +285,12 @@
    "resumo": "Série IA para Investir mostra como usar o ChatGPT para comparar LCIs e CDBs considerando o prazo e a nova taxa sobre títulos antes isentos"
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Petróleo cai 3% após Trump descartar ação militar imediata contra Irã",
-   "url": "https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/",
-   "publicado": "2026-12-23T21:25:02+00:00",
-   "tickers": [],
-   "resumo": "Os preços do petróleo fecharam com queda de mais de 3% nesta quarta-feira (23), depois que o presidente dos Estados Unidos, Donald Trump, afirmou que não há planos de ação militar contra o Irã no momento. A valorização do dólar e o aumento nos estoques de petróleo dos EUA também "
-  },
-  {
-   "fonte": "Suno Noticias",
-   "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-   "url": "https://www.suno.com.br/noticias/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda/",
-   "publicado": "2026-12-23T21:23:55+00:00",
-   "tickers": [],
-   "resumo": "Trabuco anuncia equipe econômica do Ministério da FazendaO futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição reúne profissionais co"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64",
-   "url": "https://www.moneytimes.com.br/ibovespa-23-12-26-lils/",
-   "publicado": "2026-12-23T21:22:58+00:00",
-   "tickers": [],
-   "resumo": "Mesmo com a liquidez limitada, o Ibovespa (IBOV) ganhou fôlego e fechou em tom positivo em dia movimentado por definição de equipe econômica, prévia de inflação e recuperação de Wall Street. Nesta quarta-feira (23), o principal índice da bolsa brasileira terminou as negociações c"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
-   "url": "https://www.moneytimes.com.br/wall-23-12-26-lils/",
-   "publicado": "2026-12-23T21:04:22+00:00",
-   "tickers": [],
-   "resumo": "Os índices de Wall Street terminaram o pregão desta quarta-feira (23) no azul, impulsionada pela recuperação do setor de tecnologia e retomada da alta de fim de ano. Dados de inflação e atividade econômica ficaram em segundo plano. Em destaque, as ações da Nvidia (NVDA) tiveram g"
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "Como saber se o aluguel dos seus imóveis vai exigir nota fiscal em 2027",
    "url": "https://investnews.com.br/economia/aluguel-imoveis-nota-fiscal-2027/",
    "publicado": "2026-12-23T20:32:14+00:00",
    "tickers": [],
    "resumo": "Na prática, o proprietário terá de se inscrever no CNPJ e emitir nota fiscal a cada aluguel recebido, a partir de 1º de  março"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Datafolha: Lula 3 encerra com 36% de ótimo/bom, 38% de ruim/péssimo e 25% de regular",
-   "url": "https://www.moneytimes.com.br/datafolha-lula-3-encerra-com-36-de-otimo-bom-38-de-ruim-pessimo-e-25-de-regular/",
-   "publicado": "2026-12-23T20:17:21+00:00",
-   "tickers": [],
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) encerra seu terceiro mandato com a pior avaliação entre os términos de suas três gestões, segundo pesquisa Datafolha divulgada nesta quarta-feira, 23. O governo é considerado ótimo ou bom por 36% dos entrevistados, enquanto 38% o classi"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Lula publica indulto de Natal e exclui condenados pelo 8 de janeiro",
-   "url": "https://www.moneytimes.com.br/lula-publica-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro/",
-   "publicado": "2026-12-23T20:14:13+00:00",
-   "tickers": [],
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) publicou nesta quarta-feira, 23, o decreto que concede o indulto de Natal deste ano. A norma exclui do rol de beneficiados os presos que foram condenados pelos atos golpistas de 8 de janeiro de 2023. Entre eles está o ex-presidente Jair"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco",
-   "url": "https://www.moneytimes.com.br/dolar-23-12-26-lils/",
-   "publicado": "2026-12-23T20:03:47+00:00",
-   "tickers": [],
-   "resumo": "O dólar encerrou a semana encurtada pelo Natal em dupla queda. Nesta quarta-feira (23), a divisa encerrou a R$ 5,6476, com leve queda de 0,10%, no mercado à vista. A moeda destoou do desempenho do dólar global. Por volta de 17h (horário de Brasília), o DXY, indicador que compara "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Acionistas da Azzas 2154 (AZZA3) aprovam cisão da Soma",
-   "url": "https://www.moneytimes.com.br/acionistas-da-azzas-2154-aprovam-cisao-da-soma-ffgo/",
-   "publicado": "2026-12-23T20:00:49+00:00",
-   "tickers": [
-    "AZZA3"
-   ],
-   "resumo": "Os acionistas da Azzas 2154 (AZZA3) aprovaram nesta quarta-feira (23) a reorganização societária da companhia, que prevê a divisão dos atuais negócios, de acordo com a ata da assembleia geral extraordinária divulgada pela companhia. Foi aprovada a cisão parcial do Grupo de Moda S"
   },
   {
    "fonte": "InvestNews",
@@ -534,14 +629,6 @@
    "resumo": "Agências terão expediente reduzido na véspera de Natal e não abrirão nos feriados; Pix continuará funcionando normalmente"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Com orçamento bilionário, Harry Potter será teste para o futuro da HBO",
-   "url": "https://investnews.com.br/negocios/com-orcamento-bilionario-harry-potter-sera-teste-para-o-futuro-da-hbo/",
-   "publicado": "2026-12-22T14:05:02+00:00",
-   "tickers": [],
-   "resumo": "A HBO está gastando até US$ 200 milhões para produzir os oito episódios da primeira temporada"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Seguro de carro fica mais barato: veja preços por modelo e capital",
    "url": "https://valorinveste.globo.com/produtos/seguros/noticia/2026/12/22/seguro-de-carro-fica-mais-barato-veja-precos-por-modelo-e-capital.ghtml",
@@ -558,28 +645,12 @@
    "resumo": "O Brasil conta com 10,4 milhões de mulheres à frente de seus próprios negócios, de acordo com o levantamento do Sebrae, elaborado com base nos dados da Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua), do Instituto Brasileiro de Geografia e Estatística (IBGE),"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "O plano da Casas Bahia para renegociar R$ 15,5 bilhões em dívidas",
-   "url": "https://investnews.com.br/negocios/o-plano-da-casas-bahia-para-renegociar-r-155-bilhoes-em-dividas/",
-   "publicado": "2026-12-22T12:45:33+00:00",
-   "tickers": [],
-   "resumo": "Plano prevê debêntures conversíveis em ações e exige aporte de novos recursos de credores financeiros para pagamento integral das dívidas"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Vai viajar nas férias? Veja quanto custa pegar a estrada e como evitar gastos inesperados",
    "url": "https://valorinveste.globo.com/objetivo/organize-as-contas/noticia/2026/12/22/vai-viajar-nas-ferias-veja-quanto-custa-pegar-a-estrada-e-como-evitar-gastos-inesperados.ghtml",
    "publicado": "2026-12-22T12:00:00+00:00",
    "tickers": [],
    "resumo": "As malas estão quase prontas, a hospedagem está reservada e o roteiro das férias, definido. Mas será que todos os gastos envolvidos na viagem estão contemplados no orçamento? Algumas despesas, que costumam passar despercebidas durante o planejamento, podem pesar no bolso justamen"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Bolsa terá pregão no Natal e no Ano Novo? Veja o calendário da B3",
-   "url": "https://investnews.com.br/investimentos/bolsa-tera-pregao-no-natal-e-no-ano-novo-veja-o-calendario-da-b3/",
-   "publicado": "2026-12-22T11:37:01+00:00",
-   "tickers": [],
-   "resumo": "Nas vésperas das comemorações, algumas atividades da B3 funcionarão em horários especiais"
   },
   {
    "fonte": "Valor Investe",
@@ -596,14 +667,6 @@
    "publicado": "2026-12-22T10:43:31+00:00",
    "tickers": [],
    "resumo": "Natal e Ano-Novo se aproximam. Como de costume, esta é a época em que gosto de fazer uma retrospectiva do ano que passou, especialmente das principais mudanças em leis e tributos que afetaram o patrimônio dos brasileiros. Mas, convenhamos, 2026 não foi exatamente um ano generoso "
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "O que esperar das stablecoins em 2027?",
-   "url": "https://investnews.com.br/investimentos/o-que-esperar-das-stablecoins-em-2027/",
-   "publicado": "2026-12-22T10:02:47+00:00",
-   "tickers": [],
-   "resumo": "A expectativa é que essas criptomoedas assumam um novo papel no sistema financeiro tradicional"
   },
   {
    "fonte": "Valor Investe",
@@ -628,22 +691,6 @@
    "publicado": "2026-12-22T09:50:00+00:00",
    "tickers": [],
    "resumo": "Em agosto de 2023, Alexandre Baldy – até então um advisor da BYD no Brasil – telefonou para Stella Li, a vice-presidente global da companhia, com uma proposta ousada. Baldy havia identificado uma oportunidade: a Caoa Chery – que tentava contornar uma crise que vinha desde a morte"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "O negócio mais secreto do ano da Blackstone não é uma aquisição. É um vídeo de fim de ano",
-   "url": "https://investnews.com.br/the-wall-street-journal/o-negocio-mais-secreto-do-ano-da-blackstone-nao-e-uma-aquisicao-e-um-video-de-fim-de-ano/",
-   "publicado": "2026-12-22T08:07:00+00:00",
-   "tickers": [],
-   "resumo": "Vídeo anual reúne executivos da gestora Blackstone em cenas bem-humoradas e leva meses de planejamento e gravação"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Crédito privado deve pagar mais em 2027. Entenda as oportunidades e os riscos",
-   "url": "https://investnews.com.br/investimentos/credito-privado-deve-pagar-mais-em-2027-entenda-as-oportunidades/",
-   "publicado": "2026-12-22T08:00:00+00:00",
-   "tickers": [],
-   "resumo": "Desvalorização de títulos de boas empresas também abre espaço para ganhos na renda fixa"
   },
   {
    "fonte": "Brazil Journal",
@@ -806,14 +853,6 @@
    "resumo": "Ver o último."
   },
   {
-   "fonte": "Brazil Journal",
-   "titulo": "Fernanda Gomes quer passar a vida em brancos",
-   "url": "https://braziljournal.com/fernanda-gomes-quer-passar-a-vida-em-brancos",
-   "publicado": "2026-12-20T03:10:00+00:00",
-   "tickers": [],
-   "resumo": "Dezembro é um mês barulhento. O trânsito infernal, enfeites cafonas de Natal e as chuvas do El Niño que não dão trégua. Na contramão desse caos de fim de ano (talvez do mundo), a Luisa Strina e a Fortes D’Aloia &amp; Gabriel abriram, no Rio de Janeiro, uma exposição poética de Fe"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Fundos imobiliários desbancam debêntures na captação de recursos em novembro",
    "url": "https://valorinveste.globo.com/produtos/fundos-imobiliarios/noticia/2026/12/18/fundos-imobiliarios-desbancam-debentures-na-captacao-de-recursos-em-novembro.ghtml",
@@ -836,38 +875,6 @@
    "publicado": "2026-12-18T18:23:21+00:00",
    "tickers": [],
    "resumo": "Quem pretende comprar a casa própria em 2027 pelo Minha Casa, Minha Vida (MCMV) poderá encontrar condições mais favoráveis de financiamento. O Conselho Curador do Fundo de Garantia do Tempo de Serviço (FGTS) aprovou, nesta quinta-feira (17), mudanças nas quatro faixas de renda at"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Clima extremo pode mudar hábitos de consumo e pressionar orçamento das famílias em 2027",
-   "url": "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/12/18/clima-extremo-pode-mudar-habitos-de-consumo-e-pressionar-orcamento-das-familias-em-2027.ghtml",
-   "publicado": "2026-12-18T17:28:33+00:00",
-   "tickers": [],
-   "resumo": "Dos prejuízos materiais provocados por chuvas intensas e alagamentos ao encarecimento dos alimentos em decorrência de secas severas, os efeitos dos eventos climáticos extremos sobre o bolso dos brasileiros podem exigir uma reorganização do orçamento doméstico em 2027. A necessida"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Fundos de previdência dobram em seis anos e se aproximam de R$ 2 trilhões. Vale investir?",
-   "url": "https://valorinveste.globo.com/produtos/previdencia-privada/noticia/2026/12/18/fundos-de-previdencia-dobram-em-seis-anos-e-se-aproximam-de-r-2-trilhoes-vale-investir.ghtml",
-   "publicado": "2026-12-18T14:00:00+00:00",
-   "tickers": [],
-   "resumo": "Apesar dos fundos de previdência privada registrarem resgates pelo segundo ano consecutivo em 2026, descontando as entradas, o patrimônio líquido desses fundos dobrou em seis anos e se aproxima de bater a marca de US$ 2 trilhões, mostram dados da Associação Brasileira das Entidad"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Quer empreender em 2027? Veja países que permitem abrir empresas sem morar no exterior",
-   "url": "https://valorinveste.globo.com/objetivo/empreenda-se/noticia/2026/12/18/quer-empreender-em-2027-veja-paises-que-permitem-abrir-empresas-sem-morar-no-exterior.ghtml",
-   "publicado": "2026-12-18T12:00:00+00:00",
-   "tickers": [],
-   "resumo": "Empreender está nos planos de quase 60% dos brasileiros ouvidos em pesquisa da Verisure. Entre os entrevistados, 27% pretendem abrir o primeiro negócio em 2027; 20%, expandir o que já têm; e 9%, voltar a empreender. Outros 35% manifestam interesse, mas ainda não têm planos concre"
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Metade dos jovens investidores deixaria que a IA negociasse em seu nome",
-   "url": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/18/metade-dos-jovens-investidores-deixaria-que-a-ia-negociasse-em-seu-nome.ghtml",
-   "publicado": "2026-12-18T10:00:00+00:00",
-   "tickers": [],
-   "resumo": "Metade dos pequenos investidores entre 18 e 34 anos daria \"carta branca\" a um sistema de inteligência artificial (IA) para comprar e vender aplicações financeiras - mostra pesquisa encomendada pela Bridgewise, companhia global de tecnologia que usa IA para analisar ativos. Entre "
   }
  ]
 }
