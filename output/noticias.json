@@ -3,6 +3,38 @@
  "itens": 105,
  "dados": [
   {
+   "fonte": "InvestNews",
+   "titulo": "Acionista do Santander poderá trocar units por BDRs da matriz em 28/01; veja como aderir",
+   "url": "https://investnews.com.br/investimentos/acionista-do-santander-podera-trocar-units-por-bdrs-da-matriz-em-28-01-veja-como-aderir/",
+   "publicado": "2026-12-25T21:46:40+00:00",
+   "tickers": [],
+   "resumo": "Troca por recibos de ações da matriz espanhola é voluntária; prazo de adesão ao leilão vai até 27 de janeiro"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Exclusivo: Fora do radar do mercado, bilionário Carlos Slim avança sobre a Braskem",
+   "url": "https://investnews.com.br/negocios/braskem-carlos-slim-avanca-acoes/",
+   "publicado": "2026-12-25T17:11:12+00:00",
+   "tickers": [],
+   "resumo": "Desde outubro, o mexicano vem comprando ações que ganharam direito a voto após três anos sem pagamento de dividendos"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Sem depender da sorte na Mega da Virada: Estratégia permite buscar mais dinheiro com ações em 2027",
+   "url": "https://www.moneytimes.com.br/sem-depender-da-sorte-na-mega-da-virada-estrategia-permite-buscar-mais-dinheiro-com-acoes-em-2027-lbrdbb124/",
+   "publicado": "2026-12-25T17:00:00+00:00",
+   "tickers": [],
+   "resumo": "A possibilidade de ganhar até R$ 1 bilhão deve movimentar as apostas dos brasileiros na chegada de 2027. Esse é o valor estimado para a Mega da Virada, concurso especial da Mega-Sena, cujo sorteio está previsto para as 11h do dia 1º de janeiro, segundo a Caixa Econômica Federal. "
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Recuperação judicial ou extrajudicial: entenda as diferenças e quando uma dívida empresarial leva a cada caso",
+   "url": "https://investnews.com.br/negocios/recuperacao-judicial-ou-extrajudicial/",
+   "publicado": "2026-12-25T16:38:02+00:00",
+   "tickers": [],
+   "resumo": "Saiba como funciona cada processo e o que observar, seja na gestão ou no investimento"
+  },
+  {
    "fonte": "Suno Noticias",
    "titulo": "AFHF11 conclui captação de R$ 18,4 milhões em oferta de cotas",
    "url": "https://www.suno.com.br/noticias/fii-afhf11-capta-milhoes-emissao-cotas/",
@@ -15,7 +47,7 @@
   {
    "fonte": "InvestNews",
    "titulo": "Onda de calor à parte, 2026 foi um bom ano para as mudanças climáticas",
-   "url": "https://investnews.com.br/geral/2026-energia-limpa-e-mudancas-climaticas/",
+   "url": "https://investnews.com.br/economia/2026-energia-limpa-e-mudancas-climaticas/",
    "publicado": "2026-12-25T15:41:03+00:00",
    "tickers": [],
    "resumo": "Guerra no Irã acelerou a transição para energia limpa. No Brasil, desmatamento foi o menor em 40 anos"
@@ -241,7 +273,7 @@
   },
   {
    "fonte": "InvestNews",
-   "titulo": "Como a falta de mão de obra nas lavouras do Brasil está encarecendo os alimentos no exterior",
+   "titulo": "Falta de mão de obra nas lavouras do Brasil encarece alimentos no exterior",
    "url": "https://investnews.com.br/the-wall-street-journal/como-a-falta-de-mao-de-obra-nas-lavouras-do-brasil-esta-encarecendo-os-alimentos-no-exterior/",
    "publicado": "2026-12-24T14:35:17+00:00",
    "tickers": [],
@@ -256,18 +288,8 @@
    "resumo": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex) prorrogou por mais 60 dias a cobrança de Imposto de Exportação de 12% sobre as vendas externas de petróleo bruto. Com isso, a alíquota, que venceria em 31 de dezembro deste ano, continuará em vigor a partir de 1º"
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Petrobras (PETR4): Plataforma P-79, do pré-sal, atinge topo de produção dois meses antes do esperado",
-   "url": "https://www.moneytimes.com.br/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses/",
-   "publicado": "2026-12-24T14:06:53+00:00",
-   "tickers": [
-    "PETR4"
-   ],
-   "resumo": "A Petrobras (PETR4) informou nesta quinta-feira que a plataforma P-79, instalada no campo de Búzios, no pré-sal da Bacia de Santos, atingiu na véspera a marca de 180 mil barris de petróleo por dia, correspondente à capacidade nominal da unidade. De acordo com o comunicado da esta"
-  },
-  {
    "fonte": "InvestNews",
-   "titulo": "Como a crise da Braskem pesou na decisão de encarecer a resina dos EUA e do Canadá",
+   "titulo": "Crise da Braskem pesou na decisão de encarecer a resina dos EUA e do Canadá",
    "url": "https://investnews.com.br/negocios/como-a-crise-da-braskem-pesou-na-decisao-de-encarecer-a-resina-dos-eua-e-do-canada/",
    "publicado": "2026-12-24T13:51:53+00:00",
    "tickers": [],
@@ -598,36 +620,12 @@
    "resumo": "Estudo não traz um plano definitivo, mas bastou para dar um injeção de ânimo na cripto"
   },
   {
-   "fonte": "InvestNews",
-   "titulo": "Expansão da energia solar no Brasil deve encolher em 2027, pelo 3º ano seguido",
-   "url": "https://investnews.com.br/economia/expansao-energia-solar-brasil-encolher-2027/",
-   "publicado": "2026-12-22T21:43:25+00:00",
-   "tickers": [],
-   "resumo": "Setor de energia solar deve registrar queda na instalação de novos projetos, com recuo de 72% nas grandes usinas solares"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Nike avalia romper contrato vitalício com LeBron James",
-   "url": "https://investnews.com.br/negocios/nike-avalia-romper-contrato-vitalicio-com-lebron-james/",
-   "publicado": "2026-12-22T20:01:32+00:00",
-   "tickers": [],
-   "resumo": "Empresa considera encerrar parceria caso o astro mantenha investimento em liga que concorre com torneio juvenil da marca"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "Magalu alonga dívida de R$ 2 bi com BB e mira maior share no varejo",
    "url": "https://braziljournal.com/magalu-alonga-divida-de-r-2-bi-com-bb-e-mira-maior-share-no-varejo",
    "publicado": "2026-12-22T19:54:00+00:00",
    "tickers": [],
    "resumo": "O Magazine Luiza fechou um acordo com o Banco do Brasil para alongar uma dívida de R$ 2 bilhões em debêntures – liberando capital para tentar crescer num momento em que o macro pressiona o varejo. A empresa postergou para 2029 e 2030 o vencimento de duas tranches de sua 11ª emiss"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Trabuco deve anunciar equipe com Samuel Pessôa e George Santoro",
-   "url": "https://investnews.com.br/economia/trabuco-deve-anunciar-equipe-com-samuel-pessoa-e-george-santoro-diz-bloomberg/",
-   "publicado": "2026-12-22T19:49:10+00:00",
-   "tickers": [],
-   "resumo": "Equipe em formação tem defensores de mudanças no salário mínimo, nos pisos de saúde e educação e nos benefícios tributários"
   },
   {
    "fonte": "Valor Investe",
