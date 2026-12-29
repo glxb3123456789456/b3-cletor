@@ -3,20 +3,132 @@
  "itens": 105,
  "dados": [
   {
-   "fonte": "Money Times",
-   "titulo": "Ouro fecha em queda de 1,19% com dólar forte e expectativas de alta de juros nos EUA",
-   "url": "https://www.moneytimes.com.br/ouro-fecha-em-queda-de-119-com-dolar-forte-e-expectativas-de-alta-de-juros-nos-eua-davs/",
-   "publicado": "2026-12-28T19:12:05+00:00",
+   "fonte": "Valor Investe",
+   "titulo": "Caixa abre 2027 com leilão de mais de mil imóveis e descontos de até 79%; confira",
+   "url": "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/12/29/caixa-abre-2027-com-leilao-de-mais-de-mil-imoveis-e-descontos-de-ate-79percent-confira.ghtml",
+   "publicado": "2026-12-29T03:00:00+00:00",
    "tickers": [],
-   "resumo": "O ouro fechou em queda na última segunda-feira (28) do ano, apesar da busca dos investidores por segurança após o ataque dos Estados Unidos contra Cuba. O metal foi pressionado pelo fortalecimento do dólar e pelas expectativas de novos aumentos de juros pelo Federal Reserve (Fed,"
+   "resumo": "A Caixa Econômica Federal abriu a programação de leilões de imóveis de 2027 com 1.113 propriedades disponíveis em todo o país. As disputas ocorrem em duas etapas, com a primeira em 8 de janeiro e a segunda dividida em duas sessões, nos dias 2 e 12 de fevereiro, sempre às 10h, pel"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "O racha entre fundos de pensão e um alerta de recuperação judicial nos bastidores da Invepar",
+   "url": "https://investnews.com.br/negocios/fundos-pensao-crise-invepar-guarulhos/",
+   "publicado": "2026-12-28T23:35:16+00:00",
+   "tickers": [],
+   "resumo": "Em lados opostos, Petros, Previ e Funcef divergem sobre o futuro do controle do Aeroporto de Guarulhos, o maior do Brasil"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Juros altos levarão dívida pública de 84% para 92% do PIB ao fim de Lula 4, segundo o Tesouro",
+   "url": "https://investnews.com.br/economia/divida-92-pib-fim-lula-4-mandato/",
+   "publicado": "2026-12-28T23:22:47+00:00",
+   "tickers": [],
+   "resumo": "Dívida vai crescer até 2031 em razão de taxas mais altas que o estimado, mesmo que o governo cumpra as metas fiscais"
   },
   {
    "fonte": "Money Times",
-   "titulo": "Empréstimo no Pix vai ter ‘trava’ de 24 horas; entenda o que muda",
-   "url": "https://www.moneytimes.com.br/emprestimo-no-pix-vai-ter-trava-de-24-horas-entenda-o-que-muda/",
-   "publicado": "2026-12-28T18:50:01+00:00",
+   "titulo": "Em carta, Lula chama ataque dos EUA a Cuba de ‘inaceitável’ e critica grandes potências",
+   "url": "https://www.moneytimes.com.br/em-carta-lula-chama-ataque-dos-eua-a-cuba-de-inaceitavel-e-critica-grandes-potencias/",
+   "publicado": "2026-12-28T23:15:20+00:00",
    "tickers": [],
-   "resumo": "Os aplicativos de bancos e fintechs vão mudar na hora de usar o Pix em algumas modalidades. O Banco Central (BC) divulgou nesta segunda-feira (28) uma nova versão do manual de Requisitos Mínimos para a Experiência do Usuário do Pix, com regras que entram em vigor em 1 de julho de"
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) divulgou nesta segunda-feira (28) uma carta aberta aos membros permanentes do Conselho de Segurança da Organização das Nações Unidas (ONU) em que critica o ataque dos Estados Unidos a Cuba. &#8220;As inaceitáveis ações militares dos Est"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Brasil apoia reunião de emergência na ONU após ataque dos EUA a Cuba",
+   "url": "https://www.moneytimes.com.br/brasil-apoia-reuniao-de-emergencia-na-onu-apos-ataque-dos-eua-a-cuba/",
+   "publicado": "2026-12-28T22:56:14+00:00",
+   "tickers": [],
+   "resumo": "O governo brasileiro enviou nesta segunda-feira (28) uma carta ao Conselho de Segurança da Organização das Nações Unidas (ONU) em apoio ao pedido de Cuba por uma reunião de emergência sobre o ataque dos Estados Unidos à ilha. O Brasil também pediu para participar do encontro. O d"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Com ajuda de efeito contábil, Casas Bahia (BHIA3) reduz prejuízo em outubro; confira os números",
+   "url": "https://www.moneytimes.com.br/com-ajuda-de-efeito-contabil-casas-bahia-bhia3-reduz-prejuizo-em-outubro-entenda-mazv/",
+   "publicado": "2026-12-28T22:37:52+00:00",
+   "tickers": [
+    "BHIA3"
+   ],
+   "resumo": "A Casas Bahia (BHIA3), em recuperação judicial, teve prejuízo de R$ 661,2 milhões em outubro, queda de 64% em relação à perda de R$ 1,82 bilhão de setembro. No acumulado do ano, o resultado negativo chega a R$ 16,2 bilhões. A melhora no mês, porém, tem forte influência de efeitos"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Bolsas de Nova York fecham em queda na esteira do ataque dos EUA a Cuba",
+   "url": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-em-queda-apos-ataque-dos-eua-contra-cuba-davs/",
+   "publicado": "2026-12-28T22:03:02+00:00",
+   "tickers": [],
+   "resumo": "As bolsas de Nova York fecharam em queda nesta segunda-feira (28), após o ataque dos Estados Unidos contra Cuba ampliar a busca por segurança. Os investidores também acompanham os desdobramentos das novas restrições dos EUA à exportação de chips avançados, o que eleva as tensões "
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Ibovespa supera ataque dos EUA a Cuba e fecha em leve alta com ajuda do Magazine Luiza (MGLU3)",
+   "url": "https://www.moneytimes.com.br/ibovespa-ganha-impulso-com-magazine-luiza-mglu3-e-fecha-em-leve-alta-de-001-apesar-do-ataque-dos-eua-a-cuba-davs/",
+   "publicado": "2026-12-28T21:47:55+00:00",
+   "tickers": [
+    "MGLU3"
+   ],
+   "resumo": "O Ibovespa passou boa parte do pregão desta segunda-feira (28) no vermelho, mas conseguiu reverter o sinal nos últimos minutos, em meio a uma sessão marcada pela forte aversão ao risco nos mercados globais. O principal índice da B3 fechou em alta de 0,01%, aos 166.996,88 pontos. "
+  },
+  {
+   "fonte": "Suno Noticias",
+   "titulo": "Petrobras (PETR4) salva Ibovespa de queda em dia de tensão entre EUA e Cuba",
+   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-petrobras-ataque-eua-cuba/",
+   "publicado": "2026-12-28T21:43:26+00:00",
+   "tickers": [
+    "PETR4"
+   ],
+   "resumo": "Petrobras (PETR4) salva Ibovespa de queda em dia de tensão entre EUA e CubaO Ibovespa escapou do vermelho no primeiro pregão após o Natal. Nesta segunda-feira (28), o principal índice da Bolsa brasileira encerrou as negociações com alta de 0,01%, aos 166.996,88 pontos, após chega"
+  },
+  {
+   "fonte": "InvestNews",
+   "titulo": "Sócio chinês? Magalu dispara 12% na bolsa com notícia de negociação com JD.com",
+   "url": "https://investnews.com.br/negocios/socio-chines-magalu-dispara-12/",
+   "publicado": "2026-12-28T21:26:38+00:00",
+   "tickers": [],
+   "resumo": "Gigante chinesa estaria em negociações para adquirir uma fatia minoritária, segundo o Valor Econômico; Magalu não comenta"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio; confira as cotações",
+   "url": "https://www.moneytimes.com.br/petroleo-fecha-em-queda-apesar-de-ataque-dos-eua-a-cuba-e-tensao-no-oriente-medio-davs/",
+   "publicado": "2026-12-28T20:52:28+00:00",
+   "tickers": [],
+   "resumo": "Os contratos futuros do petróleo fecharam em queda nesta segunda-feira (28), deixando em segundo plano o ataque militar dos Estados Unidos contra Cuba e as hostilidades no Oriente Médio. A commodity vem operando com baixa liquidez após o feriado de Natal e antes das comemorações "
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Ações do Magazine Luiza (MGLU3) disparam mais de 9% após varejista entrar na mira de gigante chinesa; entenda",
+   "url": "https://www.moneytimes.com.br/acoes-do-magazine-luiza-mglu3-disparam-ao-entrar-na-mira-de-gigante-chinesa-mlem/",
+   "publicado": "2026-12-28T20:40:26+00:00",
+   "tickers": [
+    "MGLU3"
+   ],
+   "resumo": "Após abrir o dia com uma queda de 7%, as ações do Magazine Luiza (MGLU3) reverteram as perdas para ocupar o topo das maiores alta do Ibovespa nesta segunda-feira (28). Os ativos chegaram a entrar em leilão duas vezes por oscilação máxima permitida, com alta de 9,15%. O &#8220;emp"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Dólar sobe a R$ 5,6796 após ataque dos EUA contra Cuba",
+   "url": "https://www.moneytimes.com.br/dolar-sobe-a-r-56796-apos-ataque-dos-eua-contra-cuba-davs/",
+   "publicado": "2026-12-28T20:29:07+00:00",
+   "tickers": [],
+   "resumo": "O dólar encerrou a última segunda-feira do ano no azul. A divisa norte-americana fechou a sessão de hoje (28) a R$ 5,6796, com alta de 0,57%, no mercado à vista. A moeda acompanhou o desempenho do dólar global. Por volta de 17h20 (horário de Brasília), o DXY, indicador que compar"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Tesouro Nacional piora projeções para dívida pública e prevê trajetória de alta até 2031",
+   "url": "https://www.moneytimes.com.br/tesouro-piora-projecoes-para-divida-publica-e-ve-trajetoria-de-alta-ate-2031-mazv/",
+   "publicado": "2026-12-28T19:55:01+00:00",
+   "tickers": [],
+   "resumo": "O Tesouro Nacional piorou suas projeções para a dívida pública bruta do Brasil, em meio ao nível elevado dos juros no país, prevendo uma trajetória de alta no endividamento até 2031, quando chegaria a 92,1% do PIB, segundo novas estimativas divulgadas nesta segunda-feira (28). A "
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Moraes reduz pena de ‘Débora do Batom’, ‘Fátima de Tubarão’ e outros 47 condenados em ato do 8 de janeiro",
+   "url": "https://www.moneytimes.com.br/moraes-reduz-pena-de-debora-do-batom-fatima-de-tubarao-e-outros-47-condenados-em-ato-do-8-de-janeiro-mlem/",
+   "publicado": "2026-12-28T19:45:30+00:00",
+   "tickers": [],
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta segunda-feira (28) a pena de mais 47 condenados pelos ataques às sedes dos Três Poderes em 8 de janeiro de 2023. O número de pessoas beneficiadas pela Lei da Dosimetria já soma 384. O ministro inicio"
   },
   {
    "fonte": "Suno Noticias",
@@ -45,60 +157,12 @@
    "resumo": "“Dei a ordem para colocar em marcha uma profunda reforma estrutural do Estado colombiano, com uma meta inequívoca: reduzir em 40% o custo do aparato burocrático,” disse o presidente Abelardo de la Espriella. Se é uma bravata populista ou uma reforma para valer só o tempo dirá, ma"
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Moraes vê finalidade política e não autoriza visita de Malafaia a Bolsonaro",
-   "url": "https://www.moneytimes.com.br/moraes-ve-finalidade-politica-e-nao-autoriza-visita-de-malafaia-a-bolsonaro-jcav/",
-   "publicado": "2026-12-28T18:05:05+00:00",
-   "tickers": [],
-   "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes não autorizou que o pastor Silas Malafaia visite o ex-presidente da República Jair Messias Bolsonaro (PL) em prisão domiciliar. Em decisão publicada nesta segunda-feira, 28, Moraes afirmou que haveria finalidade pol"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Comprar ou alugar? Preço dos imóveis sobe mais que o dobro do aluguel; veja altas",
-   "url": "https://www.moneytimes.com.br/comprar-ou-alugar-preco-dos-imoveis-sobe-mais-que-o-dobro-do-aluguel-veja-altas/",
-   "publicado": "2026-12-28T17:25:27+00:00",
-   "tickers": [],
-   "resumo": "Os preços de venda dos imóveis residenciais subiram mais que o dobro do ritmo registrado pelos aluguéis no país nos últimos 12 meses encerrados em novembro, é o que apontam os dados do Índice Geral do Mercado Imobiliário Residencial (IGMI-R), divulgado nesta segunda-feira (28) pe"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Bolsas da Europa fecham em alta; Londres não opera e Lisboa vai na contramão",
-   "url": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-alta-londres-nao-opera-e-lisboa-vai-na-contramao-jcav/",
-   "publicado": "2026-12-28T17:07:31+00:00",
-   "tickers": [],
-   "resumo": "As bolsas da Europa encerraram o dia em leve alta, com a liquidez reduzida pelo feriado que manteve a Bolsa de Londres fechada e pela proximidade das festividades de ano novo. Na contramão, a Bolsa de Lisboa fechou ligeiramente no vermelho. O aumento das incertezas, após a operaç"
-  },
-  {
    "fonte": "Brazil Journal",
    "titulo": "Briga por chips pode favorecer o agro brasileiro",
    "url": "https://braziljournal.com/briga-por-chips-pode-favorecer-o-agro-brasileiro",
    "publicado": "2026-12-28T16:51:00+00:00",
    "tickers": [],
    "resumo": "O Presidente Donald Trump disse que não vai sancionar uma lei aprovada por unanimidade pelo Congresso americano que endurece as restrições à exportação de chips avançados para a China. Numa publicação na rede Truth Social neste domingo, Trump disse que a Lei de Modernização dos C"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Marco Rubio diz que mudança em Cuba exige “tempo e paciência”, mas precisa começar",
-   "url": "https://www.moneytimes.com.br/marco-rubio-diz-que-mudanca-em-cuba-exige-tempo-e-paciencia-mas-precisa-comecar-mazv/",
-   "publicado": "2026-12-28T16:46:24+00:00",
-   "tickers": [],
-   "resumo": "O secretário de Estado dos Estados Unidos, Marco Rubio, afirmou nesta segunda-feira (28) que uma mudança política em Cuba exige &#8220;tempo e paciência&#8221;, mas precisa começar. Ele falou ao lado de Donald Trump em Mar-a-Lago, na Flórida, horas depois de os EUA bombardearem i"
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Trump diz que aceita conversar com Cuba após ataque, mas afirma que a paciência tem limite e menciona possível retaliação",
-   "url": "https://www.moneytimes.com.br/trump-diz-que-aceita-conversar-com-cuba-apos-ataque-mas-afirma-que-a-paciencia-tem-limite-e-menciona-possivel-retaliacao-mazv/",
-   "publicado": "2026-12-28T16:07:48+00:00",
-   "tickers": [],
-   "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira (28) que está disposto a conversar com o governo de Cuba, mas só &#8220;por um curto período&#8221;. Passado esse prazo, que ele não detalhou, a promessa é agir. O republicano também evitou dizer se busca "
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Banco Master: de arma eleitoral a crise no STF, escândalo de Vorcaro chega ao BRB e deixa conta bilionária",
-   "url": "https://www.moneytimes.com.br/banco-master-de-arma-eleitoral-a-crise-no-stf-escandalo-de-vorcaro-chega-ao-brb-e-deixa-conta-bilionaria/",
-   "publicado": "2026-12-28T16:00:00+00:00",
-   "tickers": [],
-   "resumo": "O que começou como um escândalo financeiro envolvendo o Banco Master, de Daniel Vorcaro, ganhou contornos de crise política e institucional. O caso entrou na disputa eleitoral, atingiu o Supremo Tribunal Federal (STF) e, agora, tem no Banco de Brasília (BRB) um de seus principais"
   },
   {
    "fonte": "InvestNews",
@@ -109,28 +173,12 @@
    "resumo": "Presidente diz que programa cubano de drones e mísseis era uma “ameaça direta” aos EUA"
   },
   {
-   "fonte": "Money Times",
-   "titulo": "Wall Street recua com restrições de chips para a China e crise entre EUA e Cuba",
-   "url": "https://www.moneytimes.com.br/wall-street-recua-com-restricoes-de-chips-para-a-china-e-crise-entre-eua-e-cuba-davs/",
-   "publicado": "2026-12-28T15:48:08+00:00",
-   "tickers": [],
-   "resumo": "Nem mesmo as festas de fim de ano foram suficientes para aliviar as tensões geopolíticas, e os mercados internacionais continuam sob pressão. Nesta segunda-feira (28), o presidente Donald Trump afirmou que os EUA realizaram ataques contra Cuba, após semanas de ameaças à liderança"
-  },
-  {
    "fonte": "InvestNews",
    "titulo": "China promete gastar mais em 2027 após queda no investimento em infraestrutura",
    "url": "https://investnews.com.br/economia/china-gasto-infraestrutura-2027/",
    "publicado": "2026-12-28T15:40:32+00:00",
    "tickers": [],
    "resumo": "Com as contas dos governos locais sob pressão, Pequim anunciou que vai ampliar as transferências a essas administrações."
-  },
-  {
-   "fonte": "Money Times",
-   "titulo": "Crise entre EUA e Cuba chega à bolsa brasileira: entenda o impacto sobre o Ibovespa",
-   "url": "https://www.moneytimes.com.br/crise-entre-eua-e-cuba-chega-a-bolsa-brasileira-entenda-o-impacto-sobre-o-ibovespa-davs/",
-   "publicado": "2026-12-28T15:20:09+00:00",
-   "tickers": [],
-   "resumo": "Os investidores mal voltaram do recesso do Natal e já sentem a pressão de novas tensões geopolíticas. Após os ataques dos EUA a Cuba nesta segunda-feira (28), o Ibovespa retornou ao campo negativo. Com o aumento da aversão ao risco nos mercados internacionais, o principal índice "
   },
   {
    "fonte": "InvestNews",
@@ -367,14 +415,6 @@
    "resumo": "Salas do tamanho de um campo de futebol com churrascaria: a arma das aéreas para te convencer a pagar anuidade no cartão"
   },
   {
-   "fonte": "Suno Noticias",
-   "titulo": "Bancos: quem deve pagar mais dividendos em 2027?",
-   "url": "https://www.suno.com.br/noticias/bancos-pagar-mais-dividendos-em-2027/",
-   "publicado": "2026-12-27T13:00:14+00:00",
-   "tickers": [],
-   "resumo": "Bancos: quem deve pagar mais dividendos em 2027?Os bancos brasileiros devem atravessar um 2027 mais difícil, com o crédito perdendo fôlego e a inadimplência subindo aos poucos. Em relatório divulgado em 1º de dezembro, o Itaú BBA estima que a carteira total do sistema avance entr"
-  },
-  {
    "fonte": "Valor Investe",
    "titulo": "Cerca de 4 milhões de MEIs terão dívidas perdoadas em janeiro; saiba como vai funcionar",
    "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/programas-sociais/noticia/2026/12/27/cerca-de-4-milhoes-de-meis-terao-dividas-perdoadas-em-janeiro-saiba-como-vai-funcionar.ghtml",
@@ -528,30 +568,6 @@
    "publicado": "2026-12-24T14:41:26+00:00",
    "tickers": [],
    "resumo": "O novo valor do salário mínimo define quanto recebem os aposentados no piso do INSS, a menor parcela do seguro-desemprego e o valor máximo do abono salarial"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Falta de mão de obra nas lavouras do Brasil encarece alimentos no exterior",
-   "url": "https://investnews.com.br/the-wall-street-journal/como-a-falta-de-mao-de-obra-nas-lavouras-do-brasil-esta-encarecendo-os-alimentos-no-exterior/",
-   "publicado": "2026-12-24T14:35:17+00:00",
-   "tickers": [],
-   "resumo": "Em pesquisa com produtores brasileiros, 95% relataram dificuldade para contratar no campo"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Crise da Braskem pesou na decisão de encarecer a resina dos EUA e do Canadá",
-   "url": "https://investnews.com.br/negocios/como-a-crise-da-braskem-pesou-na-decisao-de-encarecer-a-resina-dos-eua-e-do-canada/",
-   "publicado": "2026-12-24T13:51:53+00:00",
-   "tickers": [],
-   "resumo": "A sobretaxa pode chegar a US$ 711 por tonelada, e a indústria do plástico estima impacto bilionário"
-  },
-  {
-   "fonte": "InvestNews",
-   "titulo": "Por que Cuba ainda poderia resistir a uma invasão dos EUA",
-   "url": "https://investnews.com.br/economia/por-que-cuba-ainda-poderia-resistir-a-uma-invasao-dos-eua/",
-   "publicado": "2026-12-24T13:36:40+00:00",
-   "tickers": [],
-   "resumo": "Aviões-tanque dos EUA, que reabastecem caças, voaram para a Flórida. Uma invasão, de qualquer forma, poderia encontrar a resistência de 1 milhão de combatentes"
   },
   {
    "fonte": "Valor Investe",
@@ -865,17 +881,6 @@
    "publicado": "2026-12-21T18:01:03+00:00",
    "tickers": [],
    "resumo": "Um dos investimentos de renda fixa mais tradicionais do Brasil, o Certificado de Depósito Bancário (CDB) atingiu uma nova marca em novembro. O estoque desses títulos registrados na B3 chegou a R$ 3,1 trilhões, um crescimento de 10,6% em relação ao mesmo mês de 2025. Em 12 meses, "
-  },
-  {
-   "fonte": "Valor Investe",
-   "titulo": "Americanas (AMER3) e Raízen (RAIZ4): acordos bilionários com Receita podem ajudar ações a se recuperar?",
-   "url": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/21/americanas-amer3-e-raizen-raiz4-acordos-bilionarios-com-receita-podem-ajudar-acoes-a-se-recuperar.ghtml",
-   "publicado": "2026-12-21T16:17:00+00:00",
-   "tickers": [
-    "AMER3",
-    "RAIZ4"
-   ],
-   "resumo": "Depois de renegociarem bilhões de reais em dívidas com credores, Americanas (AMER3) e Raízen (RAIZ4) avançaram em outra frente importante para sua recuperação financeira: a regularização de pendências com o Fisco. Os acordos celebrados com a Receita Federal, que envolvem cerca de"
   }
  ]
 }
